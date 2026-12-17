@@ -43,6 +43,17 @@
         }
       }
     },
+    "%@ and %@": {
+      "comment": "Joins two names in a sentence about the set-up used for a round, e.g. \"the pattern video and the iPhone camera\". Engine text, kept by hand.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ e %2$@"
+          }
+        }
+      }
+    },
     "%@ calibrated": {
       "localizations": {
         "pt-BR": {
@@ -59,6 +70,17 @@
           "stringUnit": {
             "state": "translated",
             "value": "%@ cd/m²"
+          }
+        }
+      }
+    },
+    "%@ couldn't be measured this round, so its own slider isn't adjusted and the other colours use its ideal value instead.": {
+      "comment": "Engine text (CalibrationKit): Xcode's export does not list the engine's texts, so this entry is kept by hand.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nesta rodada não foi possível medir: %@. O controle próprio de cada uma delas não é ajustado, e as outras cores usam o valor ideal de cada uma."
           }
         }
       }
@@ -219,6 +241,28 @@
                 }
               }
             }
+          }
+        }
+      }
+    },
+    "%@ is darker than the step before it - timing may be off, or the TV is clipping/tone-mapping.": {
+      "comment": "Engine text (CalibrationKit): Xcode's export does not list the engine's texts, so this entry is kept by hand.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ está mais escuro que a etapa anterior - o tempo pode estar fora de sincronia, ou a TV está cortando ou comprimindo os tons."
+          }
+        }
+      }
+    },
+    "%@ is high and %@ is low: lower %@ or raise %@.": {
+      "comment": "Engine text (CalibrationKit): Xcode's export does not list the engine's texts, so this entry is kept by hand.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ está alto e %2$@ está baixo: diminua %3$@ ou aumente %4$@."
           }
         }
       }
@@ -407,6 +451,17 @@
       }
     },
     "%@-%@": {},
+    "%@-Gain barely changed the picture during learning - using a safe default.": {
+      "comment": "Engine text (CalibrationKit): Xcode's export does not list the engine's texts, so this entry is kept by hand.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O ganho de %@ quase não mudou a imagem durante o aprendizado - usando um valor padrão seguro."
+          }
+        }
+      }
+    },
     "%@: %@": {},
     "%@: %@, on target": {
       "localizations": {
@@ -424,6 +479,28 @@
           "stringUnit": {
             "state": "translated",
             "value": "%@: o mais perto que esta TV chega (os controles dela estavam no limite)."
+          }
+        }
+      }
+    },
+    "%@: no reading. The camera didn't return anything while it was on screen.": {
+      "comment": "Engine text (CalibrationKit): Xcode's export does not list the engine's texts, so this entry is kept by hand.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@: sem leitura. A câmera não devolveu nada enquanto ele estava na tela."
+          }
+        }
+      }
+    },
+    "%@: no reading. The camera's readings took up to %@s on it, against %@s on screen.": {
+      "comment": "Engine text (CalibrationKit): Xcode's export does not list the engine's texts, so this entry is kept by hand.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@: sem leitura. As leituras da câmera levaram até %2$@s, contra %3$@s na tela."
           }
         }
       }
@@ -933,6 +1010,17 @@
         }
       }
     },
+    "Approximate": {
+      "comment": "Engine text (CalibrationKit): Xcode's export does not list the engine's texts, so this entry is kept by hand.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aproximado"
+          }
+        }
+      }
+    },
     "Auto Brightness Control: Off, Contrast Control: Off": {
       "localizations": {
         "pt-BR": {
@@ -1174,6 +1262,17 @@
           "stringUnit": {
             "state": "translated",
             "value": "Parte clara"
+          }
+        }
+      }
+    },
+    "Brightness drifted %@%% during the run (TV not warmed up, or auto-brightness/energy saving still on).": {
+      "comment": "Engine text (CalibrationKit): Xcode's export does not list the engine's texts, so this entry is kept by hand.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O brilho variou %@%%% durante a execução (TV sem aquecer, ou brilho automático ou economia de energia ainda ligados)."
           }
         }
       }
@@ -1434,6 +1533,17 @@
         }
       }
     },
+    "Clearly off": {
+      "comment": "Engine text (CalibrationKit): Xcode's export does not list the engine's texts, so this entry is kept by hand.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Claramente fora"
+          }
+        }
+      }
+    },
     "Close": {
       "comment": "Button that closes a screen.",
       "localizations": {
@@ -1461,6 +1571,17 @@
           "stringUnit": {
             "state": "translated",
             "value": "Color Temperature: Normal (o da Vizio é o padrão de cinema)"
+          }
+        }
+      }
+    },
+    "Colour changes start small: the app learns from the next round how much one click of hue, saturation and brightness moves on this TV, and which way.": {
+      "comment": "Engine text (CalibrationKit): Xcode's export does not list the engine's texts, so this entry is kept by hand.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "As mudanças de cor começam pequenas: o app aprende na próxima rodada quanto um clique de matiz, saturação e brilho move nesta TV, e em que sentido."
           }
         }
       }
@@ -1502,6 +1623,17 @@
           "stringUnit": {
             "state": "translated",
             "value": "Gráfico de cores: %1$lld de %2$lld cores no alvo"
+          }
+        }
+      }
+    },
+    "Colour corrections are starting from an estimate for this TV; they'll sharpen with each round.": {
+      "comment": "Engine text (CalibrationKit): Xcode's export does not list the engine's texts, so this entry is kept by hand.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "As correções de cor partem de uma estimativa para esta TV e ficam mais precisas a cada rodada."
           }
         }
       }
@@ -1594,6 +1726,28 @@
           "stringUnit": {
             "state": "translated",
             "value": "Copie a pasta %@ para um pen drive e reproduza os arquivos no reprodutor de mídia da TV."
+          }
+        }
+      }
+    },
+    "Corrections - 2-point white balance": {
+      "comment": "Engine text (CalibrationKit): Xcode's export does not list the engine's texts, so this entry is kept by hand.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Correções - balanço de branco de 2 pontos"
+          }
+        }
+      }
+    },
+    "Corrections - fine-tune with the 20-point controls": {
+      "comment": "Engine text (CalibrationKit): Xcode's export does not list the engine's texts, so this entry is kept by hand.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Correções - ajuste fino com os controles de 20 pontos"
           }
         }
       }
@@ -1885,6 +2039,17 @@
           "stringUnit": {
             "state": "translated",
             "value": "Concluído"
+          }
+        }
+      }
+    },
+    "Done - greyscale and colours are on target.": {
+      "comment": "Engine text (CalibrationKit): Xcode's export does not list the engine's texts, so this entry is kept by hand.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Concluído - a escala de cinza e as cores estão no alvo."
           }
         }
       }
@@ -2569,6 +2734,17 @@
         }
       }
     },
+    "ISO: profile %@, now %@": {
+      "comment": "Engine text (CalibrationKit): Xcode's export does not list the engine's texts, so this entry is kept by hand.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ISO: perfil %1$@, agora %2$@"
+          }
+        }
+      }
+    },
     "If the bars don't move, try the control one step lower or higher.": {
       "localizations": {
         "pt-BR": {
@@ -2802,6 +2978,17 @@
         }
       }
     },
+    "Last round made things worse - undo it with these, then run again": {
+      "comment": "Engine text (CalibrationKit): Xcode's export does not list the engine's texts, so this entry is kept by hand.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A última rodada piorou as coisas - desfaça com estas mudanças e execute de novo"
+          }
+        }
+      }
+    },
     "Leans toward %@: move %@ a click and keep going the way that shrinks the bar": {
       "localizations": {
         "pt-BR": {
@@ -2818,6 +3005,28 @@
           "stringUnit": {
             "state": "translated",
             "value": "Tende para uma cor vizinha: mexa em %@ um clique e continue no sentido em que a barra diminui"
+          }
+        }
+      }
+    },
+    "Learning round 1 of 2 - make exactly these changes, then run again": {
+      "comment": "Engine text (CalibrationKit): Xcode's export does not list the engine's texts, so this entry is kept by hand.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rodada de aprendizado 1 de 2 - faça exatamente estas mudanças e execute de novo"
+          }
+        }
+      }
+    },
+    "Learning round 2 of 2 - make exactly these changes, then run again": {
+      "comment": "Engine text (CalibrationKit): Xcode's export does not list the engine's texts, so this entry is kept by hand.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rodada de aprendizado 2 de 2 - faça exatamente estas mudanças e execute de novo"
           }
         }
       }
@@ -3472,6 +3681,17 @@
         }
       }
     },
+    "No 100% white reading - can't analyse this round.": {
+      "comment": "Engine text (CalibrationKit): Xcode's export does not list the engine's texts, so this entry is kept by hand.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sem leitura do branco a 100% - não é possível analisar esta rodada."
+          }
+        }
+      }
+    },
     "No TV handy? Try the demo on the home screen to see how it works.": {
       "localizations": {
         "pt-BR": {
@@ -3542,6 +3762,28 @@
         }
       }
     },
+    "No sync flashes seen. Check the camera is pointed at the centre of the screen and the video is playing from the start.": {
+      "comment": "Engine text (CalibrationKit): Xcode's export does not list the engine's texts, so this entry is kept by hand.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nenhum clarão de sincronia visto. Confira se a câmera está apontada para o centro da tela e se o vídeo está passando desde o início."
+          }
+        }
+      }
+    },
+    "No usable greyscale readings this round.": {
+      "comment": "Engine text (CalibrationKit): Xcode's export does not list the engine's texts, so this entry is kept by hand.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nenhuma leitura utilizável da escala de cinza nesta rodada."
+          }
+        }
+      }
+    },
     "None": {
       "comment": "No value chosen (a setting).",
       "localizations": {
@@ -3580,6 +3822,17 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ainda não chegou lá."
+          }
+        }
+      }
+    },
+    "Not rated": {
+      "comment": "Engine text (CalibrationKit): Xcode's export does not list the engine's texts, so this entry is kept by hand.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sem avaliação"
           }
         }
       }
@@ -4144,6 +4397,17 @@
           "stringUnit": {
             "state": "translated",
             "value": "RAW %1$@, ISO %2$lld, "
+          }
+        }
+      }
+    },
+    "RAW format: profile %@, now %@": {
+      "comment": "Engine text (CalibrationKit): Xcode's export does not list the engine's texts, so this entry is kept by hand.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Formato RAW: perfil %1$@, agora %2$@"
           }
         }
       }
@@ -5163,6 +5427,17 @@
         }
       }
     },
+    "Test nudges: the app measures how Red and Blue GAIN respond on this TV (green stays put).": {
+      "comment": "Engine text (CalibrationKit): Xcode's export does not list the engine's texts, so this entry is kept by hand.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pequenos testes: o app mede como o GANHO de Vermelho e de Azul responde nesta TV (o verde fica quieto)."
+          }
+        }
+      }
+    },
     "Test reading": {
       "comment": "Button that takes one test reading.",
       "localizations": {
@@ -5234,6 +5509,17 @@
         }
       }
     },
+    "The 20-point controls on this TV don't move the steps the app expects (for example, many clicks at one point barely changed that step). The app sticks to 2-point here; fine-tune by hand with the Live meter if you need to.": {
+      "comment": "Engine text (CalibrationKit): Xcode's export does not list the engine's texts, so this entry is kept by hand.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Os controles de 20 pontos desta TV não movem as etapas que o app espera (por exemplo, muitos cliques em um ponto mal mudaram essa etapa). O app fica nos 2 pontos aqui; ajuste à mão com o Medidor ao vivo se precisar."
+          }
+        }
+      }
+    },
     "The Slidebean video": {
       "localizations": {
         "pt-BR": {
@@ -5280,6 +5566,17 @@
           "stringUnit": {
             "state": "translated",
             "value": "A TV não deve mostrar nenhum selo de HDR. Você inicia cada vídeo com o controle remoto da TV."
+          }
+        }
+      }
+    },
+    "The TV tops out around %@ cd/m² - steps above that (%@) are left out of the corrections.": {
+      "comment": "Engine text (CalibrationKit): Xcode's export does not list the engine's texts, so this entry is kept by hand.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A TV chega ao máximo em cerca de %1$@ cd/m² - as etapas acima disso (%2$@) ficam fora das correções."
           }
         }
       }
@@ -5335,6 +5632,17 @@
         }
       }
     },
+    "The brightness doesn't match this pattern.": {
+      "comment": "Engine text (CalibrationKit): Xcode's export does not list the engine's texts, so this entry is kept by hand.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O brilho não combina com este padrão."
+          }
+        }
+      }
+    },
     "The camera didn't answer in time": {
       "localizations": {
         "pt-BR": {
@@ -5375,6 +5683,28 @@
         }
       }
     },
+    "The camera is seeing a colour, not a grey.": {
+      "comment": "Engine text (CalibrationKit): Xcode's export does not list the engine's texts, so this entry is kept by hand.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A câmera está vendo uma cor, não um cinza."
+          }
+        }
+      }
+    },
+    "The camera is seeing a grey, not a colour.": {
+      "comment": "Engine text (CalibrationKit): Xcode's export does not list the engine's texts, so this entry is kept by hand.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A câmera está vendo um cinza, não uma cor."
+          }
+        }
+      }
+    },
     "The camera isn't ready.": {
       "localizations": {
         "pt-BR": {
@@ -5391,6 +5721,17 @@
           "stringUnit": {
             "state": "translated",
             "value": "A câmera lê cada tipo de um jeito. O nome do modelo ou a caixa costuma dizer."
+          }
+        }
+      }
+    },
+    "The camera sees black.": {
+      "comment": "Engine text (CalibrationKit): Xcode's export does not list the engine's texts, so this entry is kept by hand.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A câmera vê preto."
           }
         }
       }
@@ -5459,6 +5800,17 @@
         }
       }
     },
+    "The greys came in out of order, so the camera and the video got out of step. Start the measurement, then play the video from the very beginning.": {
+      "comment": "Engine text (CalibrationKit): Xcode's export does not list the engine's texts, so this entry is kept by hand.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Os cinzas chegaram fora de ordem, então a câmera e o vídeo saíram de compasso. Inicie a medição e depois reproduza o vídeo desde o primeiro instante."
+          }
+        }
+      }
+    },
     "The iPhone couldn't take a photo.": {
       "localizations": {
         "pt-BR": {
@@ -5475,6 +5827,28 @@
           "stringUnit": {
             "state": "translated",
             "value": "O iPhone deitado sobre uma mesa, com a tela para cima e a câmera traseira encostada nela"
+          }
+        }
+      }
+    },
+    "The last 20-point rounds didn't improve the greyscale (dE %@ -> %@), so the app has stopped adjusting it: further changes would be chasing measurement noise or the TV's own processing.": {
+      "comment": "Engine text (CalibrationKit): Xcode's export does not list the engine's texts, so this entry is kept by hand.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "As últimas rodadas de 20 pontos não melhoraram a escala de cinza (dE %1$@ -> %2$@), então o app parou de ajustá-la: mais mudanças seriam correr atrás de ruído de medição ou do processamento da própria TV."
+          }
+        }
+      }
+    },
+    "The last colour changes didn't improve the colours (dE %@ -> %@), so the app has stopped adjusting them.": {
+      "comment": "Engine text (CalibrationKit): Xcode's export does not list the engine's texts, so this entry is kept by hand.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "As últimas mudanças de cor não melhoraram as cores (dE %1$@ -> %2$@), então o app parou de ajustá-las."
           }
         }
       }
@@ -5678,6 +6052,28 @@
           "stringUnit": {
             "state": "translated",
             "value": "Isto exige **escuridão total**: deite o iPhone sobre uma mesa, com a tela para cima, de modo que a câmera fique encostada nela. A ponta do dedo não basta."
+          }
+        }
+      }
+    },
+    "This puts the gains back where they were and nudges the OFFSETS instead.": {
+      "comment": "Engine text (CalibrationKit): Xcode's export does not list the engine's texts, so this entry is kept by hand.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Isto devolve os ganhos ao que eram e mexe nos OFFSETS."
+          }
+        }
+      }
+    },
+    "This round was measured with %@, but the last one used %@. Run it again with %@ so the app can compare like with like. (This round wasn't kept.)": {
+      "comment": "Engine text (CalibrationKit): Xcode's export does not list the engine's texts, so this entry is kept by hand.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esta rodada foi medida com %1$@, mas a última usou %2$@. Faça de novo com %3$@ para o app comparar coisas iguais. (Esta rodada não foi guardada.)"
           }
         }
       }
@@ -6082,6 +6478,17 @@
         }
       }
     },
+    "White is now %@ cd/m², but it was %@ cd/m² last round. The white balance and colour controls can't do that, so another setting changed: picture mode, brightness, peak brightness, energy saving or the light sensor. Put it back and run the round again, or start over if you meant to change it. (This round wasn't kept.)": {
+      "comment": "Engine text (CalibrationKit): Xcode's export does not list the engine's texts, so this entry is kept by hand.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O branco agora está em %1$@ cd/m², mas na rodada anterior estava em %2$@ cd/m². O balanço de branco e os controles de cor não fazem isso, então outro ajuste mudou: modo de imagem, brilho, brilho máximo, economia de energia ou sensor de luz. Volte ao que era e refaça a rodada, ou recomece se a mudança foi de propósito. (Esta rodada não foi guardada.)"
+          }
+        }
+      }
+    },
     "White is off target": {
       "localizations": {
         "pt-BR": {
@@ -6098,6 +6505,17 @@
           "stringUnit": {
             "state": "translated",
             "value": "O branco está no alvo"
+          }
+        }
+      }
+    },
+    "White is on target.": {
+      "comment": "Engine text (CalibrationKit): Xcode's export does not list the engine's texts, so this entry is kept by hand.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O branco está no alvo."
           }
         }
       }
@@ -6253,6 +6671,17 @@
           "stringUnit": {
             "state": "translated",
             "value": "depois"
+          }
+        }
+      }
+    },
+    "aperture: profile f/%@, now f/%@": {
+      "comment": "Engine text (CalibrationKit): Xcode's export does not list the engine's texts, so this entry is kept by hand.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "abertura: perfil f/%1$@, agora f/%2$@"
           }
         }
       }
@@ -6600,6 +7029,17 @@
         }
       }
     },
+    "lens: profile %@, now %@": {
+      "comment": "Engine text (CalibrationKit): Xcode's export does not list the engine's texts, so this entry is kept by hand.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "lente: perfil %1$@, agora %2$@"
+          }
+        }
+      }
+    },
     "percent": {
       "comment": "The word read aloud by VoiceOver after a number.",
       "localizations": {
@@ -6643,6 +7083,17 @@
         }
       }
     },
+    "the Display Plus HL": {
+      "comment": "Engine text (CalibrationKit): Xcode's export does not list the engine's texts, so this entry is kept by hand.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "o Display Plus HL"
+          }
+        }
+      }
+    },
     "the White Balance menu (often under Picture › Advanced or Expert settings)": {
       "localizations": {
         "pt-BR": {
@@ -6659,6 +7110,39 @@
           "stringUnit": {
             "state": "translated",
             "value": "o menu de gerenciamento de cor (muitas vezes chamado Colour Tuner, CMS ou Colour Space)"
+          }
+        }
+      }
+    },
+    "the iPhone camera": {
+      "comment": "Engine text (CalibrationKit): Xcode's export does not list the engine's texts, so this entry is kept by hand.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "a câmera do iPhone"
+          }
+        }
+      }
+    },
+    "the iPhone showing the patches": {
+      "comment": "Engine text (CalibrationKit): Xcode's export does not list the engine's texts, so this entry is kept by hand.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "o iPhone mostrando os quadros"
+          }
+        }
+      }
+    },
+    "the pattern video": {
+      "comment": "Engine text (CalibrationKit): Xcode's export does not list the engine's texts, so this entry is kept by hand.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "o vídeo de padrões"
           }
         }
       }

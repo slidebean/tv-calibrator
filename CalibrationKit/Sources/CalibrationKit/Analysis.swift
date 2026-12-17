@@ -88,9 +88,9 @@ public enum Analysis {
         for p in seq.patches {
             guard let m = meas.missed[p.id] else { continue }
             let took = m.readings.max() ?? 0
-            rep.warnings.append("\(m.name): no reading. " + (took != 0
-                ? "The camera's readings took up to \(String(format: "%.1f", took))s on it, against \(String(format: "%g", m.hold))s on screen."
-                : String(localized: "The camera didn't return anything while it was on screen.")))
+            rep.warnings.append(took != 0
+                ? String(localized: "\(m.name): no reading. The camera's readings took up to \(String(format: "%.1f", took))s on it, against \(String(format: "%g", m.hold))s on screen.")
+                : String(localized: "\(m.name): no reading. The camera didn't return anything while it was on screen."))
         }
         var prevY = 0.0
         for p in seq.patches where p.kind == .grey {
