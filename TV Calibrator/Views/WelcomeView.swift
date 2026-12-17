@@ -11,7 +11,7 @@ struct WelcomeView: View {
     var body: some View {
         NavigationStack {
             ScrollView {
-                Walkthrough(pages: pages, finishTitle: "Get started", section: "How it works") {
+                Walkthrough(pages: pages, finishTitle: String(localized: "Get started"), section: String(localized: "How it works")) {
                     onFinish()
                     dismiss()
                 }
@@ -38,25 +38,25 @@ struct WelcomeView: View {
         var p: [WalkPage] = []
         if let url = links.links.explainerURL {
             p.append(WalkPage(symbol: "",
-                              title: "New to calibration? Start with the video",
-                              text: "This app goes with Slidebean's videos on what calibration does to a TV's picture, with a full session start to finish. If you haven't seen them, they're worth a few minutes first.",
+                              title: String(localized: "New to calibration? Start with the video"),
+                              text: String(localized: "This app goes with Slidebean's videos on what calibration does to a TV's picture, with a full session start to finish. If you haven't seen them, they're worth a few minutes first."),
                               extra: AnyView(VideoPreview(url: url))))
         }
         p.append(WalkPage(symbol: "tv",
-                          title: "Make your TV look the way the film was made",
-                          text: "Most TVs come out of the box too blue, too bright and too saturated. TV Calibrator walks you through your TV's own picture settings until they match the standard that films and shows are made to."))
+                          title: String(localized: "Make your TV look the way the film was made"),
+                          text: String(localized: "Most TVs come out of the box too blue, too bright and too saturated. TV Calibrator walks you through your TV's own picture settings until they match the standard that films and shows are made to.")))
         p.append(WalkPage(symbol: "camera.viewfinder",
-                          title: "Your iPhone is the meter",
-                          text: "The TV plays test-pattern videos from our YouTube channel. Your iPhone's camera reads each colour, and the app tells you which setting to change and by how much. Nothing is installed on the TV.",
-                          bullets: ["Start from the most accurate picture mode (often Filmmaker Mode), then fine-tune it",
-                                    "One step at a time: white, greys, then colours",
-                                    "A before and after score at the end"]))
+                          title: String(localized: "Your iPhone is the meter"),
+                          text: String(localized: "The TV plays test-pattern videos from our YouTube channel. Your iPhone's camera reads each colour, and the app tells you which setting to change and by how much. Nothing is installed on the TV."),
+                          bullets: [String(localized: "Start from the most accurate picture mode (often Filmmaker Mode), then fine-tune it"),
+                                    String(localized: "One step at a time: white, greys, then colours"),
+                                    String(localized: "A before and after score at the end")]))
         p.append(WalkPage(symbol: "", title: "What you need",
-                          text: "No TV handy? Try the demo on the home screen to see how it works.",
-                          bullets: ["Your TV's remote",
-                                    "The YouTube app on the TV",
-                                    "Something to stand the iPhone on, 15–30 cm from the screen",
-                                    "A dark room"],
+                          text: String(localized: "No TV handy? Try the demo on the home screen to see how it works."),
+                          bullets: [String(localized: "Your TV's remote"),
+                                    String(localized: "The YouTube app on the TV"),
+                                    String(localized: "Something to stand the iPhone on, 15–30 cm from the screen"),
+                                    String(localized: "A dark room")],
                           art: AnyView(PlacementArt())))
         return p
     }

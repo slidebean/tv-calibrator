@@ -154,7 +154,7 @@ final class ProfileService: ObservableObject {
             guard (response as? HTTPURLResponse)?.statusCode == 200 else { throw URLError(.badServerResponse) }
             let cat = try JSONDecoder().decode(ProfileCatalog.self, from: data)
             if let minFormat = cat.minAppFormat, minFormat > Config.catalogFormat {
-                if profile == nil { status = .offline("The profile server needs a newer version of the app. Update TV Calibrator.") }
+                if profile == nil { status = .offline(String(localized: "The profile server needs a newer version of the app. Update TV Calibrator.")) }
                 return
             }
             catalog = cat
@@ -181,7 +181,7 @@ final class ProfileService: ObservableObject {
             choose()
         } catch {
             // Offline or a bad download: keep using what the phone has.
-            status = profile == nil ? .offline("Couldn't reach the profile server: \(error.localizedDescription)") : .ready
+            status = profile == nil ? .offline(String(localized: "Couldn't reach the profile server: \(error.localizedDescription)")) : .ready
         }
     }
 
@@ -193,7 +193,7 @@ final class ProfileService: ObservableObject {
         let data = try Data(contentsOf: url)
         let p = try ProfileImport.parse(data)
         guard p.model == model else {
-            throw ProfileImport.Problem("That profile is for \(p.name.isEmpty ? p.model : p.name), not this iPhone (\(model)).")
+            throw ProfileImport.Problem(String(localized: "That profile is for \(p.name.isEmpty ? p.model : p.name), not this iPhone (\(model))."))
         }
         save(p, "imported.json")
         choose()
@@ -208,16 +208,17 @@ final class ProfileService: ObservableObject {
 
     /// e.g. "iPhone 18 Pro v1 (built in)".
     var profileLabel: String {
-        guard let p = profile else { return "None" }
+        guard let p = profile else { return String(localized: "None") }
         let from: String
         switch source {
-        case .builtIn: from = "built in"
-        case .downloaded: from = "downloaded"
-        case .imported: from = "imported"
-        case .standard: from = "standard profile"
+        case .builtIn: from = String(localized: "built in")
+        case .downloaded: from = String(localized: "downloaded")
+        case .imported: from = String(localized: "imported")
+        case .standard: from = String(localized: "standard profile")
         case nil: from = ""
         }
-        return "\(p.name.isEmpty ? p.model : p.name) v\(p.version)" + (from.isEmpty ? "" : " (\(from))")
+        let who = p.name.isEmpty ? p.model : p.name
+        return from.isEmpty ? String(localized: "\(who) v\(p.version)") : String(localized: "\(who) v\(p.version) (\(from))")
     }
 
     /// How exact this iPhone's readings are, for the results: an iPhone isn't a professional meter, and its
@@ -233,40 +234,35 @@ final class ProfileService: ObservableObject {
     func marginNote(panel: PanelType) -> String? {
         guard let p = profile else { return nil }
         if isStandard {
-            return "This iPhone has no camera profile of its own yet and uses the standard one, so its readings are "
-                + "approximate: differences under about 3 dE may not be real."
+            return String(localized: "This iPhone has no camera profile of its own yet and uses the standard one, so its readings are approximate: differences under about 3 dE may not be real.")
         }
         guard panel != .unknown else {
-            return "The app doesn't know what kind of screen this is, so the readings are approximate. "
-                + "Choose its screen type in Screen settings for accurate readings."
+            return String(localized: "The app doesn't know what kind of screen this is, so the readings are approximate. Choose its screen type in Screen settings for accurate readings.")
         }
         guard let m = p.panel(panel.profileKey), let de = m.deAvg else {
-            return "This iPhone's camera profile hasn't been matched on a \(panel.label) screen yet, so the readings "
-                + "are approximate: differences under about 3 dE may not be real."
+            return String(localized: "This iPhone's camera profile hasn't been matched on a \(panel.label) screen yet, so the readings are approximate: differences under about 3 dE may not be real.")
         }
         // Typical readings land within about twice the average error; round to half a dE, at least 1.
         let margin = max(1.0, (de * 4).rounded() / 2)
-        return "An iPhone isn't a professional meter. On \(panel.label) screens this one's readings typically land "
-            + "within about " + String(format: margin.truncatingRemainder(dividingBy: 1) == 0 ? "%.0f" : "%.1f", margin)
-            + " dE of one, so smaller differences may not be real."
+        let within = String(format: margin.truncatingRemainder(dividingBy: 1) == 0 ? "%.0f" : "%.1f", margin)
+        return String(localized: "An iPhone isn't a professional meter. On \(panel.label) screens this one's readings typically land within about \(within) dE of one, so smaller differences may not be real.")
     }
 
     /// Short text for the settings and camera screens.
     var summary: String {
         switch status {
-        case .checking: return "Checking for this iPhone's camera profile…"
+        case .checking: return String(localized: "Checking for this iPhone's camera profile…")
         case .ready:
-            guard let p = profile else { return "Ready." }
+            guard let p = profile else { return String(localized: "Ready.") }
             let name = p.name.isEmpty ? p.model : p.name
             if isStandard {
-                return "This iPhone (\(model)) doesn't have its own camera profile yet, so it uses the standard one (\(name)). "
-                    + "Readings are approximate. When a profile for this model is ready, it downloads automatically."
+                return String(localized: "This iPhone (\(model)) doesn't have its own camera profile yet, so it uses the standard one (\(name)). Readings are approximate. When a profile for this model is ready, it downloads automatically.")
             }
-            return "\(name), profile v\(p.version)\(isImported ? " (imported)" : "") - accuracy: \(p.accuracyWord)"
+            return String(localized: "\(name), profile v\(p.version)\(isImported ? " (imported)" : "") - accuracy: \(p.accuracyWord)")
         case .unsupported:
-            return "This iPhone (\(model)) isn't supported yet: its camera hasn't been matched to the calibrator. You can still try the demo."
+            return String(localized: "This iPhone (\(model)) isn't supported yet: its camera hasn't been matched to the calibrator. You can still try the demo.")
         case .offline(let why): return why
-        case .notConfigured: return "This build has no camera profiles and no profile server (ServerConfig.plist)."
+        case .notConfigured: return String(localized: "This build has no camera profiles and no profile server (ServerConfig.plist).")
         }
     }
 }
@@ -286,10 +282,10 @@ enum ProfileImport {
         // The Mac app's export: {"tvcal_camera_profile": 1, "model", "name", "M", "camera", "stats", "sessions"}
         guard let obj = try JSONSerialization.jsonObject(with: data) as? [String: Any],
               obj["tvcal_camera_profile"] != nil, let model = obj["model"] as? String else {
-            throw Problem("That isn't a TV Calibrator camera profile.")
+            throw Problem(String(localized: "That isn't a TV Calibrator camera profile."))
         }
         guard let M = obj["M"] as? [[Double]], M.count == 3, M.allSatisfy({ $0.count == 3 }) else {
-            throw Problem("That profile has no trained matrix yet. Train it on at least one TV first.")
+            throw Problem(String(localized: "That profile has no trained matrix yet. Train it on at least one TV first."))
         }
         let cam = obj["camera"] as? [String: Any] ?? [:]
         let stats = obj["stats"] as? [String: Any] ?? [:]
@@ -299,7 +295,7 @@ enum ProfileImport {
         let p = CameraProfile(model: model, name: obj["name"] as? String ?? "", version: 0, matrix: M, camera: settings,
                               stats: ProfileStats(deAvg: (stats["de_avg"] as? NSNumber)?.doubleValue,
                                                   unseen: (stats["unseen"] as? NSNumber)?.doubleValue, tvs: tvs))
-        guard p.isValid else { throw Problem("That profile's matrix isn't usable.") }
+        guard p.isValid else { throw Problem(String(localized: "That profile's matrix isn't usable.")) }
         return p
     }
 }

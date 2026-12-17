@@ -53,7 +53,7 @@ struct CameraSetupView: View {
             ScrollView {
                 VStack(alignment: .leading, spacing: 12) {
                     if profiles.isStandard {
-                        TipRow(tone: .limit, text: "Using the standard profile: readings are approximate.")
+                        TipRow(tone: .limit, text: String(localized: "Using the standard profile: readings are approximate."))
                     }
                     switch stage {
                     case .start: startStep
@@ -104,8 +104,8 @@ struct CameraSetupView: View {
     }
 
     var darknessActionTitle: String {
-        if redoDark || messageTip?.tone == .limit { return "Measure the darkness again" }
-        return "Measure the darkness"
+        if redoDark || messageTip?.tone == .limit { return String(localized: "Measure the darkness again") }
+        return String(localized: "Measure the darkness")
     }
 
     // MARK: - Stages
@@ -115,7 +115,7 @@ struct CameraSetupView: View {
         if let tip = messageTip {
             TipRow(tone: tip.tone, text: tip.text)
         }
-        stepCard("1 · Camera profile") {
+        stepCard(String(localized: "1 · Camera profile")) {
             if profiles.profile != nil && profiles.isStandard {
                 Text("No matching camera profile is installed for this iPhone.")
                     .font(.bodyBrand)
@@ -135,7 +135,7 @@ struct CameraSetupView: View {
                     .buttonStyle(SecondaryButtonStyle())
             }
         }
-        stepCard("2 · Start camera") {
+        stepCard(String(localized: "2 · Start camera")) {
             Text("Exposure and focus stay locked after you start.")
                 .font(.bodyBrand)
                 .foregroundStyle(.white)
@@ -194,12 +194,12 @@ struct CameraSetupView: View {
         }
         switch test {
         case .reading(let luminance, let x, let y, let uneven)?:
-            TipRow(tone: .ok, text: "Test reading received")
+            TipRow(tone: .ok, text: String(localized: "Test reading received"))
             if uneven {
-                TipRow(tone: .limit, text: "The box isn't evenly lit: move closer so the patch fills it.")
+                TipRow(tone: .limit, text: String(localized: "The box isn't evenly lit: move closer so the patch fills it."))
             }
             Card {
-                Text("\(fmt(luminance, luminance < 10 ? 2 : 1)) cd/m²")
+                Text(String(localized: "\(fmt(luminance, luminance < 10 ? 2 : 1)) cd/m²"))
                     .font(.bodyStrong)
                     .monospacedDigit()
                     .foregroundStyle(.white)
@@ -231,7 +231,7 @@ struct CameraSetupView: View {
                 .font(.captionBrand)
                 .secondaryText()
         }
-        TipRow(tone: .ok, text: "Ready to measure. Keep the phone still.")
+        TipRow(tone: .ok, text: String(localized: "Ready to measure. Keep the phone still."))
     }
 
     // MARK: - Camera log
@@ -260,7 +260,7 @@ struct CameraSetupView: View {
                 .contentShape(Rectangle())
             }
             .buttonStyle(.plain)
-            .accessibilityValue(showLog ? "Shown" : "Hidden")
+            .accessibilityValue(showLog ? String(localized: "Shown") : String(localized: "Hidden"))
 
             if showLog {
                 VStack(alignment: .leading, spacing: 8) {
@@ -304,36 +304,36 @@ struct CameraSetupView: View {
     var checksText: String {
         let done = [profiles.profile != nil, camera.running, camera.running && camera.dark != nil && !redoDark, testPassed]
             .filter { $0 }.count
-        return done == 4 ? "4 setup checks complete" : "\(done) of 4 setup checks complete"
+        return done == 4 ? String(localized: "4 setup checks complete") : String(localized: "\(done) of 4 setup checks complete")
     }
 
     // MARK: - Text
 
     /// The steps already done, shown above the next one.
     var doneSoFar: String {
-        profiles.profile != nil ? "✓ Profile · ✓ camera locked" : "✓ Camera locked"
+        profiles.profile != nil ? String(localized: "✓ Profile · ✓ camera locked") : String(localized: "✓ Camera locked")
     }
 
     var lockedText: String {
         let s = camera.settings
         let ap = s.aperture.map { String(format: "aperture f/%.1f", $0) } ?? "fixed aperture"
-        let size = camera.engine.capturedSize.isEmpty ? "" : ", RAW photos \(camera.engine.capturedSize)"
-        return "Locked: back main camera, ISO \(Int(s.iso ?? 0)), \(ap), focus closest\(size)"
+        let size = camera.engine.capturedSize.isEmpty ? "" : String(localized: ", RAW photos \(camera.engine.capturedSize)")
+        return String(localized: "Locked: back main camera, ISO \(Int(s.iso ?? 0)), \(ap), focus closest\(size)")
     }
 
     /// One line for the ready summary.
     var lockedSummary: String {
         let s = camera.settings
         let ap = s.aperture.map { String(format: "f/%.1f", $0) } ?? "fixed aperture"
-        return "Settings locked · ISO \(Int(s.iso ?? 0)) · \(ap) · focus fixed"
+        return String(localized: "Settings locked · ISO \(Int(s.iso ?? 0)) · \(ap) · focus fixed")
     }
 
     /// The camera's own message, when it says something the stages don't: progress (teal) or a problem
     /// (orange), such as light getting in while measuring the darkness.
     var messageTip: (tone: TipRow.Tone, text: String)? {
         let m = camera.message
-        let quiet = ["The camera is off.", "Cover the lens and measure the darkness once.", "Ready to measure.",
-                     "Ready. Point the box at the centre of the TV."]
+        let quiet = [String(localized: "The camera is off."), String(localized: "Cover the lens and measure the darkness once."), String(localized: "Ready to measure."),
+                     String(localized: "Ready. Point the box at the centre of the TV.")]
         if m.isEmpty || quiet.contains(m) { return nil }
         // "Measuring with the lens covered…" would contradict the screen-down instructions; the button
         // being busy says enough.
@@ -356,7 +356,7 @@ struct CameraSetupView: View {
         do {
             let r = try await meter.read()
             guard let xyz = r.xyz else {
-                test = .failed("No reading. Is the TV showing something bright in the box?")
+                test = .failed(String(localized: "No reading. Is the TV showing something bright in the box?"))
                 return
             }
             let a = LiveAnalysis.of(xyz, hdr: false)
@@ -501,7 +501,7 @@ struct LiveMeterView: View {
                 }
                 if let a = meter.analysis {
                     if a.kind == .white, let bal = a.bal {
-                        Eyebrow(text: "Live · greyscale")
+                        Eyebrow(text: String(localized: "Live · greyscale"))
                         reading(a)
                         HStack(spacing: 24) {
                             WhiteTarget(uv: a.uv, d65: a.d65uv, ok: (a.de ?? 9) < 1)
@@ -510,7 +510,7 @@ struct LiveMeterView: View {
                                 Text("White point")
                                     .font(.bodyStrong)
                                     .foregroundStyle(.white)
-                                Text("D65 target · dE \(fmt(a.de, 2))")
+                                Text(String(localized: "D65 target · dE \(fmt(a.de, 2))"))
                                     .font(.captionBrand)
                                     .monospacedDigit()
                                     .foregroundStyle((a.de ?? 9) < 1 ? Theme.green : Theme.textSecondary)
@@ -519,23 +519,23 @@ struct LiveMeterView: View {
                         }
                         .frame(minHeight: 110)
                         VStack(alignment: .leading, spacing: 12) {
-                            BalanceBar(label: "Red", value: bal.x - 1, colour: Theme.red)
-                            BalanceBar(label: "Green", value: bal.y - 1, colour: Theme.green)
-                            BalanceBar(label: "Blue", value: bal.z - 1, colour: Theme.blue)
+                            BalanceBar(label: String(localized: "Red"), value: bal.x - 1, colour: Theme.red)
+                            BalanceBar(label: String(localized: "Green"), value: bal.y - 1, colour: Theme.green)
+                            BalanceBar(label: String(localized: "Blue"), value: bal.z - 1, colour: Theme.blue)
                         }
                         if let adv = a.advice {
                             TipRow(tone: (a.de ?? 9) < 1 ? .ok : .todo, text: adv)
                         }
                     } else if let name = a.name, let t = a.tuv {
-                        Eyebrow(text: "Live · colour · \(name.capitalized)")
+                        Eyebrow(text: String(localized: "Live · colour · \(ColourWords.name(name))"))
                         reading(a)
                         GamutChart(dots: [GamutChart.Dot(id: name, uv: a.uv, target: t)], hdr: hdr)
                             .frame(maxWidth: 320, maxHeight: 225)
                             .frame(maxWidth: .infinity)
                         Card {
                             HStack(alignment: .top, spacing: 20) {
-                                figure("Hue", "\(signed(a.hue))°")
-                                figure("Saturation", "\(signed(a.sat))%")
+                                figure(String(localized: "Hue"), String(localized: "\(signed(a.hue))°"))
+                                figure(String(localized: "Saturation"), String(localized: "\(signed(a.sat))%"))
                             }
                         }
                     } else {

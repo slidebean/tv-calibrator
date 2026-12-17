@@ -25,9 +25,9 @@ struct PlayFileCard: View {
         }
     }
 
-    var sourceLabel: String { mode.onYouTube ? "YouTube" : "USB file" }
+    var sourceLabel: String { mode.onYouTube ? String(localized: "YouTube") : String(localized: "USB file") }
 
-    var playLabel: String { fromStart ? "Play on the TV, from the start" : "Play on the TV" }
+    var playLabel: String { fromStart ? String(localized: "Play on the TV, from the start") : String(localized: "Play on the TV") }
 
     /// The video itself on YouTube (or its playlist), or the pattern download.
     var sourceURL: URL? {
@@ -61,14 +61,14 @@ struct PlayFileCard: View {
                     .fixedSize(horizontal: false, vertical: true)
                 if linked {
                     HStack(spacing: 4) {
-                        Text(mode.onYouTube ? "Open on YouTube" : "Get the USB file")
+                        Text(mode.onYouTube ? String(localized: "Open on YouTube") : String(localized: "Get the USB file"))
                         Image(systemName: mode.onYouTube ? "arrow.up.right" : "arrow.down")
                             .font(.system(size: 10, weight: .semibold))
                     }
                     .font(.small)
                     .foregroundStyle(Theme.tealBright)
                 } else {
-                    Text(mode.onYouTube ? "YouTube · on your TV" : "USB file")
+                    Text(mode.onYouTube ? String(localized: "YouTube · on your TV") : String(localized: "USB file"))
                         .font(.small)
                         .secondaryText()
                 }
@@ -84,7 +84,7 @@ struct PlayFileCard: View {
 
     var compactCard: some View {
         VStack(alignment: .leading, spacing: 8) {
-            Text("\(playLabel) · \(mode.label) · \(sourceLabel)")
+            Text(String(localized: "\(playLabel) · \(mode.label) · \(sourceLabel)"))
                 .font(.tiny)
                 .foregroundStyle(Theme.tealBright)
                 .fixedSize(horizontal: false, vertical: true)
@@ -158,8 +158,8 @@ struct MeasuringCard: View {
                 .frame(maxWidth: .infinity)
         }
         WaitingFileCard(file: file, mode: mode)
-        Text(mode.onYouTube ? "Its title starts with \(mode.packPrefix). Ads are fine: the app keeps waiting."
-                            : "Its file name starts with \(mode.packPrefix).")
+        Text(mode.onYouTube ? String(localized: "Its title starts with \(mode.packPrefix). Ads are fine: the app keeps waiting.")
+                            : String(localized: "Its file name starts with \(mode.packPrefix)."))
             .font(.captionBrand)
             .secondaryText()
             .fixedSize(horizontal: false, vertical: true)
@@ -175,7 +175,7 @@ struct MeasuringCard: View {
 
     @ViewBuilder var measuring: some View {
         if showsTitle {
-            Text(current.map { "Measuring \(patchLabel($0.name))" } ?? "Measuring…")
+            Text(current.map { String(localized: "Measuring \(patchLabel($0.name))") } ?? String(localized: "Measuring…"))
                 .stepTitleStyle()
         }
         Card(spacing: 12, hero: true) {
@@ -185,7 +185,7 @@ struct MeasuringCard: View {
                 .frame(maxWidth: .infinity)
                 .frame(height: 130)
                 .animation(.easeInOut(duration: 0.3), value: runner.index)
-            Text("\(doneCount) of \(runner.patches.count) patches")
+            Text(String(localized: "\(doneCount) of \(runner.patches.count) patches"))
                 .font(Font.brand(19, .semibold, relativeTo: .title3))
                 .foregroundStyle(.white)
                 .monospacedDigit()
@@ -203,10 +203,10 @@ struct MeasuringCard: View {
                 }
             }
             .accessibilityElement(children: .ignore)
-            .accessibilityLabel("\(doneCount) of \(runner.patches.count) patches measured")
+            .accessibilityLabel(String(localized: "\(doneCount) of \(runner.patches.count) patches measured"))
             Sparkline(values: runner.recent)
                 .frame(height: 62)
-            Text("Camera sees \(Text(reading).font(.captionStrong).foregroundStyle(.white))")
+            Text(String(localized: "Camera sees \(Text(reading).font(.captionStrong).foregroundStyle(.white))"))
                 .font(.captionBrand)
                 .secondaryText()
         }
@@ -216,7 +216,7 @@ struct MeasuringCard: View {
     }
 
     var reading: String {
-        "\(fmt(runner.latestY, (runner.latestY ?? 0) < 10 ? 2 : 1)) cd/m²"
+        String(localized: "\(fmt(runner.latestY, (runner.latestY ?? 0) < 10 ? 2 : 1)) cd/m²")
     }
 
     func colour(for p: SweepRunner.PatchProgress) -> Color {
@@ -234,7 +234,7 @@ private struct WaitingFileCard: View {
             HStack(spacing: 8) {
                 ModeBadge(mode: mode)
                 Spacer(minLength: 8)
-                Text(mode.onYouTube ? "YouTube · on your TV" : "USB file")
+                Text(mode.onYouTube ? String(localized: "YouTube · on your TV") : String(localized: "USB file"))
                     .font(.small)
                     .secondaryText()
                     .lineLimit(1)

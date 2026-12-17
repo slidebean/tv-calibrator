@@ -29,7 +29,7 @@ final class LabLink: ObservableObject {
     @Published private(set) var host: String?
     @Published private(set) var port = 8765
     @Published private(set) var token: String?
-    @Published private(set) var macName = "your Mac"
+    @Published private(set) var macName = String(localized: "your Mac")
     @Published private(set) var connected = false
     @Published private(set) var lastError = ""
     @Published private(set) var readingsSent = 0
@@ -93,7 +93,7 @@ final class LabLink: ObservableObject {
         browser = b
     }
 
-    static let unreachable = "Couldn't reach the Mac. Check that TV Calibrator is open on it and both are on the same Wi-Fi."
+    static let unreachable = String(localized: "Couldn't reach the Mac. Check that TV Calibrator is open on it and both are on the same Wi-Fi.")
 
     /// Pairs with the code shown in the Mac app's sidebar. Returns nil on success, or a message.
     func pair(mac: FoundMac, code: String) async -> String? {
@@ -134,7 +134,7 @@ final class LabLink: ObservableObject {
                 return nil
             }
             let obj = try? JSONSerialization.jsonObject(with: data) as? [String: Any]
-            return obj?["error"] as? String ?? "The Mac didn't accept the code."
+            return obj?["error"] as? String ?? String(localized: "The Mac didn't accept the code.")
         } catch {
             return Self.unreachable
         }
@@ -200,7 +200,7 @@ final class LabLink: ObservableObject {
         } catch {
             connected = false
             lastError = (error as NSError).code == NSURLErrorTimedOut
-                ? "No answer from \(host):\(port). Check the Mac's firewall and that both are on the same Wi-Fi."
+                ? String(localized: "No answer from \(host):\(port). Check the Mac's firewall and that both are on the same Wi-Fi.")
                 : error.localizedDescription
             return 1_000_000_000
         }
@@ -236,7 +236,7 @@ final class LabLink: ObservableObject {
             if let ap = reading.settings.aperture { body["aperture"] = ap }
             readingsSent += 1
         } else {
-            body["error"] = problem ?? "No reading."
+            body["error"] = problem ?? String(localized: "No reading.")
         }
         await post("/api/phone/reading", body)
     }

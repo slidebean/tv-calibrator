@@ -156,9 +156,9 @@ enum Multipoint: Int, Codable, CaseIterable, Identifiable {
     var id: Int { rawValue }
     var label: String {
         switch self {
-        case .twenty: return "20 points (5%, 10% … 100%)"
-        case .ten: return "10 points (10%, 20% … 100%)"
-        case .none: return "None (2-point only)"
+        case .twenty: return String(localized: "20 points (5%, 10% … 100%)")
+        case .ten: return String(localized: "10 points (10%, 20% … 100%)")
+        case .none: return String(localized: "None (2-point only)")
         }
     }
 }
@@ -166,9 +166,9 @@ enum Multipoint: Int, Codable, CaseIterable, Identifiable {
 extension ColourMenu {
     var label: String {
         switch self {
-        case .rgbSliders: return "Red / Green / Blue sliders"
-        case .hsl: return "Hue / Saturation / Luminance"
-        case .off: return "None"
+        case .rgbSliders: return String(localized: "Red / Green / Blue sliders")
+        case .hsl: return String(localized: "Hue / Saturation / Luminance")
+        case .off: return String(localized: "None")
         }
     }
 }
@@ -187,25 +187,25 @@ enum PanelType: String, Codable, CaseIterable, Identifiable {
     var label: String {
         switch self {
         case .woled: return "OLED"
-        case .qdoled: return "QD-OLED"
-        case .qdlcd: return "Quantum dot LED or mini-LED"
-        case .lcd: return "LED (LCD)"
-        case .rgbled: return "Micro RGB or RGB mini-LED"
+        case .qdoled: return String(localized: "QD-OLED")
+        case .qdlcd: return String(localized: "Quantum dot LED or mini-LED")
+        case .lcd: return String(localized: "LED (LCD)")
+        case .rgbled: return String(localized: "Micro RGB or RGB mini-LED")
         case .plasma: return "Plasma"
-        case .unknown: return "Not sure"
+        case .unknown: return String(localized: "Not sure")
         }
     }
 
     /// Examples, to help pick.
     var detail: String? {
         switch self {
-        case .woled: return "LG OLED, Panasonic, Philips, most Sony OLEDs"
-        case .qdoled: return "Samsung S90 and S95, Sony A95"
-        case .qdlcd: return "QLED, Neo QLED, QNED, Bravia 7 and 9, TCL and Hisense mini-LED"
-        case .lcd: return "Other LED TVs and most monitors"
-        case .rgbled: return "Hisense, Samsung and Sony RGB backlights"
-        case .plasma: return "Panasonic, Pioneer, Samsung, LG plasma"
-        case .unknown: return "Readings will be approximate"
+        case .woled: return String(localized: "LG OLED, Panasonic, Philips, most Sony OLEDs")
+        case .qdoled: return String(localized: "Samsung S90 and S95, Sony A95")
+        case .qdlcd: return String(localized: "QLED, Neo QLED, QNED, Bravia 7 and 9, TCL and Hisense mini-LED")
+        case .lcd: return String(localized: "Other LED TVs and most monitors")
+        case .rgbled: return String(localized: "Hisense, Samsung and Sony RGB backlights")
+        case .plasma: return String(localized: "Panasonic, Pioneer, Samsung, LG plasma")
+        case .unknown: return String(localized: "Readings will be approximate")
         }
     }
 
@@ -224,11 +224,11 @@ enum GamutCheck {
         let over = primaries.filter { $0.sat > 10 || $0.lum > 40 }.count
         let under = primaries.filter { $0.sat < -12 }.count
         guard over >= 2 || under >= 2 else { return nil }
-        let how = over >= 2 ? "stronger" : "weaker"
-        return "Your TV is showing \(how) colours than \(mode.label) uses. That's usually a setting, not something "
-            + "the colour sliders can fix. Check that the picture mode is Filmmaker or Cinema and \(brand.gamutSetting). "
-            + "Playing from an Apple TV or another box? Set it to match the video's dynamic range (Apple TV: Settings › "
-            + "Video and Audio › Match Content › Match Dynamic Range), so the TV gets the video as it is."
+        // Two whole sentences (stronger / weaker), so the words around the comparison agree in every language.
+        if over >= 2 {
+            return String(localized: "Your TV is showing stronger colours than \(mode.label) uses. That's usually a setting, not something the colour sliders can fix. Check that the picture mode is Filmmaker or Cinema and \(brand.gamutSetting). Playing from an Apple TV or another box? Set it to match the video's dynamic range (Apple TV: Settings › Video and Audio › Match Content › Match Dynamic Range), so the TV gets the video as it is.")
+        }
+        return String(localized: "Your TV is showing weaker colours than \(mode.label) uses. That's usually a setting, not something the colour sliders can fix. Check that the picture mode is Filmmaker or Cinema and \(brand.gamutSetting). Playing from an Apple TV or another box? Set it to match the video's dynamic range (Apple TV: Settings › Video and Audio › Match Content › Match Dynamic Range), so the TV gets the video as it is.")
     }
 }
 

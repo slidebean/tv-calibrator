@@ -35,9 +35,9 @@ struct SettingsView: View {
 
     private var profileCard: some View {
         Card(spacing: 12) {
-            Eyebrow(text: "Camera profile")
-            SettingsRow(title: "This iPhone",
-                        detail: profiles.profile == nil ? profiles.model : "\(profiles.model) · \(profiles.profileLabel)",
+            Eyebrow(text: String(localized: "Camera profile"))
+            SettingsRow(title: String(localized: "This iPhone"),
+                        detail: profiles.profile == nil ? profiles.model : String(localized: "\(profiles.model) · \(profiles.profileLabel)"),
                         symbol: "camera")
             if let p = profiles.profile {
                 if profiles.isStandard {
@@ -46,14 +46,14 @@ struct SettingsView: View {
                         .foregroundStyle(Theme.limit)
                         .fixedSize(horizontal: false, vertical: true)
                 }
-                SettingsRow(title: "TVs matched",
-                            detail: "Matched on \(p.stats.tvs.count) TV\(p.stats.tvs.count == 1 ? "" : "s")",
+                SettingsRow(title: String(localized: "TVs matched"),
+                            detail: String(localized: "Matched on \(p.stats.tvs.count) TVs"),
                             symbol: "checkmark")
                 if let u = p.stats.unseen {
-                    SettingsRow(title: "Accuracy: \(p.accuracyWord)", detail: "dE \(fmt(u, 2)) on a new TV",
+                    SettingsRow(title: String(localized: "Accuracy: \(p.accuracyWord)"), detail: String(localized: "dE \(fmt(u, 2)) on a new TV"),
                                 symbol: "info.circle")
                 } else if let a = p.stats.deAvg {
-                    SettingsRow(title: "Accuracy: \(p.accuracyWord)", detail: "dE \(fmt(a, 2)) in training",
+                    SettingsRow(title: String(localized: "Accuracy: \(p.accuracyWord)"), detail: String(localized: "dE \(fmt(a, 2)) in training"),
                                 symbol: "info.circle")
                 }
                 if let ap = p.camera.aperture {
@@ -69,7 +69,7 @@ struct SettingsView: View {
                 Button("Check for a newer profile") { Task { await profiles.refresh() } }
                     .buttonStyle(LinkButtonStyle())
                 if let d = profiles.lastChecked {
-                    Text("Last checked \(d.formatted(date: .abbreviated, time: .shortened))")
+                    Text(String(localized: "Last checked \(d.formatted(date: .abbreviated, time: .shortened))"))
                         .font(.small)
                         .secondaryText()
                 }
@@ -85,7 +85,7 @@ struct SettingsView: View {
 
     private var videosCard: some View {
         Card(spacing: 12) {
-            Eyebrow(text: "Pattern videos")
+            Eyebrow(text: String(localized: "Pattern videos"))
             ForEach([SignalMode.sdr, .hdr10], id: \.self) { m in
                 if let url = links.links.playlist(m) {
                     Link(destination: url) {
@@ -125,19 +125,19 @@ struct SettingsView: View {
 
     private var notificationsCard: some View {
         Card(spacing: 12) {
-            Eyebrow(text: "Notifications and sounds")
+            Eyebrow(text: String(localized: "Notifications and sounds"))
             switch notifications.status {
             case .authorized, .provisional, .ephemeral:
                 Toggle(isOn: $notifications.recheck) {
-                    SettingsRow(title: "Re-check reminders", detail: "Six months after calibrating a screen")
+                    SettingsRow(title: String(localized: "Re-check reminders"), detail: String(localized: "Six months after calibrating a screen"))
                 }
                 if Notifications.pushConfigured {
                     Toggle(isOn: $notifications.videos) {
-                        SettingsRow(title: "New Slidebean videos", detail: "When a new video goes up on YouTube")
+                        SettingsRow(title: String(localized: "New Slidebean videos"), detail: String(localized: "When a new video goes up on YouTube"))
                     }
                 }
             case .denied:
-                SettingsRow(title: "Notifications are off", detail: "Turn them on for TV Calibrator in the iPhone's Settings",
+                SettingsRow(title: String(localized: "Notifications are off"), detail: String(localized: "Turn them on for TV Calibrator in the iPhone's Settings"),
                             symbol: "bell.slash")
                 if let url = URL(string: UIApplication.openNotificationSettingsURLString) {
                     Link("Open Settings", destination: url)
@@ -149,7 +149,7 @@ struct SettingsView: View {
                     .buttonStyle(LinkButtonStyle())
             }
             Toggle(isOn: $sounds) {
-                SettingsRow(title: "Sounds", detail: "A chime when a setting reaches its target")
+                SettingsRow(title: String(localized: "Sounds"), detail: String(localized: "A chime when a setting reaches its target"))
             }
         }
         .task { await notifications.refreshStatus() }
@@ -162,7 +162,7 @@ struct SettingsView: View {
             SettingsRow(title: "TV Calibrator by Slidebean", detail: "Version \(version)", symbol: "info.circle")
             if let ig = links.links.instagramURL {
                 Link(destination: ig) {
-                    SettingsRow(title: "Questions or feedback?", detail: "Send us a message on Instagram",
+                    SettingsRow(title: String(localized: "Questions or feedback?"), detail: String(localized: "Send us a message on Instagram"),
                                 symbol: "bubble.left")
                 }
                 .buttonStyle(.plain)

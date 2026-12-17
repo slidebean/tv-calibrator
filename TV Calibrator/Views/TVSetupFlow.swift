@@ -24,8 +24,8 @@ struct TVSetupFlow: View {
     var body: some View {
         NavigationStack {
             ScrollView {
-                Walkthrough(pages: pages, finishTitle: tv == nil ? "Add this screen" : "Save",
-                            section: "Screen details",
+                Walkthrough(pages: pages, finishTitle: tv == nil ? String(localized: "Add this screen") : String(localized: "Save"),
+                            section: String(localized: "Screen details"),
                             canAdvance: { i in i != 0 || !trimmedName.isEmpty }) {
                     save()
                 }
@@ -35,7 +35,7 @@ struct TVSetupFlow: View {
             .scrollDismissesKeyboard(.interactively)
             .screenBackground()
             .pinnedActionHost()
-            .navigationTitle(tv == nil ? "Add a Screen" : "Screen settings")
+            .navigationTitle(tv == nil ? String(localized: "Add a Screen") : String(localized: "Screen settings"))
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
                 ToolbarItem(placement: .cancellationAction) {
@@ -52,19 +52,19 @@ struct TVSetupFlow: View {
     var pages: [WalkPage] {
         [
             WalkPage(symbol: "", title: "Which screen is this?",
-                     text: "You can change these details later.",
+                     text: String(localized: "You can change these details later."),
                      extra: AnyView(nameAndBrand)),
             WalkPage(symbol: "", title: "What kind of screen is it?",
-                     text: "The camera reads each kind differently. The model name or the box usually says.",
+                     text: String(localized: "The camera reads each kind differently. The model name or the box usually says."),
                      extra: AnyView(PanelChoice(selection: $panel))),
             WalkPage(symbol: "", title: "Its white balance menu",
-                     text: "On the TV, open \(brand.whiteBalancePath)",
+                     text: String(localized: "On the TV, open \(brand.whiteBalancePath)"),
                      extra: AnyView(VStack(spacing: 12) {
                          WalkArtPanel(height: 130) { WhiteBalanceArt(points: multipoint.artPoints) }
                          MultipointChoice(brand: brand, selection: $multipoint, known: $multipointKnown)
                      })),
             WalkPage(symbol: "", title: "Its colour menu",
-                     text: "On the TV, open \(brand.colourMenuPath). Which controls can you see?",
+                     text: String(localized: "On the TV, open \(brand.colourMenuPath). Which controls can you see?"),
                      extra: AnyView(VStack(spacing: 12) {
                          WalkArtPanel(height: 130) { ColourMenuArt(menu: colourMenu) }
                          ColourMenuChoice(brand: brand, selection: $colourMenu, known: $colourMenuKnown)
@@ -266,7 +266,7 @@ struct MultipointChoice: View {
         VStack(spacing: 12) {
             ForEach([Multipoint.none, .ten, .twenty]) { m in
                 ChoiceTile(title: title(m), detail: detail(m),
-                           note: m == brand.multipoint ? "Usual for \(brand.label)" : nil,
+                           note: m == brand.multipoint ? String(localized: "Usual for \(brand.label)") : nil,
                            selected: known && selection == m) {
                     Image(systemName: "slider.vertical.3")
                 } action: {
@@ -274,7 +274,7 @@ struct MultipointChoice: View {
                     known = true
                 }
             }
-            ChoiceTile(title: "Not sure: ask me when we get there", selected: !known) {
+            ChoiceTile(title: String(localized: "Not sure: ask me when we get there"), selected: !known) {
                 Image(systemName: "slider.vertical.3")
             } action: {
                 known = false
@@ -285,15 +285,15 @@ struct MultipointChoice: View {
 
     func title(_ m: Multipoint) -> String {
         switch m {
-        case .none: return "Only 2 points"
-        case .ten: return "10 points"
-        case .twenty: return "20 points"
+        case .none: return String(localized: "Only 2 points")
+        case .ten: return String(localized: "10 points")
+        case .twenty: return String(localized: "20 points")
         }
     }
 
     func detail(_ m: Multipoint) -> String {
         switch m {
-        case .none: return "Gain and \(brand.offsetName)"
+        case .none: return String(localized: "Gain and \(brand.offsetName)")
         case .ten: return "10%, 20% … 100%"
         case .twenty: return "5%, 10% … 100%"
         }
@@ -309,7 +309,7 @@ struct ColourMenuChoice: View {
     var body: some View {
         VStack(spacing: 12) {
             ForEach([ColourMenu.hsl, .rgbSliders, .off], id: \.self) { c in
-                ChoiceTile(title: title(c), note: c == brand.colourMenu ? "Usual for \(brand.label)" : nil,
+                ChoiceTile(title: title(c), note: c == brand.colourMenu ? String(localized: "Usual for \(brand.label)") : nil,
                            selected: known && selection == c) {
                     Image(systemName: "slider.horizontal.3")
                 } action: {
@@ -317,7 +317,7 @@ struct ColourMenuChoice: View {
                     known = true
                 }
             }
-            ChoiceTile(title: "Not sure", selected: !known) {
+            ChoiceTile(title: String(localized: "Not sure"), selected: !known) {
                 Image(systemName: "slider.horizontal.3")
             } action: {
                 known = false
@@ -329,8 +329,8 @@ struct ColourMenuChoice: View {
     func title(_ c: ColourMenu) -> String {
         switch c {
         case .hsl: return brand.cmsMenuLabel
-        case .rgbSliders: return "Red / Green / Blue"
-        case .off: return "No colour menu"
+        case .rgbSliders: return String(localized: "Red / Green / Blue")
+        case .off: return String(localized: "No colour menu")
         }
     }
 }
@@ -347,10 +347,10 @@ struct MenuQuestionCard: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: 12) {
-            Text(colours ? "First: your TV’s colour menu" : "First: your TV’s white balance menu")
+            Text(colours ? String(localized: "First: your TV’s colour menu") : String(localized: "First: your TV’s white balance menu"))
                 .stepTitleStyle()
-            Text(colours ? "On the TV, open \(tv.brand.colourMenuPath). Which sliders does each colour have?"
-                 : "On the TV, open \(tv.brand.whiteBalancePath) and look for a 10 or 20 point option. Which does it have?")
+            Text(colours ? String(localized: "On the TV, open \(tv.brand.colourMenuPath). Which sliders does each colour have?")
+                 : String(localized: "On the TV, open \(tv.brand.whiteBalancePath) and look for a 10 or 20 point option. Which does it have?"))
                 .font(.bodyBrand)
                 .secondaryText()
                 .lineSpacing(4)
@@ -364,7 +364,7 @@ struct MenuQuestionCard: View {
             }
         }
         .frame(maxWidth: .infinity, alignment: .leading)
-        .pinnedAction("Continue", enabled: known) {
+        .pinnedAction(String(localized: "Continue"), enabled: known) {
             var t = tv
             if colours {
                 t.colourMenu = colourMenu

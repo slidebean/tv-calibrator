@@ -70,8 +70,8 @@ extension SignalMode {
 
     /// Where a pattern file comes from, in words.
     var patternSource: String {
-        onYouTube ? "in the \(label) playlist on YouTube"
-            : "from the \(label) download (USB stick or a media app)"
+        onYouTube ? String(localized: "in the \(label) playlist on YouTube")
+            : String(localized: "from the \(label) download (USB stick or a media app)")
     }
 }
 

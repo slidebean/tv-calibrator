@@ -278,7 +278,7 @@ public enum AutoCalibration {
                 let d = dq.map { (id: $0.id, level: $0.level, value: $0.v(C) / g) }
                 let top = d.filter { $0.level >= 0.7 }.map { $0.value }
                 if !top.isEmpty && top.reduce(0, +) / Double(top.count) < relMin {
-                    st.notes.append("\(C)-Gain barely changed the picture during learning - using a safe default.")
+                    st.notes.append(String(localized: "\(C)-Gain barely changed the picture during learning - using a safe default."))
                 }
                 relG[C] = smooth(d, lo: relMin * 0.5, hi: relMax)
             }
@@ -532,14 +532,13 @@ public enum AutoCalibration {
             if sens.k == nil {
                 sens.k = 0.004      // never learned (e.g. a primary wasn't measured): start cautious
                 if sens.kScale == nil { sens.kScale = 1.0 }
-                notes.append("Colour corrections are starting from an estimate for this TV; they'll sharpen with each round.")
+                notes.append(String(localized: "Colour corrections are starting from an estimate for this TV; they'll sharpen with each round."))
             }
             let k = (sens.k ?? 0.004) * (sens.kScale ?? 1)
             let meas = st.rounds[st.rounds.count - 1].meas
             let missing = ["RED", "GREEN", "BLUE"].filter { meas[$0] == nil }.map { $0.capitalized }
             if !missing.isEmpty {
-                notes.append("\(missing.joined(separator: ", ")) couldn't be measured this round, so its own slider isn't "
-                             + "adjusted and the other colours use its ideal value instead.")
+                notes.append(String(localized: "\(missing.joined(separator: ", ")) couldn't be measured this round, so its own slider isn't adjusted and the other colours use its ideal value instead."))
             }
             if let M = colourBasis(meas, hdr: hdr) {
                 for col in rep.colours {
@@ -555,16 +554,13 @@ public enum AutoCalibration {
             let hsl = hslPrescribe(&sens, rep)
             changes.merge(hsl) { _, new in new }
             if !hsl.isEmpty && sens.hslLearned.isEmpty {
-                notes.append("Colour changes start small: the app learns from the next round how much one click of "
-                             + "hue, saturation and brightness moves on this TV, and which way.")
+                notes.append(String(localized: "Colour changes start small: the app learns from the next round how much one click of hue, saturation and brightness moves on this TV, and which way."))
             }
         case .off:
             break
         }
         if sens.p20Dead.count >= 2 {
-            notes.append("The 20-point controls on this TV don't move the steps the app expects (for example, many "
-                         + "clicks at one point barely changed that step). The app sticks to 2-point here; fine-tune "
-                         + "by hand with the Live meter if you need to.")
+            notes.append(String(localized: "The 20-point controls on this TV don't move the steps the app expects (for example, many clicks at one point barely changed that step). The app sticks to 2-point here; fine-tune by hand with the Live meter if you need to."))
         }
         return (stage, changes, notes)
     }
@@ -580,10 +576,10 @@ public enum AutoCalibration {
     }
 
     static func describeSetup(_ s: RoundSetup) -> String {
-        let src = ["video": "the pattern video", "iphone": "the iPhone showing the patches"][s.source] ?? "?"
-        var met = ["hl": "the Display Plus HL", "iphone": "the iPhone camera"][s.meter] ?? "?"
+        let src = ["video": String(localized: "the pattern video"), "iphone": String(localized: "the iPhone showing the patches")][s.source] ?? "?"
+        var met = ["hl": String(localized: "the Display Plus HL"), "iphone": String(localized: "the iPhone camera")][s.meter] ?? "?"
         if s.meter == "iphone", let phone = s.phone, !phone.isEmpty { met += " (\(phone))" }
-        return "\(src) and \(met)"
+        return String(localized: "\(src) and \(met)")
     }
 
     /// After a measurement has been appended to `st.rounds`: learn, analyse and decide what to ask for next.
@@ -595,9 +591,7 @@ public enum AutoCalibration {
             var plan = Plan(report: Analysis.analyse(cur.meas, hdr: hdr))
             plan.banner = .undo
             plan.discard = true
-            plan.message = "This round was measured with \(describeSetup(cs)), but the last one used "
-                + "\(describeSetup(ps)). Run it again with \(describeSetup(ps)) so the app can compare like with like. "
-                + "(This round wasn't kept.)"
+            plan.message = String(localized: "This round was measured with \(describeSetup(cs)), but the last one used \(describeSetup(ps)). Run it again with \(describeSetup(ps)) so the app can compare like with like. (This round wasn't kept.)")
             return plan
         }
         // A big jump in white means something other than the calibration controls changed.
@@ -607,10 +601,7 @@ public enum AutoCalibration {
                 var plan = Plan(report: Analysis.analyse(cur.meas, hdr: hdr))
                 plan.banner = .undo
                 plan.discard = true
-                plan.message = "White is now \(String(format: "%.0f", w.y)) cd/m², but it was \(String(format: "%.0f", pw.y)) "
-                    + "cd/m² last round. The white balance and colour controls can't do that, so another setting changed: "
-                    + "picture mode, brightness, peak brightness, energy saving or the light sensor. Put it back and run the "
-                    + "round again, or start over if you meant to change it. (This round wasn't kept.)"
+                plan.message = "White is now \(String(format: "%.0f", w.y)) cd/m², but it was \(String(format: "%.0f", pw.y)) cd/m² last round. The white balance and colour controls can't do that, so another setting changed: picture mode, brightness, peak brightness, energy saving or the light sensor. Put it back and run the round again, or start over if you meant to change it. (This round wasn't kept.)"
                 return plan
             }
         }
@@ -619,7 +610,7 @@ public enum AutoCalibration {
         var plan = Plan(report: rep)
         plan.notes = st.notes
         if rep.greys.isEmpty {
-            plan.message = "No usable greyscale readings this round."
+            plan.message = String(localized: "No usable greyscale readings this round.")
             return plan
         }
         switch nextStep(st) {
@@ -627,15 +618,15 @@ public enum AutoCalibration {
             plan.kind = .probeGain
             plan.changes = gainProbe(cms)
             plan.banner = .learn
-            plan.title = "Learning round 1 of 2 - make exactly these changes, then run again"
-            plan.message = "Test nudges: the app measures how Red and Blue GAIN respond on this TV (green stays put)."
+            plan.title = String(localized: "Learning round 1 of 2 - make exactly these changes, then run again")
+            plan.message = String(localized: "Test nudges: the app measures how Red and Blue GAIN respond on this TV (green stays put).")
             return plan
         case .probeOffset:
             plan.kind = .probeOffset
             plan.changes = offsetProbe()
             plan.banner = .learn
-            plan.title = "Learning round 2 of 2 - make exactly these changes, then run again"
-            plan.message = "This puts the gains back where they were and nudges the OFFSETS instead."
+            plan.title = String(localized: "Learning round 2 of 2 - make exactly these changes, then run again")
+            plan.message = String(localized: "This puts the gains back where they were and nudges the OFFSETS instead.")
             return plan
         case .correct, .undo:
             break
@@ -647,7 +638,7 @@ public enum AutoCalibration {
             plan.kind = .undo
             plan.changes = applied.mapValues { -$0 }
             plan.banner = .undo
-            plan.title = "Last round made things worse - undo it with these, then run again"
+            plan.title = String(localized: "Last round made things worse - undo it with these, then run again")
             return plan
         }
         let prescribed = prescribe(&st, rep, hdr: hdr, points: points, cms: cms, prevRep: prevRep)
@@ -662,10 +653,7 @@ public enum AutoCalibration {
             let before = Analysis.analyse(st.rounds[fine[fine.count - 2]].meas, hdr: hdr)
             if Analysis.greyAverage(rep, hdr: hdr) > 0.9 * Analysis.greyAverage(before, hdr: hdr) {
                 changes = changes.filter { !$0.key.hasPrefix("p20:") }
-                plan.notes.append("The last 20-point rounds didn't improve the greyscale (dE "
-                                  + "\(String(format: "%.1f", Analysis.greyAverage(before, hdr: hdr))) -> "
-                                  + "\(String(format: "%.1f", Analysis.greyAverage(rep, hdr: hdr)))), so the app has stopped "
-                                  + "adjusting it: further changes would be chasing measurement noise or the TV's own processing.")
+                plan.notes.append("The last 20-point rounds didn't improve the greyscale (dE \(String(format: "%.1f", Analysis.greyAverage(before, hdr: hdr))) -> \(String(format: "%.1f", Analysis.greyAverage(rep, hdr: hdr)))), so the app has stopped adjusting it: further changes would be chasing measurement noise or the TV's own processing.")
             }
         }
         // Same for colours: two rounds of colour changes that didn't help -> stop changing colours.
@@ -677,9 +665,7 @@ public enum AutoCalibration {
             let before = Analysis.analyse(st.rounds[colRounds[colRounds.count - 2]].meas, hdr: hdr)
             if Analysis.colourAverage(rep) > 0.9 * Analysis.colourAverage(before) {
                 changes = changes.filter { !isColourKey($0.key) }
-                plan.notes.append("The last colour changes didn't improve the colours (dE "
-                                  + "\(String(format: "%.1f", Analysis.colourAverage(before))) -> "
-                                  + "\(String(format: "%.1f", Analysis.colourAverage(rep)))), so the app has stopped adjusting them.")
+                plan.notes.append("The last colour changes didn't improve the colours (dE \(String(format: "%.1f", Analysis.colourAverage(before))) -> \(String(format: "%.1f", Analysis.colourAverage(rep)))), so the app has stopped adjusting them.")
             }
         }
         let avgG = Analysis.greyAverage(rep, hdr: hdr), maxG = Analysis.greyMax(rep, hdr: hdr)
@@ -688,12 +674,12 @@ public enum AutoCalibration {
         let good = avgG < 1.2 && maxG < 2.5 && avgC < 2.0 && maxC < 3.0
         if good || changes.isEmpty {
             plan.done = true
-            plan.message = good ? "Done - greyscale and colours are on target."
+            plan.message = good ? String(localized: "Done - greyscale and colours are on target.")
                 : "That's as close as this TV's controls get (grey dE \(String(format: "%.1f", avgG)), colour dE \(String(format: "%.1f", avgC)))."
             return plan
         }
-        var title = stage == .twoPoint ? "Corrections - 2-point white balance"
-            : "Corrections - fine-tune with the 20-point controls"
+        var title = stage == .twoPoint ? String(localized: "Corrections - 2-point white balance")
+            : String(localized: "Corrections - fine-tune with the 20-point controls")
         if changes.keys.contains(where: { $0.hasPrefix("cms:") }) { title += " + colours" }
         plan.kind = .correct
         plan.changes = changes
@@ -739,7 +725,7 @@ public enum ChangeTables {
     /// Groups change keys into the TV's menus, in the order the TV shows them.
     public static func menus(_ changes: [String: Int], points: Int) -> [ChangeMenu] {
         var out: [ChangeMenu] = []
-        let rgb = ["Red", "Green", "Blue"]
+        let rgb = [String(localized: "Red"), String(localized: "Green"), String(localized: "Blue")]
         func v(_ k: String) -> Int { changes[k] ?? 0 }
         // 2-point
         var two: [ChangeRow] = []
@@ -773,7 +759,7 @@ public enum ChangeTables {
         let hsl = Patterns.menuOrder.filter { c in changes.keys.contains(where: { $0.hasPrefix("hsl:\(c):") }) }
         if !hsl.isEmpty {
             out.append(ChangeMenu(id: "hsl", title: "Color Management", subtitle: "per colour",
-                                  columns: ["Hue", "Saturation", "Brightness"],
+                                  columns: [String(localized: "Hue"), String(localized: "Saturation"), String(localized: "Brightness")],
                                   rows: hsl.map { c in ChangeRow(id: c, label: c.capitalized,
                                                                  values: ["hue", "sat", "lum"].map { v("hsl:\(c):\($0)") }) }))
         }
