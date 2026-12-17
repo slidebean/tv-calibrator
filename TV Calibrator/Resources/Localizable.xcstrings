@@ -1,0 +1,6086 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "%@  %@": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ %2$@"
+          }
+        }
+      }
+    },
+    "%@ Is the right file playing, with the camera pointed at the centre?": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ O arquivo certo está passando, com a câmera apontada para o centro?"
+          }
+        }
+      }
+    },
+    "%@ calibrated": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Calibrado: %@"
+          }
+        }
+      }
+    },
+    "%@ cd/m²": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ cd/m²"
+          }
+        }
+      }
+    },
+    "%@ dE": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ dE"
+          }
+        }
+      }
+    },
+    "%@ expected. Nothing was saved.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Era esperado %@. Nada foi salvo."
+          }
+        }
+      }
+    },
+    "%@ in progress": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ em andamento"
+          }
+        }
+      }
+    },
+    "%@ is %@%% too strong: lower %@ about %lld clicks, then watch the bar.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ is %2$@%% too strong: lower %3$@ about %#@n@, then watch the bar."
+          },
+          "substitutions": {
+            "n": {
+              "argNum": 4,
+              "formatSpecifier": "lld",
+              "variations": {
+                "plural": {
+                  "one": {
+                    "stringUnit": {
+                      "state": "translated",
+                      "value": "%arg click"
+                    }
+                  },
+                  "other": {
+                    "stringUnit": {
+                      "state": "translated",
+                      "value": "%arg clicks"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ está %2$@%% forte demais: diminua %3$@ cerca de %#@n@ e observe a barra."
+          },
+          "substitutions": {
+            "n": {
+              "argNum": 4,
+              "formatSpecifier": "lld",
+              "variations": {
+                "plural": {
+                  "one": {
+                    "stringUnit": {
+                      "state": "translated",
+                      "value": "%arg clique"
+                    }
+                  },
+                  "other": {
+                    "stringUnit": {
+                      "state": "translated",
+                      "value": "%arg cliques"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%@ is %@%% too weak: raise %@ about %lld clicks, then watch the bar.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ is %2$@%% too weak: raise %3$@ about %#@n@, then watch the bar."
+          },
+          "substitutions": {
+            "n": {
+              "argNum": 4,
+              "formatSpecifier": "lld",
+              "variations": {
+                "plural": {
+                  "one": {
+                    "stringUnit": {
+                      "state": "translated",
+                      "value": "%arg click"
+                    }
+                  },
+                  "other": {
+                    "stringUnit": {
+                      "state": "translated",
+                      "value": "%arg clicks"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ está %2$@%% fraco demais: aumente %3$@ cerca de %#@n@ e observe a barra."
+          },
+          "substitutions": {
+            "n": {
+              "argNum": 4,
+              "formatSpecifier": "lld",
+              "variations": {
+                "plural": {
+                  "one": {
+                    "stringUnit": {
+                      "state": "translated",
+                      "value": "%arg clique"
+                    }
+                  },
+                  "other": {
+                    "stringUnit": {
+                      "state": "translated",
+                      "value": "%arg cliques"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%@ is on target": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ está no alvo"
+          }
+        }
+      }
+    },
+    "%@ is on target. Nice.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ está no alvo. Muito bem."
+          }
+        }
+      }
+    },
+    "%@ isn't on target yet": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ ainda não está no alvo"
+          }
+        }
+      }
+    },
+    "%@ needs a USB drive": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ precisa de um pen drive"
+          }
+        }
+      }
+    },
+    "%@ on the %lld%% control": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ no controle de %2$lld%%"
+          }
+        }
+      }
+    },
+    "%@ on the multipoint control": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ no controle multiponto"
+          }
+        }
+      }
+    },
+    "%@ v%lld": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ v%2$lld"
+          }
+        }
+      }
+    },
+    "%@ v%lld (%@)": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ v%2$lld (%3$@)"
+          }
+        }
+      }
+    },
+    "%@ · %@": {},
+    "%@ · %@ · %@": {},
+    "%@ · calibration results": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ · resultados da calibração"
+          }
+        }
+      }
+    },
+    "%@ · tap a step to jump": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ · toque em uma etapa para ir até ela"
+          }
+        }
+      }
+    },
+    "%@ → %@ dE": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ → %2$@ dE"
+          }
+        }
+      }
+    },
+    "%@%%": {},
+    "%@, as close as this TV gets": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@, o mais perto que esta TV chega"
+          }
+        }
+      }
+    },
+    "%@, done": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@, concluído"
+          }
+        }
+      }
+    },
+    "%@, profile v%lld%@ - accuracy: %@": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@, perfil v%2$lld%3$@ - precisão: %4$@"
+          }
+        }
+      }
+    },
+    "%@, step %lld%@": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@, etapa %2$lld%3$@"
+          }
+        }
+      }
+    },
+    "%@-%@": {},
+    "%@: %@": {},
+    "%@: %@, on target": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@: %2$@, no alvo"
+          }
+        }
+      }
+    },
+    "%@: as close as this TV gets (its controls were at their limit).": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@: o mais perto que esta TV chega (os controles dela estavam no limite)."
+          }
+        }
+      }
+    },
+    "%@°": {},
+    "%dx%d %@": {},
+    "%lld": {},
+    "%lld of %lld": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld de %2$lld"
+          }
+        }
+      }
+    },
+    "%lld of %lld colours on target": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld de %2$lld cores no alvo"
+          }
+        }
+      }
+    },
+    "%lld of %lld patches": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld de %2$lld quadros"
+          }
+        }
+      }
+    },
+    "%lld of %lld patches measured": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld de %2$lld quadros medidos"
+          }
+        }
+      }
+    },
+    "%lld of %lld steps": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld de %2$lld etapas"
+          }
+        }
+      }
+    },
+    "%lld of 4 setup checks complete": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld de 4 verificações da configuração concluídas"
+          }
+        }
+      }
+    },
+    "%lld sliders": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld controles"
+          }
+        }
+      }
+    },
+    "%lld%%": {},
+    "%lldx%lld": {},
+    "**Now put them back.** Set those four controls back to where they were (−10 each) before fine-tuning.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "**Agora volte tudo.** Devolva esses quatro controles ao valor que tinham (−10 em cada) antes do ajuste fino."
+          }
+        }
+      }
+    },
+    "**Out of reach:** to match exactly, %@ would need %@ below zero. %@ sits beyond what this TV's %@ can mix, so that slider stops helping once it reaches zero. The best this colour can get is about **dE %@**. When you're there, use **Can't get closer**.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "**Fora de alcance:** para igualar exatamente, %1$@ precisaria de %2$@ abaixo de zero. %3$@ fica além do que %4$@ da TV conseguem misturar, então esse controle deixa de ajudar ao chegar a zero. O melhor que essa cor consegue é cerca de **dE %5$@**. Quando chegar lá, use **Não chega mais perto**."
+          }
+        }
+      }
+    },
+    "+%lld": {},
+    ", RAW photos %@": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": ", fotos RAW %@"
+          }
+        }
+      }
+    },
+    "1 · Camera profile": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 · Perfil da câmera"
+          }
+        }
+      }
+    },
+    "10 points": {
+      "comment": "The 10-point multipoint white balance setting of a TV (ten grey levels). Names a TV control.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "10 pontos"
+          }
+        }
+      }
+    },
+    "10 points (10%, 20% … 100%)": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "10 pontos (10%, 20% … 100%)"
+          }
+        }
+      }
+    },
+    "100 nits": {
+      "comment": "A brightness level of 100 nits, as a short label under a pattern. Keep the number and the unit.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "100 nits"
+          }
+        }
+      }
+    },
+    "15–30 cm · facing the centre": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "15–30 cm · de frente"
+          }
+        }
+      }
+    },
+    "2 · Start camera": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "2 · Ligar a câmera"
+          }
+        }
+      }
+    },
+    "20 points": {
+      "comment": "The 20-point multipoint white balance setting of a TV (twenty grey levels). Names a TV control.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "20 pontos"
+          }
+        }
+      }
+    },
+    "20 points (5%, 10% … 100%)": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "20 pontos (5%, 10% … 100%)"
+          }
+        }
+      }
+    },
+    "20–30 min": {
+      "comment": "How long a session takes, as a range of minutes. Short.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "20–30 min"
+          }
+        }
+      }
+    },
+    "3 · Measure darkness": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "3 · Medir o escuro"
+          }
+        }
+      }
+    },
+    "4 setup checks complete": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "4 verificações da configuração concluídas"
+          }
+        }
+      }
+    },
+    "4 · Place the phone": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "4 · Posicionar o celular"
+          }
+        }
+      }
+    },
+    "?": {},
+    "A TV's “40%” control often moves a different grey. This finds where each one really acts.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O controle de “40%%” de uma TV muitas vezes move outro cinza. Isto descobre onde cada um realmente age."
+          }
+        }
+      }
+    },
+    "A before and after score at the end": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uma nota de antes e depois no fim"
+          }
+        }
+      }
+    },
+    "A chime when a setting reaches its target": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Um sinal sonoro quando um ajuste chega ao alvo"
+          }
+        }
+      }
+    },
+    "A dark room": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Um ambiente escuro"
+          }
+        }
+      }
+    },
+    "A good result": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Um bom resultado"
+          }
+        }
+      }
+    },
+    "A hand's length (15–30 cm) from the TV, facing its middle, not touching the screen.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A um palmo (15–30 cm) da TV, de frente para o meio dela, sem encostar na tela."
+          }
+        }
+      }
+    },
+    "A hand's length (15–30 cm) from the TV, square to it, level with the centre. The grey patch should fill the yellow box with room to spare.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A um palmo (15–30 cm) da TV, de frente para ela, na altura do centro. O quadro cinza deve preencher a caixa amarela com folga."
+          }
+        }
+      }
+    },
+    "A minute, before your first reading.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Um minuto, antes da sua primeira leitura."
+          }
+        }
+      }
+    },
+    "A more natural picture.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uma imagem mais natural."
+          }
+        }
+      }
+    },
+    "A phone on a stand, 15 to 30 centimetres from the TV, facing the grey patch in the middle": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Um celular em um suporte, a 15 a 30 centímetros da TV, de frente para o quadro cinza no meio"
+          }
+        }
+      }
+    },
+    "A very good result": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Um resultado muito bom"
+          }
+        }
+      }
+    },
+    "Access our tools before anyone else": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Acesse nossas ferramentas antes de todo mundo"
+          }
+        }
+      }
+    },
+    "Accuracy: %@": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Precisão: %@"
+          }
+        }
+      }
+    },
+    "Add a Screen": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adicionar uma tela"
+          }
+        }
+      }
+    },
+    "Add this screen": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adicionar esta tela"
+          }
+        }
+      }
+    },
+    "Adjust Red and Blue %@": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajuste Red e Blue %@"
+          }
+        }
+      }
+    },
+    "Adjust Red and Blue on the %lld%% control": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajuste Red e Blue no controle de %lld%%"
+          }
+        }
+      }
+    },
+    "Adjust Red and Blue on the control nearest this grey": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajuste Red e Blue no controle mais próximo deste cinza"
+          }
+        }
+      }
+    },
+    "Advanced": {
+      "comment": "Section title in the screen's settings, for the rarely needed options.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avançado"
+          }
+        }
+      }
+    },
+    "Advanced formats": {
+      "comment": "Option that shows the less common signal formats of a TV (HDR10+ and others). A heading.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Formatos avançados"
+          }
+        }
+      }
+    },
+    "Advanced: do SDR and HDR10 first. %@ has its own settings on the TV.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avançado: faça antes o SDR e o HDR10. O %@ tem ajustes próprios na TV."
+          }
+        }
+      }
+    },
+    "After": {
+      "comment": "Heading of the results column with the measurement after the corrections (the pair of Before).",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Depois"
+          }
+        }
+      }
+    },
+    "An iPhone isn't a professional meter. On %@ screens this one's readings typically land within about %@ dE of one, so smaller differences may not be real.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Um iPhone não é um medidor profissional. Em telas %1$@, as leituras deste costumam ficar a cerca de %2$@ dE de um medidor profissional, então diferenças menores podem não ser reais."
+          }
+        }
+      }
+    },
+    "Average of %lld readings (needs %lld to call it steady) · latest %@ cd/m²": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Average of %#@n@ (needs %2$lld to call it steady) · latest %3$@ cd/m²"
+          },
+          "substitutions": {
+            "n": {
+              "argNum": 1,
+              "formatSpecifier": "lld",
+              "variations": {
+                "plural": {
+                  "one": {
+                    "stringUnit": {
+                      "state": "translated",
+                      "value": "%arg reading"
+                    }
+                  },
+                  "other": {
+                    "stringUnit": {
+                      "state": "translated",
+                      "value": "%arg readings"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Média de %#@n@ (precisa de %2$lld para considerar estável) · última %3$@ cd/m²"
+          },
+          "substitutions": {
+            "n": {
+              "argNum": 1,
+              "formatSpecifier": "lld",
+              "variations": {
+                "plural": {
+                  "one": {
+                    "stringUnit": {
+                      "state": "translated",
+                      "value": "%arg leitura"
+                    }
+                  },
+                  "other": {
+                    "stringUnit": {
+                      "state": "translated",
+                      "value": "%arg leituras"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "Average of %lld readings · latest %@ cd/m²": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Average of %#@n@ · latest %2$@ cd/m²"
+          },
+          "substitutions": {
+            "n": {
+              "argNum": 1,
+              "formatSpecifier": "lld",
+              "variations": {
+                "plural": {
+                  "one": {
+                    "stringUnit": {
+                      "state": "translated",
+                      "value": "%arg reading"
+                    }
+                  },
+                  "other": {
+                    "stringUnit": {
+                      "state": "translated",
+                      "value": "%arg readings"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Média de %#@n@ · última %2$@ cd/m²"
+          },
+          "substitutions": {
+            "n": {
+              "argNum": 1,
+              "formatSpecifier": "lld",
+              "variations": {
+                "plural": {
+                  "one": {
+                    "stringUnit": {
+                      "state": "translated",
+                      "value": "%arg leitura"
+                    }
+                  },
+                  "other": {
+                    "stringUnit": {
+                      "state": "translated",
+                      "value": "%arg leituras"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "BEFORE → AFTER": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ANTES → DEPOIS"
+          }
+        }
+      }
+    },
+    "Back": {
+      "comment": "Button that goes back one step.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voltar"
+          }
+        }
+      }
+    },
+    "Back to the check": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voltar à verificação"
+          }
+        }
+      }
+    },
+    "Before": {
+      "comment": "Heading of the results column with the measurement before any correction (the pair of After).",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Antes"
+          }
+        }
+      }
+    },
+    "Before faded · after solid · flat target line": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Antes esmaecido · depois cheio · linha reta do alvo"
+          }
+        }
+      }
+    },
+    "Before → after · %@": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Antes → depois · %@"
+          }
+        }
+      }
+    },
+    "Blue": {
+      "comment": "A colour's name on its own, as in a list or a label.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Azul"
+          }
+        }
+      }
+    },
+    "Blurry on purpose: it averages out the TV's pixels": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Desfocado de propósito: assim tira a média dos pixels da TV"
+          }
+        }
+      }
+    },
+    "Both channels are on target. Keep these TV settings.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Os dois canais estão no alvo. Mantenha estes ajustes da TV."
+          }
+        }
+      }
+    },
+    "Brand": {
+      "comment": "The TV maker, as the name of a setting. Below it the person picks Samsung, LG and so on.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Marca"
+          }
+        }
+      }
+    },
+    "Bright end": {
+      "comment": "The bright end of the grey scale (the lightest greys), a column or row head. Short: it must fit at the largest text size.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Parte clara"
+          }
+        }
+      }
+    },
+    "Bring %@ onto its ring": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Leve %@ até o anel"
+          }
+        }
+      }
+    },
+    "Bring the dot into the ring": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Leve o ponto para dentro do anel"
+          }
+        }
+      }
+    },
+    "Calibrate %@ anyway": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Calibrar %@ mesmo assim"
+          }
+        }
+      }
+    },
+    "Calibrate in order: SDR, HDR10, HDR10+, Dolby Vision. Now: %@": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Calibre nesta ordem: SDR, HDR10, HDR10+, Dolby Vision. Agora: %@"
+          }
+        }
+      }
+    },
+    "Calibrate your TV’s picture with your iPhone as the meter.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Calibre a imagem da sua TV usando o iPhone como medidor."
+          }
+        }
+      }
+    },
+    "Calibrated": {
+      "comment": "Status of a screen whose calibration is done.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Calibrado"
+          }
+        }
+      }
+    },
+    "Camera log": {
+      "comment": "Name of the technical log of the camera, in the lab settings. Short.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Registro da câmera"
+          }
+        }
+      }
+    },
+    "Camera not available": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Câmera indisponível"
+          }
+        }
+      }
+    },
+    "Camera off. The measuring box is in the middle": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Câmera desligada. A caixa de medição fica no meio"
+          }
+        }
+      }
+    },
+    "Camera profile": {
+      "comment": "Name of the camera's calibration data for this iPhone model. A title.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Perfil da câmera"
+          }
+        }
+      }
+    },
+    "Camera sees %@": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A câmera vê %@"
+          }
+        }
+      }
+    },
+    "Camera set up. Place your phone on its stand.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Câmera pronta. Coloque o celular no suporte."
+          }
+        }
+      }
+    },
+    "Camera view with the measuring box in the middle": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Imagem da câmera com a caixa de medição no meio"
+          }
+        }
+      }
+    },
+    "Can't get closer": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não chega mais perto"
+          }
+        }
+      }
+    },
+    "Cancel": {
+      "comment": "Button that closes a dialog and changes nothing.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancelar"
+          }
+        }
+      }
+    },
+    "Check": {
+      "comment": "Step name: the first, measuring step of a session (the person measures how the TV looks now). A verb.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verificar"
+          }
+        }
+      }
+    },
+    "Check again": {
+      "comment": "Button that measures again after a change.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verificar de novo"
+          }
+        }
+      }
+    },
+    "Check and fine-tune": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verificar e ajustar"
+          }
+        }
+      }
+    },
+    "Check for a newer profile": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Procurar um perfil mais novo"
+          }
+        }
+      }
+    },
+    "Check the greys": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verificar os cinzas"
+          }
+        }
+      }
+    },
+    "Checking for this iPhone's camera profile…": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Procurando o perfil de câmera deste iPhone…"
+          }
+        }
+      }
+    },
+    "Checking this iPhone": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verificando este iPhone"
+          }
+        }
+      }
+    },
+    "Choose the name you’ll recognise from the sofa.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escolha o nome que você reconhece do sofá."
+          }
+        }
+      }
+    },
+    "Close": {
+      "comment": "Button that closes a screen.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fechar"
+          }
+        }
+      }
+    },
+    "Close enough - holding steady…": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Perto o bastante - segure firme…"
+          }
+        }
+      }
+    },
+    "Colour chart": {
+      "comment": "Name of the chart that shows each colour as a dot against its target ring.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gráfico de cores"
+          }
+        }
+      }
+    },
+    "Colour chart: %@ is off target": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gráfico de cores: %@ está fora do alvo"
+          }
+        }
+      }
+    },
+    "Colour chart: %@ is on target": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gráfico de cores: %@ está no alvo"
+          }
+        }
+      }
+    },
+    "Colour chart: %lld of %lld colours on target": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gráfico de cores: %1$lld de %2$lld cores no alvo"
+          }
+        }
+      }
+    },
+    "Colours": {
+      "comment": "Step name: the colour calibration step, after the greys.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cores"
+          }
+        }
+      }
+    },
+    "Colours · %lld of %lld on target": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cores · %1$lld de %2$lld no alvo"
+          }
+        }
+      }
+    },
+    "Colours · all on target": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cores · todas no alvo"
+          }
+        }
+      }
+    },
+    "Colours · all six on target": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cores · as seis no alvo"
+          }
+        }
+      }
+    },
+    "Continue": {
+      "comment": "Button that goes on to the next screen.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continuar"
+          }
+        }
+      }
+    },
+    "Continue %@": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continuar com %@"
+          }
+        }
+      }
+    },
+    "Continue to colours": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continuar para as cores"
+          }
+        }
+      }
+    },
+    "Copy the %@ folder to a USB stick and play the files with the TV’s media player.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copie a pasta %@ para um pen drive e reproduza os arquivos no reprodutor de mídia da TV."
+          }
+        }
+      }
+    },
+    "Couldn't find a good exposure for this patch.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não foi possível achar uma boa exposição para este quadro."
+          }
+        }
+      }
+    },
+    "Couldn't lock the camera for exposure: %@": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não foi possível travar a exposição da câmera: %@"
+          }
+        }
+      }
+    },
+    "Couldn't reach the profile server: %@": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não foi possível alcançar o servidor de perfis: %@"
+          }
+        }
+      }
+    },
+    "Couldn't set up the camera.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não foi possível preparar a câmera."
+          }
+        }
+      }
+    },
+    "Couldn't set up the camera: %@": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não foi possível preparar a câmera: %@"
+          }
+        }
+      }
+    },
+    "Couldn't take a photo. Try again.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não foi possível tirar a foto. Tente de novo."
+          }
+        }
+      }
+    },
+    "Cover the camera to set its baseline.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cubra a câmera para definir a base dela."
+          }
+        }
+      }
+    },
+    "Cover the lens and measure the darkness once.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cubra a lente e meça o escuro uma vez."
+          }
+        }
+      }
+    },
+    "Current": {
+      "comment": "Label of the value now in use (the pair of Target).",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Atual"
+          }
+        }
+      }
+    },
+    "Cyan": {
+      "comment": "A colour's name on its own, as in a list or a label.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ciano"
+          }
+        }
+      }
+    },
+    "D65": {
+      "comment": "The standard white point (6500 K daylight). A technical name: keep it as written."
+    },
+    "D65 target · dE %@": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alvo D65 · dE %@"
+          }
+        }
+      }
+    },
+    "Dark end": {
+      "comment": "The dark end of the grey scale (the darkest greys), a column or row head. Short: it must fit at the largest text size.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Parte escura"
+          }
+        }
+      }
+    },
+    "Delete": {
+      "comment": "Button that deletes the item. A verb.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Excluir"
+          }
+        }
+      }
+    },
+    "Delete %@": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Excluir %@"
+          }
+        }
+      }
+    },
+    "Delete %@?": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Excluir %@?"
+          }
+        }
+      }
+    },
+    "Delete the screen and its history": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Excluir a tela e o histórico dela"
+          }
+        }
+      }
+    },
+    "Delete the screen and its history. Its measurements and calibration progress are removed from this iPhone.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exclui a tela e seu histórico. As medições e o progresso da calibração são removidos deste iPhone."
+          }
+        }
+      }
+    },
+    "Delete this screen": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Excluir esta tela"
+          }
+        }
+      }
+    },
+    "Demo": {
+      "comment": "Short badge shown on the demo screen, where the readings are simulated.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Demonstração"
+          }
+        }
+      }
+    },
+    "Demo Screen": {
+      "comment": "Name of the pretend TV the person can try the app on. Short: it appears in a small chip.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tela demo"
+          }
+        }
+      }
+    },
+    "Demo Screen %lld": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tela demo %lld"
+          }
+        }
+      }
+    },
+    "Demo · simulated readings": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Demonstração · leituras simuladas"
+          }
+        }
+      }
+    },
+    "Demo: simulated readings": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Demonstração: leituras simuladas"
+          }
+        }
+      }
+    },
+    "Demo: simulated readings. The on-screen buttons stand in for the TV's remote.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Demonstração: leituras simuladas. Os botões na tela fazem o papel do controle remoto da TV."
+          }
+        }
+      }
+    },
+    "Done": {
+      "comment": "Button that closes a screen after finishing.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Concluído"
+          }
+        }
+      }
+    },
+    "Download the %@ patterns": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Baixar os padrões de %@"
+          }
+        }
+      }
+    },
+    "Each format has its own picture settings on the TV": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cada formato tem os próprios ajustes de imagem na TV"
+          }
+        }
+      }
+    },
+    "Each iPhone model's camera is matched to a professional colorimeter, so the readings mean the same thing on every phone. Profiles come built into the app; new models and updates download automatically. An iPhone without its own profile uses the standard one.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A câmera de cada modelo de iPhone é ajustada a um colorímetro profissional, então as leituras significam a mesma coisa em qualquer celular. Os perfis já vêm no app; modelos novos e atualizações são baixados automaticamente. Um iPhone sem perfil próprio usa o perfil padrão."
+          }
+        }
+      }
+    },
+    "Edit %@": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Editar %@"
+          }
+        }
+      }
+    },
+    "Estimated: the Before check didn't get all three primaries.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Estimado: a verificação Antes não pegou as três cores primárias."
+          }
+        }
+      }
+    },
+    "Every grey is on target.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Todos os cinzas estão no alvo."
+          }
+        }
+      }
+    },
+    "Everyday TV. Start here.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TV do dia a dia. Comece aqui."
+          }
+        }
+      }
+    },
+    "Excellent": {
+      "comment": "Quality word on the scale of results (on target, Excellent, Very good, Good, Noticeably off). One word.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Excelente"
+          }
+        }
+      }
+    },
+    "Export history": {
+      "comment": "Button that saves the measurement history of a screen as files.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exportar o histórico"
+          }
+        }
+      }
+    },
+    "Exposure and focus stay locked after you start.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A exposição e o foco ficam travados depois que você liga."
+          }
+        }
+      }
+    },
+    "Find my TV’s points": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Achar controles"
+          }
+        }
+      }
+    },
+    "Find your TV's controls": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Achar os controles da sua TV"
+          }
+        }
+      }
+    },
+    "Finding the right camera profile.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Procurando o perfil de câmera certo."
+          }
+        }
+      }
+    },
+    "Finding your TV's points": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Achando os pontos da sua TV"
+          }
+        }
+      }
+    },
+    "Fine-tune": {
+      "comment": "Button for the optional 20-point adjustment of one grey. A verb.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Afinar"
+          }
+        }
+      }
+    },
+    "Fine-tune %@": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajuste fino de %@"
+          }
+        }
+      }
+    },
+    "Fine-tune a grey (optional)": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajustar um cinza com precisão (opcional)"
+          }
+        }
+      }
+    },
+    "Fine-tune with these points": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajuste fino com estes pontos"
+          }
+        }
+      }
+    },
+    "Finish colours": {
+      "comment": "Button on the last colour: it ends the colour step.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Concluir as cores"
+          }
+        }
+      }
+    },
+    "First: your TV’s colour menu": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Primeiro: o menu de cores da sua TV"
+          }
+        }
+      }
+    },
+    "First: your TV’s white balance menu": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Primeiro: o menu de balanço de branco da sua TV"
+          }
+        }
+      }
+    },
+    "Flat line is the target": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A linha reta é o alvo"
+          }
+        }
+      }
+    },
+    "Full results": {
+      "comment": "Button that opens the whole list of results.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Resultados completos"
+          }
+        }
+      }
+    },
+    "Gain and %@": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ganho e %@"
+          }
+        }
+      }
+    },
+    "Gamma": {
+      "comment": "The brightness curve of the picture. Technical term: use the usual word of your language.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gama"
+          }
+        }
+      }
+    },
+    "Get a reminder to re-check %@": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Receber um lembrete para conferir %@ de novo"
+          }
+        }
+      }
+    },
+    "Get started": {
+      "comment": "Button on the first screen that begins.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Começar"
+          }
+        }
+      }
+    },
+    "Get the USB file": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Obter o arquivo USB"
+          }
+        }
+      }
+    },
+    "Getting ready": {
+      "comment": "Title while the app prepares the camera. A progress phrase.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Preparando"
+          }
+        }
+      }
+    },
+    "Go to %@": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ir para a etapa: %@"
+          }
+        }
+      }
+    },
+    "Good": {
+      "comment": "Quality word on the scale of results (Excellent, Very good, Good, Noticeably off). One word.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bom"
+          }
+        }
+      }
+    },
+    "Green": {
+      "comment": "A colour's name on its own, as in a list or a label.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verde"
+          }
+        }
+      }
+    },
+    "Grey": {
+      "comment": "Name of the grey patches, one test colour among the colours.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cinza"
+          }
+        }
+      }
+    },
+    "Grey %": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cinza %"
+          }
+        }
+      }
+    },
+    "Grey by grey": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cinza por cinza"
+          }
+        }
+      }
+    },
+    "Greys": {
+      "comment": "Name of the grey patches (several): the greyscale step is named after them.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cinzas"
+          }
+        }
+      }
+    },
+    "Greyscale": {
+      "comment": "Step name: the calibration of the grey scale from dark to bright.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escala de cinza"
+          }
+        }
+      }
+    },
+    "Greyscale chart: red, green and blue against the target line": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gráfico da escala de cinza: vermelho, verde e azul em relação à linha do alvo"
+          }
+        }
+      }
+    },
+    "Greyscale · %lld–%lld%%": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escala de cinza · %1$lld–%2$lld%%"
+          }
+        }
+      }
+    },
+    "HDR": {
+      "comment": "High dynamic range, a signal format. Keep it as written."
+    },
+    "HDR films. After SDR.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Filmes em HDR. Depois do SDR."
+          }
+        }
+      }
+    },
+    "Here are your greys": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aqui estão os seus cinzas"
+          }
+        }
+      }
+    },
+    "Here's what each control moves": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Veja o que cada controle move"
+          }
+        }
+      }
+    },
+    "Hidden": {
+      "comment": "State of an option that is not shown (the pair of Shown).",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oculto"
+          }
+        }
+      }
+    },
+    "Hisense, Samsung and Sony RGB backlights": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Luz de fundo RGB da Hisense, da Samsung e da Sony"
+          }
+        }
+      }
+    },
+    "How far off (dE): under 1 is perfect. Greys under 2 and colours under 3 are excellent; TVs rarely match every colour exactly.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quanto está fora (dE): abaixo de 1 é perfeito. Cinzas abaixo de 2 e cores abaixo de 3 são excelentes; é raro uma TV acertar todas as cores com exatidão."
+          }
+        }
+      }
+    },
+    "How it works": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Como funciona"
+          }
+        }
+      }
+    },
+    "Hue": {
+      "comment": "The colour's own direction on the colour wheel (not its strength or brightness). Name of a TV control in some brands; here the app's word.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Matiz"
+          }
+        }
+      }
+    },
+    "Hue / Saturation / Luminance": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Matiz / Saturação / Luminância"
+          }
+        }
+      }
+    },
+    "Hue, saturation and brightness sliders": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Controles deslizantes de matiz, saturação e brilho"
+          }
+        }
+      }
+    },
+    "I've made the four changes - measure": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fiz as quatro mudanças - medir"
+          }
+        }
+      }
+    },
+    "If the bars don't move, try the control one step lower or higher.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se as barras não se mexerem, tente o controle um passo abaixo ou acima."
+          }
+        }
+      }
+    },
+    "If the sliders have stopped bringing the dot closer to its ring, the TV has reached its limit for this colour. That's common, and the app will note it in your results.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se os controles deslizantes pararam de aproximar o ponto do anel, a TV chegou ao limite para esta cor. Isso é comum, e o app vai anotar nos seus resultados."
+          }
+        }
+      }
+    },
+    "If you pick one, it's remembered for this TV, and the suggestions for nearby greys adjust to match.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se você escolher um, ele fica guardado para esta TV, e as sugestões para os cinzas vizinhos se ajustam a ele."
+          }
+        }
+      }
+    },
+    "In six months, plus a heads-up when Slidebean posts a new TV video. Turn either off in Settings.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Daqui a seis meses, e um aviso quando a Slidebean publicar um vídeo novo de TV. Desative qualquer um nos Ajustes."
+          }
+        }
+      }
+    },
+    "In the ring. Hold still…": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No anel. Segure parado…"
+          }
+        }
+      }
+    },
+    "Is the %@ video playing?": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O vídeo de %@ está passando?"
+          }
+        }
+      }
+    },
+    "Its file name starts with %@.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O nome do arquivo começa com %@."
+          }
+        }
+      }
+    },
+    "Its measurements and calibration progress are removed from this iPhone.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "As medições e o progresso da calibração são removidos deste iPhone."
+          }
+        }
+      }
+    },
+    "Its title starts with %@. Ads are fine: the app keeps waiting.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O título dele começa com %@. Anúncios não atrapalham: o app continua esperando."
+          }
+        }
+      }
+    },
+    "I’ll replay the %@ video": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vou reproduzir o vídeo de %@ de novo"
+          }
+        }
+      }
+    },
+    "Jump to a step": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ir para uma etapa"
+          }
+        }
+      }
+    },
+    "Keep adjusting": {
+      "comment": "Button: stay on this step and go on adjusting.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continuar ajustando"
+          }
+        }
+      }
+    },
+    "Keep the TV menu closed and the phone still.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deixe o menu da TV fechado e o celular parado."
+          }
+        }
+      }
+    },
+    "Keep the last measurement": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Manter a última medição"
+          }
+        }
+      }
+    },
+    "Keep the phone still.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mantenha o celular parado."
+          }
+        }
+      }
+    },
+    "Keep the phone still. Ads are fine: the app waits for the pattern.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mantenha o celular parado. Anúncios não atrapalham: o app espera o padrão."
+          }
+        }
+      }
+    },
+    "Keep the yellow box inside the grey patch, and don’t move the phone once you start.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mantenha a caixa amarela dentro do quadro cinza e não mexa no celular depois de começar."
+          }
+        }
+      }
+    },
+    "LED (LCD)": {
+      "comment": "A kind of panel (LED backlit LCD). Keep the technical names.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LED (LCD)"
+          }
+        }
+      }
+    },
+    "LG OLED, Panasonic, Philips, most Sony OLEDs": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LG OLED, Panasonic, Philips, a maioria dos Sony OLED"
+          }
+        }
+      }
+    },
+    "Last checked %@": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Última verificação %@"
+          }
+        }
+      }
+    },
+    "Leans toward %@: move %@ a click and keep going the way that shrinks the bar": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tende para %1$@: mexa em %2$@ um clique e continue no sentido em que a barra diminui"
+          }
+        }
+      }
+    },
+    "Leans toward a neighbour: move %@ a click and keep going the way that shrinks the bar": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tende para uma cor vizinha: mexa em %@ um clique e continue no sentido em que a barra diminui"
+          }
+        }
+      }
+    },
+    "Level": {
+      "comment": "Column head: the grey level of a patch, in percent of white.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nível"
+          }
+        }
+      }
+    },
+    "Lights off": {
+      "comment": "Advice before measuring: turn the room lights off.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Luzes apagadas"
+          }
+        }
+      }
+    },
+    "Lights off, curtains closed, and the TV on for 20–30 minutes first: screens shift as they warm up.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Luzes apagadas, cortinas fechadas e a TV ligada por 20 a 30 minutos antes: as telas mudam enquanto esquentam."
+          }
+        }
+      }
+    },
+    "Live meter": {
+      "comment": "Name of the screen that shows the camera's reading live while the person adjusts.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Medidor ao vivo"
+          }
+        }
+      }
+    },
+    "Live · colour · %@": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ao vivo · cor · %@"
+          }
+        }
+      }
+    },
+    "Live · greyscale": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ao vivo · escala de cinza"
+          }
+        }
+      }
+    },
+    "Locked: back main camera, ISO %lld, %@, focus closest%@": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Travada: câmera traseira principal, ISO %1$lld, %2$@, foco mais próximo%3$@"
+          }
+        }
+      }
+    },
+    "Magenta": {
+      "comment": "A colour's name on its own, as in a list or a label.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Magenta"
+          }
+        }
+      }
+    },
+    "Make your TV look the way the film was made": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deixe a sua TV com o visual que o filme tinha ao ser feito"
+          }
+        }
+      }
+    },
+    "Manage Screens": {
+      "comment": "Button that opens the list of saved TVs, to rename or delete them.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gerenciar telas"
+          }
+        }
+      }
+    },
+    "Matched on %lld TVs": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Matched on %#@n@"
+          },
+          "substitutions": {
+            "n": {
+              "argNum": 1,
+              "formatSpecifier": "lld",
+              "variations": {
+                "plural": {
+                  "one": {
+                    "stringUnit": {
+                      "state": "translated",
+                      "value": "%arg TV"
+                    }
+                  },
+                  "other": {
+                    "stringUnit": {
+                      "state": "translated",
+                      "value": "%arg TVs"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajustado em %#@n@"
+          },
+          "substitutions": {
+            "n": {
+              "argNum": 1,
+              "formatSpecifier": "lld",
+              "variations": {
+                "plural": {
+                  "one": {
+                    "stringUnit": {
+                      "state": "translated",
+                      "value": "%arg TV"
+                    }
+                  },
+                  "other": {
+                    "stringUnit": {
+                      "state": "translated",
+                      "value": "%arg TVs"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "Measure (about 2½ minutes)": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Medir (cerca de 2½ minutos)"
+          }
+        }
+      }
+    },
+    "Measure (about two minutes)": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Medir (cerca de dois minutos)"
+          }
+        }
+      }
+    },
+    "Measure again": {
+      "comment": "Button that repeats the measurement.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Medir de novo"
+          }
+        }
+      }
+    },
+    "Measure again and find each control": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Medir de novo e achar cada controle"
+          }
+        }
+      }
+    },
+    "Measure again with the same video. The app compares the two and finds each control.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meça de novo com o mesmo vídeo. O app compara as duas medições e descobre cada controle."
+          }
+        }
+      }
+    },
+    "Measure the camera's darkness once (Camera setup).": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meça o escuro da câmera uma vez (Configuração da câmera)."
+          }
+        }
+      }
+    },
+    "Measure the darkness": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Medir o escuro"
+          }
+        }
+      }
+    },
+    "Measure the darkness again": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Medir o escuro de novo"
+          }
+        }
+      }
+    },
+    "Measure the greys as they are": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Medir os cinzas como estão"
+          }
+        }
+      }
+    },
+    "Measure the greys as they are. Tap Measure, then play **%@** on the TV.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meça os cinzas como estão. Toque em Medir e reproduza **%@** na TV."
+          }
+        }
+      }
+    },
+    "Measure your starting point": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meça o seu ponto de partida"
+          }
+        }
+      }
+    },
+    "Measured": {
+      "comment": "Label of a value that was measured (as opposed to a target).",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Medido"
+          }
+        }
+      }
+    },
+    "Measured with iPhone": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Medido com o iPhone"
+          }
+        }
+      }
+    },
+    "Measured · %@": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Medido · %@"
+          }
+        }
+      }
+    },
+    "Measurement failed: no usable photo": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A medição falhou: nenhuma foto utilizável"
+          }
+        }
+      }
+    },
+    "Measurements stay on this iPhone; the app only downloads camera profiles.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "As medições ficam neste iPhone; o app só baixa perfis de câmera."
+          }
+        }
+      }
+    },
+    "Measuring %@": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Medindo %@"
+          }
+        }
+      }
+    },
+    "Measuring with the lens covered…": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Medindo com a lente coberta…"
+          }
+        }
+      }
+    },
+    "Measuring…": {
+      "comment": "Shown while a measurement runs. Ends with an ellipsis.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Medindo…"
+          }
+        }
+      }
+    },
+    "Menu names may vary a little by %@ model.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Os nomes dos menus podem variar um pouco entre os modelos %@."
+          }
+        }
+      }
+    },
+    "Micro RGB or RGB mini-LED": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Micro RGB ou mini-LED RGB"
+          }
+        }
+      }
+    },
+    "Most TVs come out of the box too blue, too bright and too saturated. TV Calibrator walks you through your TV's own picture settings until they match the standard that films and shows are made to.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A maioria das TVs sai da caixa azul demais, clara demais e saturada demais. O TV Calibrator guia você pelos ajustes de imagem da sua TV até ficarem iguais ao padrão com que filmes e séries são feitos."
+          }
+        }
+      }
+    },
+    "Most greys are on target. The bright end could be a little closer.": {
+      "comment": "Grey tip: only the bright end is off.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A maioria dos cinzas está no alvo. A parte clara poderia chegar um pouco mais perto."
+          }
+        }
+      }
+    },
+    "Most greys are on target. The dark end and the bright end could be a little closer.": {
+      "comment": "Grey tip: the dark end and the bright end are off.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A maioria dos cinzas está no alvo. A parte escura e a parte clara poderiam chegar um pouco mais perto."
+          }
+        }
+      }
+    },
+    "Most greys are on target. The dark end and the middle greys and the bright end could be a little closer.": {
+      "comment": "Grey tip: the dark end, the middle greys and the bright end are off.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A maioria dos cinzas está no alvo. A parte escura, os cinzas do meio e a parte clara poderiam chegar um pouco mais perto."
+          }
+        }
+      }
+    },
+    "Most greys are on target. The dark end and the middle greys could be a little closer.": {
+      "comment": "Grey tip: the dark end and the middle greys are off.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A maioria dos cinzas está no alvo. A parte escura e os cinzas do meio poderiam chegar um pouco mais perto."
+          }
+        }
+      }
+    },
+    "Most greys are on target. The dark end could be a little closer.": {
+      "comment": "Grey tip: only the dark end is off. Seven whole sentences name which parts of the scale are off, so the verb can agree.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A maioria dos cinzas está no alvo. A parte escura poderia chegar um pouco mais perto."
+          }
+        }
+      }
+    },
+    "Most greys are on target. The middle greys and the bright end could be a little closer.": {
+      "comment": "Grey tip: the middle greys and the bright end are off.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A maioria dos cinzas está no alvo. Os cinzas do meio e a parte clara poderiam chegar um pouco mais perto."
+          }
+        }
+      }
+    },
+    "Most greys are on target. The middle greys could be a little closer.": {
+      "comment": "Grey tip: only the middle greys are off.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A maioria dos cinzas está no alvo. Os cinzas do meio poderiam chegar um pouco mais perto."
+          }
+        }
+      }
+    },
+    "Move on: it's as close as this TV gets": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seguir adiante: é o mais perto que esta TV chega"
+          }
+        }
+      }
+    },
+    "New Slidebean videos": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Novos vídeos da Slidebean"
+          }
+        }
+      }
+    },
+    "New to calibration? Start with the video": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Novo na calibração? Comece pelo vídeo"
+          }
+        }
+      }
+    },
+    "New to this? See how it works": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Novo por aqui? Veja como funciona"
+          }
+        }
+      }
+    },
+    "New to this? Watch how it works": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Novo por aqui? Veja como funciona"
+          }
+        }
+      }
+    },
+    "Next": {
+      "comment": "Button that goes to the next step.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avançar"
+          }
+        }
+      }
+    },
+    "Next colour": {
+      "comment": "Button that goes to the next colour of the six.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Próxima cor"
+          }
+        }
+      }
+    },
+    "Next grey": {
+      "comment": "Button that goes to the next grey patch.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Próximo cinza"
+          }
+        }
+      }
+    },
+    "Next, the app measures the TV as it is, for your before and after. About two minutes.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Em seguida, o app mede a TV como ela está, para o seu antes e depois. Cerca de dois minutos."
+          }
+        }
+      }
+    },
+    "Next: check": {
+      "comment": "Button that goes on to the check step. The word after the colon is a step's name.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Em seguida: verificação"
+          }
+        }
+      }
+    },
+    "Next: colours": {
+      "comment": "Button that goes on to the colour step. The word after the colon is a step's name.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Depois: cores"
+          }
+        }
+      }
+    },
+    "Next: dark end": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Em seguida: parte escura"
+          }
+        }
+      }
+    },
+    "Next: fix the white balance": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Em seguida: acertar o balanço de branco"
+          }
+        }
+      }
+    },
+    "Next: measure darkness": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Em seguida: medir o escuro"
+          }
+        }
+      }
+    },
+    "No TV handy? Try the demo on the home screen to see how it works.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sem TV por perto? Experimente a demonstração na tela inicial para ver como funciona."
+          }
+        }
+      }
+    },
+    "No colour controls are set for this TV: just check the colours, or choose its colour menu in Screen settings.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nenhum controle de cor está definido para esta TV: apenas confira as cores ou escolha o menu de cores dela em Configurações da tela."
+          }
+        }
+      }
+    },
+    "No colour menu": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sem menu de cores"
+          }
+        }
+      }
+    },
+    "No colour sliders": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sem controles deslizantes de cor"
+          }
+        }
+      }
+    },
+    "No matching camera profile is installed for this iPhone.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não há um perfil de câmera instalado para este iPhone."
+          }
+        }
+      }
+    },
+    "No reading. Is the TV showing something bright in the box?": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sem leitura. A TV está mostrando algo claro na caixa?"
+          }
+        }
+      }
+    },
+    "No screens yet.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nenhuma tela ainda."
+          }
+        }
+      }
+    },
+    "None": {
+      "comment": "No value chosen (a setting).",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nenhum"
+          }
+        }
+      }
+    },
+    "None (2-point only)": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nenhum (só 2 pontos)"
+          }
+        }
+      }
+    },
+    "Not now": {
+      "comment": "Button that postpones a question.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agora não"
+          }
+        }
+      }
+    },
+    "Not quite there yet.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ainda não chegou lá."
+          }
+        }
+      }
+    },
+    "Not started": {
+      "comment": "Status of a screen with no step begun.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não iniciado"
+          }
+        }
+      }
+    },
+    "Not sure": {
+      "comment": "Answer when the person does not know (which TV brand, for instance).",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não sei"
+          }
+        }
+      }
+    },
+    "Not sure: ask me when we get there": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não sei: pergunte quando chegarmos lá"
+          }
+        }
+      }
+    },
+    "Nothing to adjust on this TV; just note the numbers.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não há o que ajustar nesta TV; apenas anote os números."
+          }
+        }
+      }
+    },
+    "Nothing was saved": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nada foi salvo"
+          }
+        }
+      }
+    },
+    "Noticeably off": {
+      "comment": "Quality word on the scale of results, the worst-but-one level: the picture is visibly different from the target.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Visivelmente fora"
+          }
+        }
+      }
+    },
+    "Notifications and sounds": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Notificações e sons"
+          }
+        }
+      }
+    },
+    "Notifications are off": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "As notificações estão desativadas"
+          }
+        }
+      }
+    },
+    "Nudge four controls (+%lld each)": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mexer um pouco em quatro controles (+%lld em cada)"
+          }
+        }
+      }
+    },
+    "Nudge four controls in the multipoint menu, exactly as listed:": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mexa um pouco em quatro controles do menu multiponto, exatamente como listado:"
+          }
+        }
+      }
+    },
+    "Off": {
+      "comment": "The low end of the result scale, which runs from Off to Perfect. One short word: the largest text size must still fit.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fora"
+          }
+        }
+      }
+    },
+    "On a real TV: picture settings": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Em uma TV de verdade: ajustes de imagem"
+          }
+        }
+      }
+    },
+    "On target": {
+      "comment": "Status: the value is within the target. Short.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No alvo"
+          }
+        }
+      }
+    },
+    "On the TV, open %@": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Na TV, abra %@"
+          }
+        }
+      }
+    },
+    "On the TV, open %@ and look for a 10 or 20 point option. Which does it have?": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Na TV, abra %@ e procure uma opção de 10 ou 20 pontos. Qual delas ela tem?"
+          }
+        }
+      }
+    },
+    "On the TV, open %@. Which controls can you see?": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Na TV, abra %@. Quais controles você vê?"
+          }
+        }
+      }
+    },
+    "On the TV, open %@. Which sliders does each colour have?": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Na TV, abra %@. Quais controles deslizantes cada cor tem?"
+          }
+        }
+      }
+    },
+    "On the TV, open Picture and match these.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Na TV, abra Imagem e deixe igual a estes."
+          }
+        }
+      }
+    },
+    "One final check": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uma última verificação"
+          }
+        }
+      }
+    },
+    "One step at a time: white, greys, then colours": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uma etapa de cada vez: branco, cinzas e depois cores"
+          }
+        }
+      }
+    },
+    "Only 2 points": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Só 2 pontos"
+          }
+        }
+      }
+    },
+    "Only play files whose name starts with ‘%@’": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reproduza apenas arquivos cujo nome comece com ‘%@’"
+          }
+        }
+      }
+    },
+    "Only play videos whose title starts with ‘%@’": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reproduza apenas vídeos cujo título comece com ‘%@’"
+          }
+        }
+      }
+    },
+    "Open Settings": {
+      "comment": "Button that opens the iPhone's Settings app.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abrir Ajustes"
+          }
+        }
+      }
+    },
+    "Open on YouTube": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abrir no YouTube"
+          }
+        }
+      }
+    },
+    "Open the %@ playlist": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abrir a playlist de %@"
+          }
+        }
+      }
+    },
+    "Optional · about 6 minutes": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opcional · cerca de 6 minutos"
+          }
+        }
+      }
+    },
+    "Other LED TVs and most monitors": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Outras TVs LED e a maioria dos monitores"
+          }
+        }
+      }
+    },
+    "P3 (HDR)": {
+      "comment": "The P3 colour space used with HDR. Keep it as written.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "P3 (HDR)"
+          }
+        }
+      }
+    },
+    "Page %lld of %lld": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Página %1$lld de %2$lld"
+          }
+        }
+      }
+    },
+    "Panasonic, Pioneer, Samsung, LG plasma": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plasma da Panasonic, Pioneer, Samsung e LG"
+          }
+        }
+      }
+    },
+    "Pattern files on a USB stick. After HDR10.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Arquivos de padrões em um pen drive. Depois do HDR10."
+          }
+        }
+      }
+    },
+    "Pattern files to download": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Arquivos de padrões para baixar"
+          }
+        }
+      }
+    },
+    "Pattern videos": {
+      "comment": "The test videos of coloured and grey patches that the TV plays.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vídeos de padrões"
+          }
+        }
+      }
+    },
+    "Patterns on YouTube": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Padrões no YouTube"
+          }
+        }
+      }
+    },
+    "Perfect": {
+      "comment": "Top end of the result scale (Off … Perfect). One short word.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Perfeito"
+          }
+        }
+      }
+    },
+    "Photo failed: %@": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Falha na foto: %@"
+          }
+        }
+      }
+    },
+    "Play on the TV": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reproduzir na TV"
+          }
+        }
+      }
+    },
+    "Play on the TV, from the start": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reproduzir na TV, desde o início"
+          }
+        }
+      }
+    },
+    "Play the %@ patterns from the TV Calibrator playlist on the Slidebean channel, in the TV’s YouTube app or cast from your phone, at the highest quality.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reproduza os padrões %@ da lista TV Calibrator no canal da Slidebean, no app do YouTube da TV ou transmitindo do celular, na maior qualidade."
+          }
+        }
+      }
+    },
+    "Play the videos in your TV’s YouTube app, or cast from your iPhone.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reproduza os vídeos no app do YouTube da TV ou transmita do iPhone."
+          }
+        }
+      }
+    },
+    "Point the measuring box at a solid patch. Readings stay on this iPhone.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aponte a caixa de medição para um quadro de cor lisa. As leituras ficam neste iPhone."
+          }
+        }
+      }
+    },
+    "Put the iPhone on a stand 15 to 30 centimetres from the TV, facing the centre of the screen": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O iPhone em um suporte, de 15 a 30 centímetros da TV, de frente para o meio da tela"
+          }
+        }
+      }
+    },
+    "QD-OLED": {
+      "comment": "A kind of panel. Keep as written.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "QD-OLED"
+          }
+        }
+      }
+    },
+    "QLED, Neo QLED, QNED, Bravia 7 and 9, TCL and Hisense mini-LED": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "QLED, Neo QLED, QNED, Bravia 7 e 9, mini-LED da TCL e da Hisense"
+          }
+        }
+      }
+    },
+    "Quantum dot LED or mini-LED": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LED de pontos quânticos ou mini-LED"
+          }
+        }
+      }
+    },
+    "Questions or feedback?": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dúvidas ou sugestões?"
+          }
+        }
+      }
+    },
+    "RAW %@, ISO %lld, ": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RAW %1$@, ISO %2$lld, "
+          }
+        }
+      }
+    },
+    "RAW photo arrived but couldn't be read (pixel format %u)": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A foto RAW chegou, mas não foi possível lê-la (formato de pixel %u)"
+          }
+        }
+      }
+    },
+    "RAW photos are %@ (only the centre 10%% is read)": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "As fotos RAW são %@ (só os 10%% do centro são lidos)"
+          }
+        }
+      }
+    },
+    "Re-check reminders": {
+      "comment": "Settings row for the reminder to measure a TV again after some months.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lembretes de nova conferência"
+          }
+        }
+      }
+    },
+    "Readings approximate": {
+      "comment": "Short notice that the readings are only approximate (no camera profile).",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Leituras aproximadas"
+          }
+        }
+      }
+    },
+    "Readings approximate. You can still get started.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Leituras aproximadas. Você ainda pode começar."
+          }
+        }
+      }
+    },
+    "Readings will be approximate": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "As leituras serão aproximadas"
+          }
+        }
+      }
+    },
+    "Reading…": {
+      "comment": "Shown while one reading is being taken. Ends with an ellipsis.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lendo…"
+          }
+        }
+      }
+    },
+    "Ready to measure": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pronto para medir"
+          }
+        }
+      }
+    },
+    "Ready to measure.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pronto para medir."
+          }
+        }
+      }
+    },
+    "Ready to measure. Keep the phone still.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pronto para medir. Mantenha o celular parado."
+          }
+        }
+      }
+    },
+    "Ready.": {
+      "comment": "Status: the camera is ready. A full stop ends it.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pronto."
+          }
+        }
+      }
+    },
+    "Ready. Point the box at the centre of the TV.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pronto. Aponte a caixa para o centro da TV."
+          }
+        }
+      }
+    },
+    "Rec. 709 (SDR)": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rec. 709 (SDR)"
+          }
+        }
+      }
+    },
+    "Red": {
+      "comment": "A colour's name on its own, as in a list or a label.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vermelho"
+          }
+        }
+      }
+    },
+    "Red / Green / Blue": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vermelho / Verde / Azul"
+          }
+        }
+      }
+    },
+    "Red / Green / Blue sliders": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Controles Red / Green / Blue"
+          }
+        }
+      }
+    },
+    "Red, green and blue sliders": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Controles deslizantes de vermelho, verde e azul"
+          }
+        }
+      }
+    },
+    "Redo bright end": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Refazer claro"
+          }
+        }
+      }
+    },
+    "Redo dark end": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Refazer escuro"
+          }
+        }
+      }
+    },
+    "Replay the %@ video from the start, then measure again.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reproduza o vídeo de %@ desde o início e meça de novo."
+          }
+        }
+      }
+    },
+    "Restart": {
+      "comment": "Button that starts the step over.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reiniciar"
+          }
+        }
+      }
+    },
+    "Ring: target · dot: now · dE %@": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anel: alvo · ponto: agora · dE %@"
+          }
+        }
+      }
+    },
+    "Rings: target · dots: your TV": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anéis: alvo · pontos: sua TV"
+          }
+        }
+      }
+    },
+    "Rings: target · hollow: before · dots: after": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anéis: alvo · vazado: antes · pontos: depois"
+          }
+        }
+      }
+    },
+    "Run the Before check first, so brightness can be judged against this TV's own white.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Faça primeiro a verificação Antes, para o brilho ser julgado pelo branco desta própria TV."
+          }
+        }
+      }
+    },
+    "Run the Before check first: the Red/Green/Blue hints need this TV's white as a reference.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Faça primeiro a verificação Antes: as dicas de Vermelho/Verde/Azul precisam do branco desta TV como referência."
+          }
+        }
+      }
+    },
+    "Run the point finder again": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Executar o localizador de pontos de novo"
+          }
+        }
+      }
+    },
+    "SDR": {
+      "comment": "Standard dynamic range, a signal format. Keep as written."
+    },
+    "SDR and HDR10 patterns play from YouTube in the TV's own YouTube app. HDR10+ and Dolby Vision patterns are a download, played from a USB stick or a media app.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Os padrões SDR e HDR10 passam no YouTube, no app YouTube da própria TV. Os padrões HDR10+ e Dolby Vision são um download, reproduzido de um pen drive ou de um app de mídia."
+          }
+        }
+      }
+    },
+    "STARTING POINT": {
+      "comment": "Heading in capital letters over the results of the first measurement.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PONTO DE PARTIDA"
+          }
+        }
+      }
+    },
+    "Samsung S90 and S95, Sony A95": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Samsung S90 e S95, Sony A95"
+          }
+        }
+      }
+    },
+    "Saturation": {
+      "comment": "How strong a colour is. Name of a TV control in some brands; here the app's word.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saturação"
+          }
+        }
+      }
+    },
+    "Save": {
+      "comment": "Button that saves.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Salvar"
+          }
+        }
+      }
+    },
+    "Screen details": {
+      "comment": "Title of the page with the details of one saved TV.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Detalhes da tela"
+          }
+        }
+      }
+    },
+    "Screen facing up": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tela para cima"
+          }
+        }
+      }
+    },
+    "Screen name": {
+      "comment": "Label of the field with the TV's name.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nome da tela"
+          }
+        }
+      }
+    },
+    "Screen options": {
+      "comment": "Title of the page with the options of one saved TV.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opções da tela"
+          }
+        }
+      }
+    },
+    "Screen settings": {
+      "comment": "Title of the page with the settings of one saved TV.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Configurações da tela"
+          }
+        }
+      }
+    },
+    "See it the way\nit was made.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Veja como\nfoi feito."
+          }
+        }
+      }
+    },
+    "See the starting point": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ver o ponto de partida"
+          }
+        }
+      }
+    },
+    "Send us a message on Instagram": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Envie uma mensagem para a gente no Instagram"
+          }
+        }
+      }
+    },
+    "Sensor white level %lld (from the photo's DNG data)": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nível de branco do sensor %lld (dos dados DNG da foto)"
+          }
+        }
+      }
+    },
+    "Sensor white level %lld (learned from a clipped photo)": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nível de branco do sensor %lld (aprendido de uma foto estourada)"
+          }
+        }
+      }
+    },
+    "Sensor white level %lld is too close to the dark level %lld: ignoring it": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O nível de branco do sensor %1$lld está perto demais do nível de preto %2$lld: ignorado"
+          }
+        }
+      }
+    },
+    "Series": {
+      "comment": "The model series of a TV (a maker's range, for example QLED).",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Série"
+          }
+        }
+      }
+    },
+    "Set up": {
+      "comment": "Button that begins the set-up of a TV. A verb.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Preparar"
+          }
+        }
+      }
+    },
+    "Set up the %@": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Configurar %@"
+          }
+        }
+      }
+    },
+    "Set up the camera": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Configurar a câmera"
+          }
+        }
+      }
+    },
+    "Setting up the back main camera": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Preparando a câmera traseira principal"
+          }
+        }
+      }
+    },
+    "Settings": {
+      "comment": "The app's settings page.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Configurações"
+          }
+        }
+      }
+    },
+    "Settings locked · ISO %lld · %@ · focus fixed": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajustes travados · ISO %1$lld · %2$@ · foco fixo"
+          }
+        }
+      }
+    },
+    "Setup failed: %@": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A preparação falhou: %@"
+          }
+        }
+      }
+    },
+    "Share": {
+      "comment": "Button that shares the results (opens the share sheet).",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enviar"
+          }
+        }
+      }
+    },
+    "Shift %@": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Desvio de %@"
+          }
+        }
+      }
+    },
+    "Shown": {
+      "comment": "State of an option that is shown (the pair of Hidden).",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mostrado"
+          }
+        }
+      }
+    },
+    "Shows all the steps, to go back or ahead": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mostra todas as etapas, para voltar ou avançar"
+          }
+        }
+      }
+    },
+    "Six months after calibrating a screen": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seis meses depois de calibrar uma tela"
+          }
+        }
+      }
+    },
+    "Skip: fine-tune without it": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pular: ajuste fino sem isso"
+          }
+        }
+      }
+    },
+    "Slidebean": {
+      "comment": "The maker's name. Keep as written."
+    },
+    "Slidebean · opens YouTube": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Slidebean · abre o YouTube"
+          }
+        }
+      }
+    },
+    "Some greys need another pass": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alguns cinzas precisam de mais um ajuste"
+          }
+        }
+      }
+    },
+    "Some light is still getting in. A fingertip isn't enough: lay the phone screen-up on a table, so the camera on the back is pressed flat against it, and try again.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ainda entra um pouco de luz. A ponta do dedo não basta: deite o celular com a tela para cima sobre uma mesa, de modo que a câmera de trás fique encostada nela, e tente de novo."
+          }
+        }
+      }
+    },
+    "Something to stand the iPhone on, 15–30 cm from the screen": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Algo para apoiar o iPhone, a 15–30 cm da tela"
+          }
+        }
+      }
+    },
+    "Sounds": {
+      "comment": "Settings row for the sounds the app plays (the success chime).",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sons"
+          }
+        }
+      }
+    },
+    "Standard profile": {
+      "comment": "The generic camera profile used when the iPhone has no profile of its own. A title.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Perfil padrão"
+          }
+        }
+      }
+    },
+    "Start a new session": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Começar uma nova sessão"
+          }
+        }
+      }
+    },
+    "Start from the most accurate picture mode (often Filmmaker Mode), then fine-tune it": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Comece pelo modo de imagem mais fiel (muitas vezes o Filmmaker Mode) e depois ajuste com precisão"
+          }
+        }
+      }
+    },
+    "Start the camera": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ligar a câmera"
+          }
+        }
+      }
+    },
+    "Start the camera (Camera setup).": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ligue a câmera (Configuração da câmera)."
+          }
+        }
+      }
+    },
+    "Start the video on the TV": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inicie o vídeo na TV"
+          }
+        }
+      }
+    },
+    "Start the video on the TV: readings appear as soon as the camera sees it.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inicie o vídeo na TV: as leituras aparecem assim que a câmera o vê."
+          }
+        }
+      }
+    },
+    "Start with %@": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Começar com %@"
+          }
+        }
+      }
+    },
+    "Start with everyday TV. Each format keeps its own settings on the TV.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Comece pela TV do dia a dia. Cada formato guarda os próprios ajustes na TV."
+          }
+        }
+      }
+    },
+    "Start: measure the TV as it is": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Começar: medir a TV como está"
+          }
+        }
+      }
+    },
+    "Starting the camera…": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ligando a câmera…"
+          }
+        }
+      }
+    },
+    "Stay calibrated": {
+      "comment": "Heading of the reminders section: it invites the person to keep the TV calibrated.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mantenha a calibração"
+          }
+        }
+      }
+    },
+    "Step %lld of %lld": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Etapa %1$lld de %2$lld"
+          }
+        }
+      }
+    },
+    "Step %lld of 3": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Etapa %lld de 3"
+          }
+        }
+      }
+    },
+    "Still seeing light. Lay the phone screen-up on a table, so the camera on the back is pressed flat against it, and try again.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ainda entra luz. Deite o celular com a tela para cima sobre uma mesa, de modo que a câmera de trás fique encostada nela, e tente de novo."
+          }
+        }
+      }
+    },
+    "Stop the camera": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Desligar a câmera"
+          }
+        }
+      }
+    },
+    "Subscribe to Untangled": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inscreva-se no Untangled"
+          }
+        }
+      }
+    },
+    "TV %lld%%": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TV %lld%%"
+          }
+        }
+      }
+    },
+    "TV %lld%% (measured)": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TV %lld%% (medido)"
+          }
+        }
+      }
+    },
+    "TV %lld%% control": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Controle de %lld%% da TV"
+          }
+        }
+      }
+    },
+    "TV Calibrator": {
+      "comment": "The app's name. Keep as written.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TV Calibrator"
+          }
+        }
+      }
+    },
+    "TV Calibrator by Slidebean": {},
+    "TV Calibrator needs the camera to measure the TV. Allow it in Settings > Privacy & Security > Camera.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O TV Calibrator precisa da câmera para medir a TV. Permita em Ajustes > Privacidade e Segurança > Câmera."
+          }
+        }
+      }
+    },
+    "TV control → moves the grey at": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Controle da TV → move o cinza em"
+          }
+        }
+      }
+    },
+    "TV menu: %@": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Menu da TV: %@"
+          }
+        }
+      }
+    },
+    "TV menu: %@ › %@": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Menu da TV: %1$@ › %2$@"
+          }
+        }
+      }
+    },
+    "TV pictures drift as the panel ages. A quick check takes a few minutes.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A imagem da TV muda com o envelhecimento do painel. Uma conferência rápida leva poucos minutos."
+          }
+        }
+      }
+    },
+    "TVs matched": {
+      "comment": "Settings row: how many TVs this iPhone's camera profile was matched on.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TVs comparadas"
+          }
+        }
+      }
+    },
+    "Tap Measure": {
+      "comment": "Instruction: press the Measure button. The word Measure is the button's own label.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toque em Medir"
+          }
+        }
+      }
+    },
+    "Target": {
+      "comment": "Label of the goal value (the pair of Current).",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alvo"
+          }
+        }
+      }
+    },
+    "Targets": {
+      "comment": "Heading of the list of the goal values.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alvos"
+          }
+        }
+      }
+    },
+    "Test again": {
+      "comment": "Button that repeats a test.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Testar de novo"
+          }
+        }
+      }
+    },
+    "Test reading": {
+      "comment": "Button that takes one test reading.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Leitura de teste"
+          }
+        }
+      }
+    },
+    "Test reading received": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Leitura de teste recebida"
+          }
+        }
+      }
+    },
+    "That isn't a TV Calibrator camera profile.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Isso não é um perfil de câmera do TV Calibrator."
+          }
+        }
+      }
+    },
+    "That profile has no trained matrix yet. Train it on at least one TV first.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esse perfil ainda não tem matriz treinada. Treine-o antes em pelo menos uma TV."
+          }
+        }
+      }
+    },
+    "That profile is for %@, not this iPhone (%@).": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esse perfil é para o %1$@, não para este iPhone (%2$@)."
+          }
+        }
+      }
+    },
+    "That profile's matrix isn't usable.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A matriz desse perfil não é utilizável."
+          }
+        }
+      }
+    },
+    "The %@ videos are on YouTube": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Os vídeos de %@ estão no YouTube"
+          }
+        }
+      }
+    },
+    "The TV has separate settings for HDR, so it’s calibrated after SDR.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A TV tem ajustes separados para HDR, por isso ele é calibrado depois do SDR."
+          }
+        }
+      }
+    },
+    "The TV plays test-pattern videos from our YouTube channel. Your iPhone's camera reads each colour, and the app tells you which setting to change and by how much. Nothing is installed on the TV.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A TV reproduz vídeos de padrões de teste do nosso canal no YouTube. A câmera do iPhone lê cada cor, e o app diz qual ajuste mudar e quanto. Nada é instalado na TV."
+          }
+        }
+      }
+    },
+    "The TV should show its %@ badge. You start each video with the TV's remote.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A TV deve mostrar o selo %@. Você inicia cada vídeo com o controle remoto da TV."
+          }
+        }
+      }
+    },
+    "The TV should show no HDR badge. You start each video with the TV's remote.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A TV não deve mostrar nenhum selo de HDR. Você inicia cada vídeo com o controle remoto da TV."
+          }
+        }
+      }
+    },
+    "The YouTube app on the TV": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O app do YouTube na TV"
+          }
+        }
+      }
+    },
+    "The app doesn't know what kind of screen this is, so the readings are approximate. Choose its screen type in Screen settings for accurate readings.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O app não sabe que tipo de tela é esta, então as leituras são aproximadas. Escolha o tipo da tela em Configurações da tela para ter leituras precisas."
+          }
+        }
+      }
+    },
+    "The bars haven't moved for a minute. If you've been adjusting, it may be the wrong control: try the one a step above or below, and when you find it, pick it under “The control that moves this grey”.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "As barras não se mexem há um minuto. Se você está ajustando, talvez seja o controle errado: tente o de uma etapa acima ou abaixo e, quando achar o certo, escolha-o em “O controle que move este cinza”."
+          }
+        }
+      }
+    },
+    "The box isn't evenly lit: move closer so the patch fills it.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A caixa não está bem iluminada por igual: chegue mais perto para o quadro preenchê-la."
+          }
+        }
+      }
+    },
+    "The bright end could be closer: redo it below, or fine-tune.": {
+      "comment": "Grey tip: the bright end is off.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A parte clara poderia chegar mais perto: refaça-a abaixo ou faça o ajuste fino."
+          }
+        }
+      }
+    },
+    "The camera didn't answer in time": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A câmera não respondeu a tempo"
+          }
+        }
+      }
+    },
+    "The camera finished without a photo": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A câmera terminou sem entregar uma foto"
+          }
+        }
+      }
+    },
+    "The camera is off.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A câmera está desligada."
+          }
+        }
+      }
+    },
+    "The camera is running with different settings than its profile was trained with (%@). This can follow an iOS update: check for a newer profile in Settings.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A câmera está funcionando com ajustes diferentes dos usados para treinar o perfil (%@). Isso pode acontecer após uma atualização do iOS: veja nos Ajustes se há um perfil mais novo."
+          }
+        }
+      }
+    },
+    "The camera isn't ready.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A câmera não está pronta."
+          }
+        }
+      }
+    },
+    "The camera reads each kind differently. The model name or the box usually says.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A câmera lê cada tipo de um jeito. O nome do modelo ou a caixa costuma dizer."
+          }
+        }
+      }
+    },
+    "The camera stopped (%@). Starting it again.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A câmera parou (%@). Iniciando de novo."
+          }
+        }
+      }
+    },
+    "The control that moves this grey": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O controle que move este cinza"
+          }
+        }
+      }
+    },
+    "The dark end and the bright end could be closer: redo it below, or fine-tune.": {
+      "comment": "Grey tip: the dark end and the bright end are off.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A parte escura e a parte clara poderiam chegar mais perto: refaça-as abaixo ou faça o ajuste fino."
+          }
+        }
+      }
+    },
+    "The dark end and the middle greys and the bright end could be closer: redo it below, or fine-tune.": {
+      "comment": "Grey tip: the dark end, the middle greys and the bright end are off.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A parte escura, os cinzas do meio e a parte clara poderiam chegar mais perto: refaça-as abaixo ou faça o ajuste fino."
+          }
+        }
+      }
+    },
+    "The dark end and the middle greys could be closer: redo it below, or fine-tune.": {
+      "comment": "Grey tip: the dark end and the middle greys are off.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A parte escura e os cinzas do meio poderiam chegar mais perto: refaça-os abaixo ou faça o ajuste fino."
+          }
+        }
+      }
+    },
+    "The dark end could be closer: redo it below, or fine-tune.": {
+      "comment": "Grey tip: many greys are off, only the dark end among the parts. Seven whole sentences.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A parte escura poderia chegar mais perto: refaça-a abaixo ou faça o ajuste fino."
+          }
+        }
+      }
+    },
+    "The iPhone couldn't take a photo.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O iPhone não conseguiu tirar a foto."
+          }
+        }
+      }
+    },
+    "The iPhone lying screen-up on a table, its back camera pressed flat against it": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O iPhone deitado sobre uma mesa, com a tela para cima e a câmera traseira encostada nela"
+          }
+        }
+      }
+    },
+    "The middle greys and the bright end could be closer: redo it below, or fine-tune.": {
+      "comment": "Grey tip: the middle greys and the bright end are off.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Os cinzas do meio e a parte clara poderiam chegar mais perto: refaça-os abaixo ou faça o ajuste fino."
+          }
+        }
+      }
+    },
+    "The middle greys could be closer: redo it below, or fine-tune.": {
+      "comment": "Grey tip: the middle greys are off.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Os cinzas do meio poderiam chegar mais perto: refaça-os abaixo ou faça o ajuste fino."
+          }
+        }
+      }
+    },
+    "The phone on a stand, 15 to 30 centimetres from the TV, facing the middle of the screen": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O celular em um suporte, de 15 a 30 centímetros da TV, de frente para o meio da tela"
+          }
+        }
+      }
+    },
+    "The profile server needs a newer version of the app. Update TV Calibrator.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O servidor de perfis exige uma versão mais nova do app. Atualize o TV Calibrator."
+          }
+        }
+      }
+    },
+    "The standard profile works for now. Settings checks for a newer one.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O perfil padrão serve por enquanto. Os Ajustes procuram um mais novo."
+          }
+        }
+      }
+    },
+    "The video, and what you need": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O vídeo e o que você precisa"
+          }
+        }
+      }
+    },
+    "Then measure again with the same video. The app compares the two and finds each control.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Depois meça de novo com o mesmo vídeo. O app compara as duas medições e descobre cada controle."
+          }
+        }
+      }
+    },
+    "Then place your phone on a stand": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Depois, coloque o celular em um suporte"
+          }
+        }
+      }
+    },
+    "This TV has only 2-point white balance (Screen settings), so there's nothing to fine-tune beyond the bright and dark ends.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esta TV só tem balanço de branco de 2 pontos (Configurações da tela), então não há o que ajustar com precisão além da parte clara e da parte escura."
+          }
+        }
+      }
+    },
+    "This TV's readings wobble about ±%@%%, so the bars show an average.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "As leituras desta TV oscilam cerca de ±%@%%, por isso as barras mostram uma média."
+          }
+        }
+      }
+    },
+    "This app goes with Slidebean's videos on what calibration does to a TV's picture, with a full session start to finish. If you haven't seen them, they're worth a few minutes first.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Este app acompanha os vídeos da Slidebean sobre o que a calibração faz com a imagem da TV, com uma sessão completa do início ao fim. Se você ainda não os viu, vale ver alguns minutos antes."
+          }
+        }
+      }
+    },
+    "This build has no camera profiles and no profile server (ServerConfig.plist).": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esta versão não tem perfis de câmera nem servidor de perfis (ServerConfig.plist)."
+          }
+        }
+      }
+    },
+    "This iPhone": {
+      "comment": "Name of the phone the app runs on.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Este iPhone"
+          }
+        }
+      }
+    },
+    "This iPhone (%@) doesn't have its own camera profile yet, so it uses the standard one (%@). Readings are approximate. When a profile for this model is ready, it downloads automatically.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Este iPhone (%1$@) ainda não tem um perfil de câmera próprio, então usa o perfil padrão (%2$@). As leituras são aproximadas. Quando o perfil deste modelo estiver pronto, ele será baixado automaticamente."
+          }
+        }
+      }
+    },
+    "This iPhone (%@) isn't supported yet: its camera hasn't been matched to the calibrator. You can still try the demo.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Este iPhone (%@) ainda não é compatível: a câmera dele ainda não foi ajustada ao calibrador. Você ainda pode testar a demonstração."
+          }
+        }
+      }
+    },
+    "This iPhone can't take RAW photos, which the camera meter needs.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Este iPhone não tira fotos RAW, que o medidor de câmera exige."
+          }
+        }
+      }
+    },
+    "This iPhone has no back camera.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Este iPhone não tem câmera traseira."
+          }
+        }
+      }
+    },
+    "This iPhone has no camera profile of its own yet and uses the standard one, so its readings are approximate: differences under about 3 dE may not be real.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Este iPhone ainda não tem um perfil de câmera próprio e usa o padrão, então as leituras são aproximadas: diferenças abaixo de cerca de 3 dE podem não ser reais."
+          }
+        }
+      }
+    },
+    "This iPhone's camera profile hasn't been matched on a %@ screen yet, so the readings are approximate: differences under about 3 dE may not be real.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O perfil de câmera deste iPhone ainda não foi ajustado em uma tela %@, então as leituras são aproximadas: diferenças abaixo de cerca de 3 dE podem não ser reais."
+          }
+        }
+      }
+    },
+    "This needs **total darkness**: lay the iPhone screen-up on a table, so the camera is pressed flat against it. A fingertip isn't enough.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Isto exige **escuridão total**: deite o iPhone sobre uma mesa, com a tela para cima, de modo que a câmera fique encostada nela. A ponta do dedo não basta."
+          }
+        }
+      }
+    },
+    "This screen was removed.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esta tela foi removida."
+          }
+        }
+      }
+    },
+    "Time to re-check %@": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hora de conferir %@ de novo"
+          }
+        }
+      }
+    },
+    "Too bright for the camera. Move the phone a little further from the TV.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Claro demais para a câmera. Afaste um pouco o celular da TV."
+          }
+        }
+      }
+    },
+    "Too bright: lower %@": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Claro demais: diminua %@"
+          }
+        }
+      }
+    },
+    "Too dim: raise %@": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escuro demais: aumente %@"
+          }
+        }
+      }
+    },
+    "Too little": {
+      "comment": "Verdict on a colour: not enough (the pair of Too much).",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pouco demais"
+          }
+        }
+      }
+    },
+    "Too little: raise it": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pouco: aumente"
+          }
+        }
+      }
+    },
+    "Too much": {
+      "comment": "Verdict on a colour: too much (the pair of Too little).",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Demais"
+          }
+        }
+      }
+    },
+    "Too much: lower it": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Demais: diminua"
+          }
+        }
+      }
+    },
+    "Too strong: lower %@": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Forte demais: diminua %@"
+          }
+        }
+      }
+    },
+    "Too weak: raise %@": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fraco demais: aumente %@"
+          }
+        }
+      }
+    },
+    "Try the demo, no screen needed": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Experimente a demonstração, sem precisar de tela"
+          }
+        }
+      }
+    },
+    "Try the remote buttons below.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Experimente os botões do controle remoto abaixo."
+          }
+        }
+      }
+    },
+    "Turn on notifications": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ativar notificações"
+          }
+        }
+      }
+    },
+    "Turn them on for TV Calibrator in the iPhone's Settings": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ative-as para o TV Calibrator nos Ajustes do iPhone"
+          }
+        }
+      }
+    },
+    "UNTANGLED BY SLIDEBEAN": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "UNTANGLED, DA SLIDEBEAN"
+          }
+        }
+      }
+    },
+    "USB file": {
+      "comment": "One test video file on a USB stick.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "USB (arquivo)"
+          }
+        }
+      }
+    },
+    "USB files": {
+      "comment": "The test video files on a USB stick.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "USB (arquivos)"
+          }
+        }
+      }
+    },
+    "Until both bars sit on the line. Leave Green alone.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Até as duas barras ficarem sobre a linha. Não mexa no Verde."
+          }
+        }
+      }
+    },
+    "Upcoming": {
+      "comment": "Heading of the list of steps still to do.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Próximos"
+          }
+        }
+      }
+    },
+    "Use after changing a setting, to see its effect sooner": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Use depois de mudar um ajuste, para ver o efeito mais cedo"
+          }
+        }
+      }
+    },
+    "Using the standard profile: readings are approximate.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usando o perfil padrão: as leituras são aproximadas."
+          }
+        }
+      }
+    },
+    "Usual for %@": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Comum em %@"
+          }
+        }
+      }
+    },
+    "Very good": {
+      "comment": "Quality word on the scale of results (Excellent, Very good, Good). One word.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Muito bom"
+          }
+        }
+      }
+    },
+    "View %@ results": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ver resultados de %@"
+          }
+        }
+      }
+    },
+    "Waiting for its flashes…": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esperando os clarões…"
+          }
+        }
+      }
+    },
+    "Watch how TV calibration works": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Veja como funciona a calibração de TV"
+          }
+        }
+      }
+    },
+    "Watch how TV calibration works, on YouTube": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Veja como funciona a calibração de TV, no YouTube"
+          }
+        }
+      }
+    },
+    "Welcome": {
+      "comment": "Greeting title of the first screen.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Boas-vindas"
+          }
+        }
+      }
+    },
+    "What the numbers mean": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O que significam os números"
+          }
+        }
+      }
+    },
+    "What you need, how it works": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O que você precisa e como funciona"
+          }
+        }
+      }
+    },
+    "When a new video goes up on YouTube": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quando sai um vídeo novo no YouTube"
+          }
+        }
+      }
+    },
+    "White is off target": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O branco está fora do alvo"
+          }
+        }
+      }
+    },
+    "White is on target": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O branco está no alvo"
+          }
+        }
+      }
+    },
+    "White point": {
+      "comment": "The colour of white (its warm or cool tint). A title of a result.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ponto de branco"
+          }
+        }
+      }
+    },
+    "White point target": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alvo do ponto de branco"
+          }
+        }
+      }
+    },
+    "Yellow": {
+      "comment": "A colour's name on its own, as in a list or a label.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Amarelo"
+          }
+        }
+      }
+    },
+    "You can change these details later.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Você pode mudar estes detalhes depois."
+          }
+        }
+      }
+    },
+    "YouTube": {
+      "comment": "The video service's name. Keep as written.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "YouTube"
+          }
+        }
+      }
+    },
+    "YouTube can't play %@: download the pattern files, copy them to a USB drive and play them on the TV. Do SDR and HDR10 first; this builds on those settings.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O YouTube não reproduz %@: baixe os arquivos de padrões, copie para um pen drive e reproduza na TV. Faça antes o SDR e o HDR10; este formato se apoia nesses ajustes."
+          }
+        }
+      }
+    },
+    "YouTube · on your TV": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "YouTube · na sua TV"
+          }
+        }
+      }
+    },
+    "Your TV is showing stronger colours than %@ uses. That's usually a setting, not something the colour sliders can fix. Check that the picture mode is Filmmaker or Cinema and %@. Playing from an Apple TV or another box? Set it to match the video's dynamic range (Apple TV: Settings › Video and Audio › Match Content › Match Dynamic Range), so the TV gets the video as it is.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sua TV está mostrando cores mais fortes do que as do %1$@. Isso costuma ser um ajuste, e não algo que os controles de cor resolvam. Confira se o modo de imagem é Filmmaker ou Cinema e %2$@. Está reproduzindo de uma Apple TV ou de outro aparelho? Configure-o para acompanhar a faixa dinâmica do vídeo (Apple TV: Settings › Video and Audio › Match Content › Match Dynamic Range), para a TV receber o vídeo como ele é."
+          }
+        }
+      }
+    },
+    "Your TV is showing weaker colours than %@ uses. That's usually a setting, not something the colour sliders can fix. Check that the picture mode is Filmmaker or Cinema and %@. Playing from an Apple TV or another box? Set it to match the video's dynamic range (Apple TV: Settings › Video and Audio › Match Content › Match Dynamic Range), so the TV gets the video as it is.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sua TV está mostrando cores mais fracas do que as do %1$@. Isso costuma ser um ajuste, e não algo que os controles de cor resolvam. Confira se o modo de imagem é Filmmaker ou Cinema e %2$@. Está reproduzindo de uma Apple TV ou de outro aparelho? Configure-o para acompanhar a faixa dinâmica do vídeo (Apple TV: Settings › Video and Audio › Match Content › Match Dynamic Range), para a TV receber o vídeo como ele é."
+          }
+        }
+      }
+    },
+    "Your TV's remote": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O controle remoto da TV"
+          }
+        }
+      }
+    },
+    "Your iPhone is the meter": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seu iPhone é o medidor"
+          }
+        }
+      }
+    },
+    "Your picture, measured.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sua imagem, medida."
+          }
+        }
+      }
+    },
+    "Your screens": {
+      "comment": "Heading of the list of the person's saved TVs.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suas telas"
+          }
+        }
+      }
+    },
+    "Your starting point": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seu ponto de partida"
+          }
+        }
+      }
+    },
+    "after": {
+      "comment": "Lower-case word on the gauge legend: the marker for the measurement after the corrections.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "depois"
+          }
+        }
+      }
+    },
+    "before": {
+      "comment": "Lower-case word on the gauge legend: the marker for the measurement before the corrections.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "antes"
+          }
+        }
+      }
+    },
+    "built in": {
+      "comment": "Where a camera profile comes from: the app carries it. Used inside a sentence, in lower case.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "embutido"
+          }
+        }
+      }
+    },
+    "by Slidebean": {
+      "comment": "Credit line under the app name. The maker's name stays as written.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "da Slidebean"
+          }
+        }
+      }
+    },
+    "cd/m²": {
+      "comment": "Unit of brightness (candela per square metre). Keep as written."
+    },
+    "chip blue": {
+      "comment": "Short name under a colour circle: about six letters fit at the largest text size.",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Blue"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Azul"
+          }
+        }
+      }
+    },
+    "chip cyan": {
+      "comment": "Short name under a colour circle: about six letters fit at the largest text size.",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cyan"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ciano"
+          }
+        }
+      }
+    },
+    "chip green": {
+      "comment": "Short name under a colour circle: about six letters fit at the largest text size.",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Green"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verde"
+          }
+        }
+      }
+    },
+    "chip magenta": {
+      "comment": "Short name under a colour circle: about six letters fit at the largest text size.",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Magenta"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Magenta"
+          }
+        }
+      }
+    },
+    "chip red": {
+      "comment": "Short name under a colour circle: about six letters fit at the largest text size.",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Red"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verm."
+          }
+        }
+      }
+    },
+    "chip yellow": {
+      "comment": "Short name under a colour circle: about six letters fit at the largest text size.",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yellow"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Amar."
+          }
+        }
+      }
+    },
+    "dE %@": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "dE %@"
+          }
+        }
+      }
+    },
+    "dE %@ from D65": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "dE %@ do D65"
+          }
+        }
+      }
+    },
+    "dE %@ in training": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "dE %@ no treinamento"
+          }
+        }
+      }
+    },
+    "dE %@ on a new TV": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "dE %@ em uma TV nova"
+          }
+        }
+      }
+    },
+    "downloaded": {
+      "comment": "Where a camera profile comes from: it was downloaded. Used inside a sentence, in lower case.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "baixado"
+          }
+        }
+      }
+    },
+    "e.g. Living room OLED": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ex.: OLED da sala"
+          }
+        }
+      }
+    },
+    "from the %@ download (USB stick or a media app)": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "do download de %@ (pen drive ou app de mídia)"
+          }
+        }
+      }
+    },
+    "iPhone camera": {
+      "comment": "Name of the meter: the iPhone's camera.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Câmera do iPhone"
+          }
+        }
+      }
+    },
+    "imported": {
+      "comment": "Where a camera profile comes from: it was imported from a file. Used inside a sentence, in lower case.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "importado"
+          }
+        }
+      }
+    },
+    "in the %@ playlist on YouTube": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "na playlist de %@ no YouTube"
+          }
+        }
+      }
+    },
+    "in-text blue": {
+      "comment": "A colour's name as it stands inside a sentence, with its article and in lower case where your language writes it so. English keeps the name as it is shown.",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Blue"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "o azul"
+          }
+        }
+      }
+    },
+    "in-text cyan": {
+      "comment": "A colour's name as it stands inside a sentence, with its article and in lower case where your language writes it so. English keeps the name as it is shown.",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cyan"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "o ciano"
+          }
+        }
+      }
+    },
+    "in-text green": {
+      "comment": "A colour's name as it stands inside a sentence, with its article and in lower case where your language writes it so. English keeps the name as it is shown.",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Green"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "o verde"
+          }
+        }
+      }
+    },
+    "in-text magenta": {
+      "comment": "A colour's name as it stands inside a sentence, with its article and in lower case where your language writes it so. English keeps the name as it is shown.",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Magenta"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "o magenta"
+          }
+        }
+      }
+    },
+    "in-text red": {
+      "comment": "A colour's name as it stands inside a sentence, with its article and in lower case where your language writes it so. English keeps the name as it is shown.",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Red"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "o vermelho"
+          }
+        }
+      }
+    },
+    "in-text yellow": {
+      "comment": "A colour's name as it stands inside a sentence, with its article and in lower case where your language writes it so. English keeps the name as it is shown.",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yellow"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "o amarelo"
+          }
+        }
+      }
+    },
+    "percent": {
+      "comment": "The word read aloud by VoiceOver after a number.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": " por cento"
+          }
+        }
+      }
+    },
+    "standard profile": {
+      "comment": "The generic camera profile, inside a sentence, in lower case.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "perfil padrão"
+          }
+        }
+      }
+    },
+    "target 2.40": {
+      "comment": "A caption: the target gamma value is 2.40. Keep the number as written for your decimal separator.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "alvo 2.40"
+          }
+        }
+      }
+    },
+    "unknown error": {
+      "comment": "Words put in a sentence when the system gives no reason for a failure. Lower case.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "erro desconhecido"
+          }
+        }
+      }
+    },
+    "was %@": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "antes %@"
+          }
+        }
+      }
+    },
+    "· target 2.40": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "· alvo 2,40"
+          }
+        }
+      }
+    },
+    "→ %@%%": {},
+    "✓": {},
+    "✓ Camera locked": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "✓ Câmera travada"
+          }
+        }
+      }
+    },
+    "✓ Darkness measured": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "✓ Escuro medido"
+          }
+        }
+      }
+    },
+    "✓ Phone placement checked": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "✓ Posição do celular verificada"
+          }
+        }
+      }
+    },
+    "✓ Profile · ✓ camera locked": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "✓ Perfil · ✓ câmera travada"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}
