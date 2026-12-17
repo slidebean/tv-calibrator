@@ -271,7 +271,7 @@ public struct LiveAnalysis: Sendable {
             let vals = [bal.x, bal.y, bal.z]
             let mx = vals.indices.max { vals[$0] < vals[$1] } ?? 0
             let mn = vals.indices.min { vals[$0] < vals[$1] } ?? 0
-            let names = [String(localized: "Red"), String(localized: "Green"), String(localized: "Blue")]
+            let names = ["Red", "Green", "Blue"]
             out.advice = vals[mx] - vals[mn] <= 0.01 ? String(localized: "White is on target.")
                 : String(localized: "\(names[mx]) is high and \(names[mn]) is low: lower \(names[mx]) or raise \(names[mn]).")
         } else {

@@ -601,7 +601,7 @@ public enum AutoCalibration {
                 var plan = Plan(report: Analysis.analyse(cur.meas, hdr: hdr))
                 plan.banner = .undo
                 plan.discard = true
-                plan.message = "White is now \(String(format: "%.0f", w.y)) cd/m², but it was \(String(format: "%.0f", pw.y)) cd/m² last round. The white balance and colour controls can't do that, so another setting changed: picture mode, brightness, peak brightness, energy saving or the light sensor. Put it back and run the round again, or start over if you meant to change it. (This round wasn't kept.)"
+                plan.message = String(localized: "White is now \(String(format: "%.0f", w.y)) cd/m², but it was \(String(format: "%.0f", pw.y)) cd/m² last round. The white balance and colour controls can't do that, so another setting changed: picture mode, brightness, peak brightness, energy saving or the light sensor. Put it back and run the round again, or start over if you meant to change it. (This round wasn't kept.)")
                 return plan
             }
         }
@@ -653,7 +653,7 @@ public enum AutoCalibration {
             let before = Analysis.analyse(st.rounds[fine[fine.count - 2]].meas, hdr: hdr)
             if Analysis.greyAverage(rep, hdr: hdr) > 0.9 * Analysis.greyAverage(before, hdr: hdr) {
                 changes = changes.filter { !$0.key.hasPrefix("p20:") }
-                plan.notes.append("The last 20-point rounds didn't improve the greyscale (dE \(String(format: "%.1f", Analysis.greyAverage(before, hdr: hdr))) -> \(String(format: "%.1f", Analysis.greyAverage(rep, hdr: hdr)))), so the app has stopped adjusting it: further changes would be chasing measurement noise or the TV's own processing.")
+                plan.notes.append(String(localized: "The last 20-point rounds didn't improve the greyscale (dE \(String(format: "%.1f", Analysis.greyAverage(before, hdr: hdr))) -> \(String(format: "%.1f", Analysis.greyAverage(rep, hdr: hdr)))), so the app has stopped adjusting it: further changes would be chasing measurement noise or the TV's own processing."))
             }
         }
         // Same for colours: two rounds of colour changes that didn't help -> stop changing colours.
@@ -665,7 +665,7 @@ public enum AutoCalibration {
             let before = Analysis.analyse(st.rounds[colRounds[colRounds.count - 2]].meas, hdr: hdr)
             if Analysis.colourAverage(rep) > 0.9 * Analysis.colourAverage(before) {
                 changes = changes.filter { !isColourKey($0.key) }
-                plan.notes.append("The last colour changes didn't improve the colours (dE \(String(format: "%.1f", Analysis.colourAverage(before))) -> \(String(format: "%.1f", Analysis.colourAverage(rep)))), so the app has stopped adjusting them.")
+                plan.notes.append(String(localized: "The last colour changes didn't improve the colours (dE \(String(format: "%.1f", Analysis.colourAverage(before))) -> \(String(format: "%.1f", Analysis.colourAverage(rep)))), so the app has stopped adjusting them."))
             }
         }
         let avgG = Analysis.greyAverage(rep, hdr: hdr), maxG = Analysis.greyMax(rep, hdr: hdr)
@@ -725,7 +725,7 @@ public enum ChangeTables {
     /// Groups change keys into the TV's menus, in the order the TV shows them.
     public static func menus(_ changes: [String: Int], points: Int) -> [ChangeMenu] {
         var out: [ChangeMenu] = []
-        let rgb = [String(localized: "Red"), String(localized: "Green"), String(localized: "Blue")]
+        let rgb = ["Red", "Green", "Blue"]
         func v(_ k: String) -> Int { changes[k] ?? 0 }
         // 2-point
         var two: [ChangeRow] = []
@@ -759,7 +759,7 @@ public enum ChangeTables {
         let hsl = Patterns.menuOrder.filter { c in changes.keys.contains(where: { $0.hasPrefix("hsl:\(c):") }) }
         if !hsl.isEmpty {
             out.append(ChangeMenu(id: "hsl", title: "Color Management", subtitle: "per colour",
-                                  columns: [String(localized: "Hue"), String(localized: "Saturation"), String(localized: "Brightness")],
+                                  columns: ["Hue", "Saturation", "Brightness"],
                                   rows: hsl.map { c in ChangeRow(id: c, label: c.capitalized,
                                                                  values: ["hue", "sat", "lum"].map { v("hsl:\(c):\($0)") }) }))
         }

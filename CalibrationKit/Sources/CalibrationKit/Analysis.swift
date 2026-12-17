@@ -81,7 +81,7 @@ public enum Analysis {
             let drift = (W1.y / Yw - 1) * 100
             rep.drift = drift
             if abs(drift) > 3 {
-                rep.warnings.append("Brightness drifted \(String(format: "%+.1f", drift))% during the run (TV not warmed up, or auto-brightness/energy saving still on).")
+                rep.warnings.append(String(localized: "Brightness drifted \(String(format: "%+.1f", drift))% during the run (TV not warmed up, or auto-brightness/energy saving still on)."))
             }
         }
         // missed patches, in the video's order
@@ -111,7 +111,7 @@ public enum Analysis {
             let peak = rep.greys.map { $0.Y }.max() ?? 0
             rep.peak = peak
             let names = clip.map { $0.name.components(separatedBy: " (")[0] }.joined(separator: ", ")
-            rep.warnings.append("The TV tops out around \(String(format: "%.0f", peak)) cd/m² - steps above that (\(names)) are left out of the corrections.")
+            rep.warnings.append(String(localized: "The TV tops out around \(String(format: "%.0f", peak)) cd/m² - steps above that (\(names)) are left out of the corrections."))
         }
         let tg = Patterns.colourTargets(hdr: hdr)
         // HDR: judge colours against the TV's own 100-nit white, so an overall HDR brightness
