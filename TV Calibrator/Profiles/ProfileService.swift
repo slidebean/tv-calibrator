@@ -258,7 +258,7 @@ final class ProfileService: ObservableObject {
             if isStandard {
                 return String(localized: "This iPhone (\(model)) doesn't have its own camera profile yet, so it uses the standard one (\(name)). Readings are approximate. When a profile for this model is ready, it downloads automatically.")
             }
-            return String(localized: "\(name), profile v\(p.version)\(isImported ? " (imported)" : "") - accuracy: \(p.accuracyWord)")
+            return String(localized: "\(name), profile v\(p.version)\(isImported ? String(localized: " (imported)") : "") - accuracy: \(p.accuracyWord)")
         case .unsupported:
             return String(localized: "This iPhone (\(model)) isn't supported yet: its camera hasn't been matched to the calibrator. You can still try the demo.")
         case .offline(let why): return why

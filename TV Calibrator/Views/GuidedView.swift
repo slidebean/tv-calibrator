@@ -206,7 +206,7 @@ struct StepBar: View {
                         .contentShape(RoundedRectangle(cornerRadius: 8))
                     }
                     .buttonStyle(.plain)
-                    .accessibilityLabel(String(localized: "\(step.label), step \(i + 1)\(now ? ", current" : done ? ", done" : "")"))
+                    .accessibilityLabel(String(localized: "\(step.label), step \(i + 1)\(now ? String(localized: ", current") : done ? String(localized: ", done") : "")"))
                 }
             }
             HStack(alignment: .firstTextBaseline) {

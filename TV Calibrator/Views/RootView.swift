@@ -324,7 +324,7 @@ private struct FormatChip: View {
         .background(RoundedRectangle(cornerRadius: 6).fill(stage == .done ? mode.tint : Color.clear))
         .overlay(RoundedRectangle(cornerRadius: 6)
             .stroke(stage == .done ? Color.clear : stage == .started ? mode.tint.opacity(0.7) : Theme.hairline, lineWidth: 1))
-        .accessibilityLabel(String(localized: "\(mode.label): \(stage == .done ? "calibrated" : stage == .started ? "started" : "not started")"))
+        .accessibilityLabel(String(localized: "\(mode.label): \(stage == .done ? String(localized: "calibrated") : stage == .started ? String(localized: "started") : String(localized: "not started"))"))
     }
 }
 
@@ -623,7 +623,7 @@ private extension View {
 
     /// "Delete Living room OLED?" with Cancel and Delete, shown while `doomed` holds a screen.
     func deleteScreenAlert(_ doomed: Binding<TVRecord?>, delete: @escaping (TVRecord) -> Void) -> some View {
-        alert("Delete \(doomed.wrappedValue?.name ?? "this screen")?",
+        alert("Delete \(doomed.wrappedValue?.name ?? String(localized: "this screen"))?",
               isPresented: Binding(get: { doomed.wrappedValue != nil }, set: { if !$0 { doomed.wrappedValue = nil } }),
               presenting: doomed.wrappedValue) { tv in
             Button("Cancel", role: .cancel) { doomed.wrappedValue = nil }

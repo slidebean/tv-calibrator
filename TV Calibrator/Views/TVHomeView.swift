@@ -205,7 +205,7 @@ private struct ScreenReportCard: View {
     var body: some View {
         ReportPanel {
             HStack(alignment: .center, spacing: 8) {
-                Text(finished ? "CALIBRATED" : String(localized: "STARTING POINT"))
+                Text(finished ? String(localized: "CALIBRATED") : String(localized: "STARTING POINT"))
                     .font(.badge)
                     .tracking(0.8)
                     .foregroundStyle(finished ? Theme.green : Theme.accent)

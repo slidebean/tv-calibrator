@@ -1,6 +1,17 @@
 {
   "sourceLanguage": "en",
   "strings": {
+    " (imported)": {
+      "comment": "Follows a camera profile's version in \"NAME, profile v2 (imported) - accuracy: ...\". Keep the leading space.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": " (importado)"
+          }
+        }
+      }
+    },
     " (set it to 2 Point)": {
       "comment": "Follows the LG menu path: tells the person to switch the white balance to 2 points. Starts with a space.",
       "localizations": {
@@ -607,6 +618,28 @@
           "stringUnit": {
             "state": "translated",
             "value": ", fotos RAW %@"
+          }
+        }
+      }
+    },
+    ", current": {
+      "comment": "Read aloud after a step's name: \"Check, step 5, current\". Keep the leading comma and space.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": ", atual"
+          }
+        }
+      }
+    },
+    ", done": {
+      "comment": "Read aloud after a step's name: \"Check, step 5, done\". Keep the leading comma and space.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": ", concluída"
           }
         }
       }
@@ -1293,6 +1326,17 @@
           "stringUnit": {
             "state": "translated",
             "value": "Leve o ponto para dentro do anel"
+          }
+        }
+      }
+    },
+    "CALIBRATED": {
+      "comment": "The label above a TV home card once its calibration is finished; the other state says \"STARTING POINT\". Capitals, one short word.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "CALIBRADA"
           }
         }
       }
@@ -6719,6 +6763,17 @@
         }
       }
     },
+    "calibrated": {
+      "comment": "Read aloud by VoiceOver after the format name, for a format whose calibration is finished: \"SDR: calibrated\".",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "calibrado"
+          }
+        }
+      }
+    },
     "cd/m²": {
       "comment": "Unit of brightness (candela per square metre). Keep as written."
     },
@@ -7040,6 +7095,17 @@
         }
       }
     },
+    "not started": {
+      "comment": "Read aloud by VoiceOver after the format name: \"SDR: not started\".",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "não iniciado"
+          }
+        }
+      }
+    },
     "percent": {
       "comment": "The word read aloud by VoiceOver after a number.",
       "localizations": {
@@ -7058,6 +7124,17 @@
           "stringUnit": {
             "state": "translated",
             "value": "perfil padrão"
+          }
+        }
+      }
+    },
+    "started": {
+      "comment": "Read aloud by VoiceOver after the format name: \"SDR: started\".",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iniciado"
           }
         }
       }
@@ -7143,6 +7220,17 @@
           "stringUnit": {
             "state": "translated",
             "value": "o vídeo de padrões"
+          }
+        }
+      }
+    },
+    "this screen": {
+      "comment": "Stands in for a screen's name in \"Delete this screen?\" when the name is missing.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "esta tela"
           }
         }
       }
