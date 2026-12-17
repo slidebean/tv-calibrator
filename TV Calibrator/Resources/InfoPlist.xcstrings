@@ -1,0 +1,17 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "NSCameraUsageDescription": {
+      "comment": "Privacy - Camera Usage Description. The sentence iOS shows when the app asks for the camera.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O TV Calibrator usa a câmera como medidor de luz para medir a imagem da sua TV. Nada é gravado nem enviado."
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}
