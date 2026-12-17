@@ -110,7 +110,7 @@ final class LabLink: ObservableObject {
     }
 
     func pair(host: String, port: Int, code: String) async -> String? {
-        guard let url = URL(string: "http://\(host):\(port)/api/phone/pair") else { return "That address doesn't look right." }
+        guard let url = URL(string: "http://\(host):\(port)/api/phone/pair") else { return String(localized: "That address doesn't look right.") }
         var request = URLRequest(url: url)
         request.httpMethod = "POST"
         request.setValue("application/json", forHTTPHeaderField: "Content-Type")

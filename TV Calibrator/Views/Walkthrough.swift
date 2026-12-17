@@ -248,7 +248,7 @@ struct DarkRoomArt: View {
     var body: some View {
         HStack(alignment: .top, spacing: 30) {
             item("lightbulb.slash", String(localized: "Lights off"))
-            item("tv", "TV on")
+            item("tv", String(localized: "TV on"))
             item("timer", String(localized: "20–30 min"))
         }
         .accessibilityElement(children: .combine)

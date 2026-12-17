@@ -791,8 +791,8 @@ struct CheckStep: View {
                 Grid(alignment: .leading, horizontalSpacing: 6, verticalSpacing: 0) {
                     GridRow {
                         heading(String(localized: "Grey"))
-                        heading(String(localized: "Red"))
-                        heading(String(localized: "Blue"))
+                        heading(ColourWords.chip("red"))
+                        heading(ColourWords.chip("blue"))
                         heading("dE")
                         heading("")
                     }

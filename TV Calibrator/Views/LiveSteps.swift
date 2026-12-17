@@ -279,7 +279,7 @@ struct WhiteBalanceStep: View {
     }
 
     var whereText: String {
-        kind == .fine ? brand.whiteBalancePath.replacingOccurrences(of: " (set it to 2 Point)", with: "") + " › 10 or 20 Point"
+        kind == .fine ? brand.whiteBalanceMenu + String(localized: " › 10 or 20 Point", comment: "Follows a TV menu path: the white balance menu with 10 or 20 points. Point is the maker's word; keep › and the leading space.")
             : brand.whiteBalancePath
     }
 
