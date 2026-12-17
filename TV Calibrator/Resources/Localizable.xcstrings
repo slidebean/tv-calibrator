@@ -1272,7 +1272,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "O brilho variou %@%%% durante a execução (TV sem aquecer, ou brilho automático ou economia de energia ainda ligados)."
+            "value": "O brilho variou %@%% durante a execução (TV sem aquecer, ou brilho automático ou economia de energia ainda ligados)."
           }
         }
       }
