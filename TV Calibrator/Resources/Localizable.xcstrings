@@ -1,6 +1,28 @@
 {
   "sourceLanguage": "en",
   "strings": {
+    " (set it to 2 Point)": {
+      "comment": "Follows the LG menu path: tells the person to switch the white balance to 2 points. Starts with a space.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": " (coloque em 2 Point)"
+          }
+        }
+      }
+    },
+    " › 10 or 20 Point": {
+      "comment": "Follows a TV menu path: the white balance menu with 10 or 20 points. Point is the maker's word; keep › and the leading space.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": " › 10 ou 20 Point"
+          }
+        }
+      }
+    },
     "%@  %@": {
       "localizations": {
         "pt-BR": {
@@ -642,7 +664,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "O controle de “40%%” de uma TV muitas vezes move outro cinza. Isto descobre onde cada um realmente age."
+            "value": "O controle de “40%” de uma TV muitas vezes move outro cinza. Isto descobre onde cada um realmente age."
           }
         }
       }
@@ -860,12 +882,42 @@
         }
       }
     },
+    "Ambient sensor and Dynamic Contrast: Off": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ambient sensor e Dynamic Contrast: desligados"
+          }
+        }
+      }
+    },
+    "Ambilight, the light sensor and Dynamic contrast: Off": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ambilight, o sensor de luz e Dynamic contrast: desligados"
+          }
+        }
+      }
+    },
     "An iPhone isn't a professional meter. On %@ screens this one's readings typically land within about %@ dE of one, so smaller differences may not be real.": {
       "localizations": {
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
             "value": "Um iPhone não é um medidor profissional. Em telas %1$@, as leituras deste costumam ficar a cerca de %2$@ dE de um medidor profissional, então diferenças menores podem não ser reais."
+          }
+        }
+      }
+    },
+    "Any dynamic tone mapping: Off": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Qualquer tone mapping dinâmico: desligado"
           }
         }
       }
@@ -877,6 +929,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Abertura"
+          }
+        }
+      }
+    },
+    "Auto Brightness Control: Off, Contrast Control: Off": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Auto Brightness Control: desligado, Contrast Control: desligado"
           }
         }
       }
@@ -1393,6 +1455,16 @@
         }
       }
     },
+    "Color Temperature: Normal (Vizio's is the film standard)": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Color Temperature: Normal (o da Vizio é o padrão de cinema)"
+          }
+        }
+      }
+    },
     "Colour chart": {
       "comment": "Name of the chart that shows each colour as a dot against its target ring.",
       "localizations": {
@@ -1430,6 +1502,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Gráfico de cores: %1$lld de %2$lld cores no alvo"
+          }
+        }
+      }
+    },
+    "Colour temperature: Warm (or Low)": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Colour temperature: Warm (ou Low)"
           }
         }
       }
@@ -1776,6 +1858,26 @@
         }
       }
     },
+    "Dolby Vision Dark (or Dolby Vision Cinema)": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dolby Vision Dark (ou Dolby Vision Cinema)"
+          }
+        }
+      }
+    },
+    "Dolby Vision Filmmaker Mode (or Cinema Home)": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dolby Vision Filmmaker Mode (ou Cinema Home)"
+          }
+        }
+      }
+    },
     "Done": {
       "comment": "Button that closes a screen after finishing.",
       "localizations": {
@@ -1793,6 +1895,46 @@
           "stringUnit": {
             "state": "translated",
             "value": "Baixar os padrões de %@"
+          }
+        }
+      }
+    },
+    "Dynamic Tone Mapping: Off": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dynamic Tone Mapping: desligado"
+          }
+        }
+      }
+    },
+    "Dynamic contrast and Action smoothing: Off": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dynamic contrast e Action smoothing: desligados"
+          }
+        }
+      }
+    },
+    "Dynamic contrast, Eco / energy saving and the light sensor: Off": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dynamic contrast, Eco / economia de energia e o sensor de luz: desligados"
+          }
+        }
+      }
+    },
+    "Dynamic tone mapping: Off": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tone mapping dinâmico: desligado"
           }
         }
       }
@@ -1823,6 +1965,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "Editar %@"
+          }
+        }
+      }
+    },
+    "Energy Saving and AI Brightness: Off": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Energy Saving e AI Brightness: desligados"
+          }
+        }
+      }
+    },
+    "Energy saving, Adaptive Brightness and Contrast Enhancer: Off": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Energy saving, Adaptive Brightness e Contrast Enhancer: desligados"
+          }
+        }
+      }
+    },
+    "Energy saving, light sensors and contrast boosters: Off": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Economia de energia, sensores de luz e reforços de contraste: desligados"
           }
         }
       }
@@ -1885,6 +2057,26 @@
           "stringUnit": {
             "state": "translated",
             "value": "A exposição e o foco ficam travados depois que você liga."
+          }
+        }
+      }
+    },
+    "Filmmaker Mode (or Movie / Cinema)": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Filmmaker Mode (ou Movie / Cinema)"
+          }
+        }
+      }
+    },
+    "Filmmaker Mode (or Theater Night)": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Filmmaker Mode (ou Theater Night)"
           }
         }
       }
@@ -2204,12 +2396,52 @@
     "HDR": {
       "comment": "High dynamic range, a signal format. Keep it as written."
     },
+    "HDR Brightness Enhancer / Dynamic HDR Effect: Off": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HDR Brightness Enhancer / Dynamic HDR Effect: desligados"
+          }
+        }
+      }
+    },
+    "HDR Plus / tone mapping: Off or Standard": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HDR Plus / tone mapping: Off ou Standard"
+          }
+        }
+      }
+    },
     "HDR films. After SDR.": {
       "localizations": {
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
             "value": "Filmes em HDR. Depois do SDR."
+          }
+        }
+      }
+    },
+    "HDR tone mapping: Off": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HDR tone mapping: desligado"
+          }
+        }
+      }
+    },
+    "HDR10+ mode: the plain setting, not Adaptive / Dynamic": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modo HDR10+: o ajuste simples, não o Adaptive / Dynamic"
           }
         }
       }
@@ -2312,7 +2544,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Matiz / Saturação / Luminância"
+            "value": "Hue / Saturation / Luminance"
           }
         }
       }
@@ -2322,7 +2554,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Controles deslizantes de matiz, saturação e brilho"
+            "value": "Controles Hue, Saturation e Brightness"
           }
         }
       }
@@ -2372,7 +2604,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Daqui a seis meses, e um aviso quando a Slidebean publicar um vídeo novo de TV. Desative qualquer um nos Ajustes."
+            "value": "Daqui a seis meses, e um aviso quando a Slidebean publicar um vídeo novo de TV. Desative qualquer um em Configurações."
           }
         }
       }
@@ -2601,6 +2833,16 @@
         }
       }
     },
+    "Light sensor, Live colour and Advanced contrast enhancer: Off": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Light sensor, Live colour e Advanced contrast enhancer: desligados"
+          }
+        }
+      }
+    },
     "Lights off": {
       "comment": "Advice before measuring: turn the room lights off.",
       "localizations": {
@@ -2618,6 +2860,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Luzes apagadas, cortinas fechadas e a TV ligada por 20 a 30 minutos antes: as telas mudam enquanto esquentam."
+          }
+        }
+      }
+    },
+    "Live Colour is Off": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "o Live Colour está desligado"
           }
         }
       }
@@ -2649,6 +2901,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ao vivo · escala de cinza"
+          }
+        }
+      }
+    },
+    "Local dimming: Low or Medium": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Local dimming: Low ou Medium"
           }
         }
       }
@@ -3061,6 +3323,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Seguir adiante: é o mais perto que esta TV chega"
+          }
+        }
+      }
+    },
+    "Movie (or Filmmaker Mode)": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Movie (ou Filmmaker Mode)"
           }
         }
       }
@@ -3503,7 +3775,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Na TV, abra Imagem e deixe igual a estes."
+            "value": "Na TV, abra o menu de imagem (Picture) e deixe igual a estes."
           }
         }
       }
@@ -3595,6 +3867,17 @@
           "stringUnit": {
             "state": "translated",
             "value": "Opcional · cerca de 6 minutos"
+          }
+        }
+      }
+    },
+    "Other": {
+      "comment": "The last brand button: a TV whose maker is not in the list.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Outra"
           }
         }
       }
@@ -3702,6 +3985,37 @@
         }
       }
     },
+    "Picture mode: %@": {
+      "comment": "One line of the TV set-up list, shown as a label over its value: the label is the TV's picture mode setting, the value after the colon is the mode's name (a maker's word). Keep exactly one colon and a space.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modo de imagem: %@"
+          }
+        }
+      }
+    },
+    "Picture › Advanced Settings › Colour › Colour Gamut is Auto Detect": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Picture › Advanced Settings › Colour › Colour Gamut está em Auto Detect"
+          }
+        }
+      }
+    },
+    "Picture › Expert Settings › Color Space is Auto": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Picture › Expert Settings › Color Space está em Auto"
+          }
+        }
+      }
+    },
     "Place the phone": {
       "comment": "Title of a set-up page: where to put the iPhone.",
       "localizations": {
@@ -3738,7 +4052,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reproduza os padrões %@ da lista TV Calibrator no canal da Slidebean, no app do YouTube da TV ou transmitindo do celular, na maior qualidade."
+            "value": "Reproduza os padrões %@ da playlist TV Calibrator no canal da Slidebean, no app do YouTube da TV ou transmitindo do celular, na maior qualidade."
           }
         }
       }
@@ -3759,6 +4073,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Aponte a caixa de medição para um quadro de cor lisa. As leituras ficam neste iPhone."
+          }
+        }
+      }
+    },
+    "Professional (or Custom)": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Professional (ou Custom)"
           }
         }
       }
@@ -3896,6 +4220,16 @@
         }
       }
     },
+    "Readings jumping around? Turn off Brightness Optimisation and set Local Dimming to Low": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Leituras oscilando? Desligue o Brightness Optimisation e deixe o Local Dimming em Low"
+          }
+        }
+      }
+    },
     "Readings will be approximate": {
       "localizations": {
         "pt-BR": {
@@ -3994,7 +4328,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Vermelho / Verde / Azul"
+            "value": "Red / Green / Blue"
           }
         }
       }
@@ -4014,7 +4348,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Controles deslizantes de vermelho, verde e azul"
+            "value": "Controles Red, Green e Blue"
           }
         }
       }
@@ -4105,7 +4439,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Faça primeiro a verificação Antes: as dicas de Vermelho/Verde/Azul precisam do branco desta TV como referência."
+            "value": "Faça primeiro a verificação Antes: as dicas de Red/Green/Blue precisam do branco desta TV como referência."
           }
         }
       }
@@ -4150,6 +4484,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Samsung S90 e S95, Sony A95"
+          }
+        }
+      }
+    },
+    "Samsung TVs don't support Dolby Vision: calibrate HDR10 or HDR10+ instead": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "As TVs Samsung não suportam Dolby Vision: calibre em HDR10 ou HDR10+"
           }
         }
       }
@@ -4743,6 +5087,17 @@
         }
       }
     },
+    "TV on": {
+      "comment": "Caption under an icon in the ‘Dim the room’ advice: the TV is switched on (it warms up).",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TV ligada"
+          }
+        }
+      }
+    },
     "TV pictures drift as the panel ages. A quick check takes a few minutes.": {
       "localizations": {
         "pt-BR": {
@@ -4964,7 +5319,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "A caixa não está bem iluminada por igual: chegue mais perto para o quadro preenchê-la."
+            "value": "A caixa não está iluminada por igual: chegue mais perto para o quadro preenchê-la."
           }
         }
       }
@@ -5015,7 +5370,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "A câmera está funcionando com ajustes diferentes dos usados para treinar o perfil (%@). Isso pode acontecer após uma atualização do iOS: veja nos Ajustes se há um perfil mais novo."
+            "value": "A câmera está funcionando com ajustes diferentes dos usados para treinar o perfil (%@). Isso pode acontecer após uma atualização do iOS: veja em Configurações se há um perfil mais novo."
           }
         }
       }
@@ -5171,7 +5526,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "O perfil padrão serve por enquanto. Os Ajustes procuram um mais novo."
+            "value": "O perfil padrão serve por enquanto. As Configurações procuram um mais novo."
           }
         }
       }
@@ -5526,7 +5881,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "USB (arquivo)"
+            "value": "Via USB"
           }
         }
       }
@@ -5537,7 +5892,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "USB (arquivos)"
+            "value": "Via USB"
           }
         }
       }
@@ -5547,7 +5902,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Até as duas barras ficarem sobre a linha. Não mexa no Verde."
+            "value": "Até as duas barras ficarem sobre a linha. Não mexa no Green."
           }
         }
       }
@@ -6251,7 +6606,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": " por cento"
+            "value": "por cento"
           }
         }
       }
@@ -6274,6 +6629,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "alvo 2.40"
+          }
+        }
+      }
+    },
+    "the Colour Gamut (or Colour Space) setting is Auto": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "o ajuste Colour Gamut (ou Colour Space) está em Auto"
+          }
+        }
+      }
+    },
+    "the White Balance menu (often under Picture › Advanced or Expert settings)": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "o menu White Balance (muitas vezes em Picture › Advanced ou Expert settings)"
+          }
+        }
+      }
+    },
+    "the colour management menu (often called Colour Tuner, CMS or Colour Space)": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "o menu de gerenciamento de cor (muitas vezes chamado Colour Tuner, CMS ou Colour Space)"
           }
         }
       }
@@ -6304,12 +6689,34 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "· alvo 2,40"
+            "value": "· alvo 2.40"
           }
         }
       }
     },
     "→ %@%%": {},
+    "★ button › Advanced picture settings › Expert settings › Color tuning": {
+      "comment": "A TV menu path. The words after the first › are the maker's own menu names and stay in English; only the first part, the remote's ★ button, is yours.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Botão ★ › Advanced picture settings › Expert settings › Color tuning"
+          }
+        }
+      }
+    },
+    "★ button › Advanced picture settings › Expert settings › White balance": {
+      "comment": "A TV menu path. The words after the first › are the maker's own menu names and stay in English; only the first part, the remote's ★ button, is yours.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Botão ★ › Advanced picture settings › Expert settings › White balance"
+          }
+        }
+      }
+    },
     "✓": {},
     "✓ Camera locked": {
       "localizations": {
