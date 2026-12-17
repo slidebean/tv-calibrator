@@ -51,7 +51,7 @@ enum Brand: String, Codable, CaseIterable, Identifiable {
         case .toshiba: return "Picture › Advanced settings › White balance"
         case .sharp: return "Picture › Expert settings › White balance"
         case .roku: return String(localized: "★ button › Advanced picture settings › Expert settings › White balance", comment: "A TV menu path. The words after the first › are the maker's own menu names and stay in English; only the first part, the remote's ★ button, is yours.")
-        String(localized: case .other: return "the White Balance menu (often under Picture › Advanced or Expert settings)")
+        case .other: return String(localized: "the White Balance menu (often under Picture › Advanced or Expert settings)")
         }
     }
 
@@ -68,7 +68,7 @@ enum Brand: String, Codable, CaseIterable, Identifiable {
         case .toshiba: return "Picture › Advanced settings › Colour tuner"
         case .sharp: return "Picture › Expert settings › Colour tuner"
         case .roku: return String(localized: "★ button › Advanced picture settings › Expert settings › Color tuning", comment: "A TV menu path. The words after the first › are the maker's own menu names and stay in English; only the first part, the remote's ★ button, is yours.")
-        String(localized: case .other: return "the colour management menu (often called Colour Tuner, CMS or Colour Space)")
+        case .other: return String(localized: "the colour management menu (often called Colour Tuner, CMS or Colour Space)")
         }
     }
 
