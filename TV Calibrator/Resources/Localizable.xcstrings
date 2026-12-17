@@ -51,6 +51,16 @@
         }
       }
     },
+    "%@ down": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ para baixo"
+          }
+        }
+      }
+    },
     "%@ expected. Nothing was saved.": {
       "localizations": {
         "pt-BR": {
@@ -247,6 +257,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "%@ no controle multiponto"
+          }
+        }
+      }
+    },
+    "%@ patterns": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Padrões de %@"
+          }
+        }
+      }
+    },
+    "%@ playlist": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Playlist de %@"
+          }
+        }
+      }
+    },
+    "%@ up": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ para cima"
           }
         }
       }
@@ -830,6 +870,17 @@
         }
       }
     },
+    "Aperture": {
+      "comment": "Settings row: the camera lens opening (f-number) the app locked. A technical noun.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abertura"
+          }
+        }
+      }
+    },
     "Average of %lld readings (needs %lld to call it steady) · latest %@ cd/m²": {
       "localizations": {
         "en": {
@@ -1126,6 +1177,16 @@
         }
       }
     },
+    "Calibrating %@": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Calibrando %@"
+          }
+        }
+      }
+    },
     "Camera log": {
       "comment": "Name of the technical log of the camera, in the lab settings. Short.",
       "localizations": {
@@ -1164,6 +1225,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Perfil da câmera"
+          }
+        }
+      }
+    },
+    "Camera profile, videos": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Perfil da câmera, vídeos"
           }
         }
       }
@@ -1694,6 +1765,17 @@
         }
       }
     },
+    "Dim the room": {
+      "comment": "Title of a set-up page: turn the room lights down.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escureça o ambiente"
+          }
+        }
+      }
+    },
     "Done": {
       "comment": "Button that closes a screen after finishing.",
       "localizations": {
@@ -1992,6 +2074,17 @@
         }
       }
     },
+    "Get the camera ready": {
+      "comment": "Title of a set-up page about the camera's settings.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deixe a câmera pronta"
+          }
+        }
+      }
+    },
     "Getting ready": {
       "comment": "Title while the app prepares the camera. A progress phrase.",
       "localizations": {
@@ -2121,6 +2214,17 @@
         }
       }
     },
+    "Help and videos": {
+      "comment": "Settings row: a link to the help and the videos.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajuda e vídeos"
+          }
+        }
+      }
+    },
     "Here are your greys": {
       "localizations": {
         "pt-BR": {
@@ -2158,6 +2262,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Luz de fundo RGB da Hisense, da Samsung e da Sony"
+          }
+        }
+      }
+    },
+    "How calibration works": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Como funciona a calibração"
           }
         }
       }
@@ -2283,6 +2397,16 @@
         }
       }
     },
+    "Its colour menu": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O menu de cores"
+          }
+        }
+      }
+    },
     "Its file name starts with %@.": {
       "localizations": {
         "pt-BR": {
@@ -2309,6 +2433,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "O título dele começa com %@. Anúncios não atrapalham: o app continua esperando."
+          }
+        }
+      }
+    },
+    "Its white balance menu": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O menu de balanço de branco"
           }
         }
       }
@@ -2411,6 +2545,17 @@
           "stringUnit": {
             "state": "translated",
             "value": "LG OLED, Panasonic, Philips, a maioria dos Sony OLED"
+          }
+        }
+      }
+    },
+    "Lab mode": {
+      "comment": "Name of the mode that trains a camera profile with the project's Mac tool. Keep it short.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modo laboratório"
           }
         }
       }
@@ -3230,6 +3375,17 @@
         }
       }
     },
+    "Notifications": {
+      "comment": "Settings row: the reminders and the news about new videos. A noun.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Notificações"
+          }
+        }
+      }
+    },
     "Notifications and sounds": {
       "localizations": {
         "pt-BR": {
@@ -3546,6 +3702,17 @@
         }
       }
     },
+    "Place the phone": {
+      "comment": "Title of a set-up page: where to put the iPhone.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Posicione o celular"
+          }
+        }
+      }
+    },
     "Play on the TV": {
       "localizations": {
         "pt-BR": {
@@ -3684,6 +3851,26 @@
           "stringUnit": {
             "state": "translated",
             "value": "Lembretes de nova conferência"
+          }
+        }
+      }
+    },
+    "Re-check reminders and new Slidebean videos": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lembretes de nova conferência e vídeos novos da Slidebean"
+          }
+        }
+      }
+    },
+    "Read any colour on screen": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ler qualquer cor na tela"
           }
         }
       }
@@ -4692,6 +4879,16 @@
         }
       }
     },
+    "The Slidebean video": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O vídeo da Slidebean"
+          }
+        }
+      }
+    },
     "The TV has separate settings for HDR, so it’s calibrated after SDR.": {
       "localizations": {
         "pt-BR": {
@@ -5242,6 +5439,26 @@
         }
       }
     },
+    "Train a camera profile": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Treinar um perfil de câmera"
+          }
+        }
+      }
+    },
+    "Train with the Mac": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Treinar com o Mac"
+          }
+        }
+      }
+    },
     "Try the demo, no screen needed": {
       "localizations": {
         "pt-BR": {
@@ -5288,6 +5505,17 @@
           "stringUnit": {
             "state": "translated",
             "value": "UNTANGLED, DA SLIDEBEAN"
+          }
+        }
+      }
+    },
+    "USB download": {
+      "comment": "Where the pattern files come from: a download put on a USB stick.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Download para USB"
           }
         }
       }
@@ -5365,6 +5593,17 @@
         }
       }
     },
+    "Version %@": {
+      "comment": "Settings row: the app's version number.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Versão %@"
+          }
+        }
+      }
+    },
     "Very good": {
       "comment": "Quality word on the scale of results (Excellent, Very good, Good). One word.",
       "localizations": {
@@ -5427,12 +5666,33 @@
         }
       }
     },
+    "What kind of screen is it?": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Que tipo de tela é?"
+          }
+        }
+      }
+    },
     "What the numbers mean": {
       "localizations": {
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
             "value": "O que significam os números"
+          }
+        }
+      }
+    },
+    "What you need": {
+      "comment": "Title of a page that lists what the person needs.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O que você precisa"
           }
         }
       }
@@ -5453,6 +5713,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Quando sai um vídeo novo no YouTube"
+          }
+        }
+      }
+    },
+    "Which screen is this?": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Que tela é esta?"
           }
         }
       }

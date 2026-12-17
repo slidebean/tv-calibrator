@@ -51,7 +51,7 @@ struct WelcomeView: View {
                           bullets: [String(localized: "Start from the most accurate picture mode (often Filmmaker Mode), then fine-tune it"),
                                     String(localized: "One step at a time: white, greys, then colours"),
                                     String(localized: "A before and after score at the end")]))
-        p.append(WalkPage(symbol: "", title: "What you need",
+        p.append(WalkPage(symbol: "", title: String(localized: "What you need"),
                           text: String(localized: "No TV handy? Try the demo on the home screen to see how it works."),
                           bullets: [String(localized: "Your TV's remote"),
                                     String(localized: "The YouTube app on the TV"),

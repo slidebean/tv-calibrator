@@ -245,7 +245,7 @@ struct SetupStep: View {
 
     var pages: [WalkPage] {
         var p: [WalkPage] = [
-            WalkPage(symbol: "rectangle.stack", tint: mode.tint, title: "Calibrating \(mode.label)",
+            WalkPage(symbol: "rectangle.stack", tint: mode.tint, title: String(localized: "Calibrating \(mode.label)"),
                      text: formatText, art: AnyView(FormatOrderArt(current: mode))),
             WalkPage(symbol: mode.onYouTube ? "play.circle" : "externaldrive", tint: mode.tint,
                      title: mode.onYouTube ? String(localized: "The \(mode.label) videos are on YouTube") : String(localized: "Download the \(mode.label) patterns"),
@@ -256,16 +256,16 @@ struct SetupStep: View {
                      title: guided.tv.isDemo ? String(localized: "On a real TV: picture settings") : String(localized: "Set up the \(brandName)"),
                      text: String(localized: "On the TV, open Picture and match these."),
                      extra: AnyView(settingsExtra)),
-            WalkPage(symbol: "moon", title: "Dim the room",
+            WalkPage(symbol: "moon", title: String(localized: "Dim the room"),
                      text: "", art: AnyView(DarkRoomArt()),
                      extra: AnyView(roomExtra)),
-            WalkPage(symbol: "iphone", title: "Place the phone",
+            WalkPage(symbol: "iphone", title: String(localized: "Place the phone"),
                      text: String(localized: "Keep the yellow box inside the grey patch, and don’t move the phone once you start."),
                      art: AnyView(PlacementArt()),
                      lead: String(localized: "A hand's length (15–30 cm) from the TV, facing its middle, not touching the screen.")),
         ]
         if !guided.tv.isDemo {
-            p.append(WalkPage(symbol: "", title: "Get the camera ready",
+            p.append(WalkPage(symbol: "", title: String(localized: "Get the camera ready"),
                               text: "", extra: AnyView(cameraExtra)))
         }
         return p

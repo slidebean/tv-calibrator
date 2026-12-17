@@ -104,18 +104,18 @@ struct TVListView: View {
 
                     Group {
                         Button { welcoming = true } label: {
-                            ToolTile(symbol: "play.rectangle", title: "How it works",
+                            ToolTile(symbol: "play.rectangle", title: String(localized: "How it works"),
                                      text: links.links.explainerURL == nil ? String(localized: "What you need, how it works") : String(localized: "The video, and what you need"))
                         }
                         Button { path.append(.live) } label: {
-                            ToolTile(symbol: "viewfinder", title: "Read any colour on screen", text: "Live meter")
+                            ToolTile(symbol: "viewfinder", title: String(localized: "Read any colour on screen"), text: String(localized: "Live meter"))
                         }
                         Button { path.append(.settings) } label: {
-                            ToolTile(symbol: "switch.2", title: "Settings", text: "Camera profile, videos", boxed: false)
+                            ToolTile(symbol: "switch.2", title: String(localized: "Settings"), text: String(localized: "Camera profile, videos"), boxed: false)
                         }
                         if AppModel.isLabBuild {
                             Button { path.append(.lab) } label: {
-                                ToolTile(symbol: "flask", title: "Lab mode", text: "Train a camera profile", boxed: false)
+                                ToolTile(symbol: "flask", title: String(localized: "Lab mode"), text: String(localized: "Train a camera profile"), boxed: false)
                             }
                         }
                     }

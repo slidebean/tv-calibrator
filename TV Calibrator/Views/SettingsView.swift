@@ -57,7 +57,7 @@ struct SettingsView: View {
                                 symbol: "info.circle")
                 }
                 if let ap = p.camera.aperture {
-                    SettingsRow(title: "Aperture", detail: String(format: "f/%.1f", ap), symbol: "camera.aperture")
+                    SettingsRow(title: String(localized: "Aperture"), detail: String(format: "f/%.1f", ap), symbol: "camera.aperture")
                 }
             } else {
                 Text(profiles.summary)
@@ -89,7 +89,7 @@ struct SettingsView: View {
             ForEach([SignalMode.sdr, .hdr10], id: \.self) { m in
                 if let url = links.links.playlist(m) {
                     Link(destination: url) {
-                        SettingsRow(title: "\(m.label) playlist", detail: "YouTube", symbol: "arrow.up.right.square")
+                        SettingsRow(title: String(localized: "\(m.label) playlist"), detail: String(localized: "YouTube"), symbol: "arrow.up.right.square")
                     }
                     .buttonStyle(.plain)
                 }
@@ -97,20 +97,20 @@ struct SettingsView: View {
             ForEach([SignalMode.hdr10p, .dv], id: \.self) { m in
                 if let url = links.links.download(m) {
                     Link(destination: url) {
-                        SettingsRow(title: "\(m.label) patterns", detail: "USB download", symbol: "arrow.down.circle")
+                        SettingsRow(title: String(localized: "\(m.label) patterns"), detail: String(localized: "USB download"), symbol: "arrow.down.circle")
                     }
                     .buttonStyle(.plain)
                 }
             }
             if let url = links.links.explainerURL {
                 Link(destination: url) {
-                    SettingsRow(title: "How calibration works", detail: "The Slidebean video", symbol: "play.rectangle")
+                    SettingsRow(title: String(localized: "How calibration works"), detail: String(localized: "The Slidebean video"), symbol: "play.rectangle")
                 }
                 .buttonStyle(.plain)
             }
             if let help = links.links.helpURL {
                 Link(destination: help) {
-                    SettingsRow(title: "Help and videos", symbol: "questionmark.circle")
+                    SettingsRow(title: String(localized: "Help and videos"), symbol: "questionmark.circle")
                 }
                 .buttonStyle(.plain)
             }
@@ -144,7 +144,7 @@ struct SettingsView: View {
                         .buttonStyle(LinkButtonStyle())
                 }
             default:
-                SettingsRow(title: "Notifications", detail: "Re-check reminders and new Slidebean videos", symbol: "bell")
+                SettingsRow(title: String(localized: "Notifications"), detail: String(localized: "Re-check reminders and new Slidebean videos"), symbol: "bell")
                 Button("Turn on notifications") { Task { await notifications.turnOn() } }
                     .buttonStyle(LinkButtonStyle())
             }
@@ -159,7 +159,7 @@ struct SettingsView: View {
 
     private var aboutCard: some View {
         Card(spacing: 12) {
-            SettingsRow(title: "TV Calibrator by Slidebean", detail: "Version \(version)", symbol: "info.circle")
+            SettingsRow(title: String(localized: "TV Calibrator by Slidebean"), detail: String(localized: "Version \(version)"), symbol: "info.circle")
             if let ig = links.links.instagramURL {
                 Link(destination: ig) {
                     SettingsRow(title: String(localized: "Questions or feedback?"), detail: String(localized: "Send us a message on Instagram"),
@@ -169,7 +169,7 @@ struct SettingsView: View {
             }
             if AppModel.isLabBuild {
                 NavigationLink(value: Route.lab) {
-                    SettingsRow(title: "Lab mode", detail: "Train with the Mac", symbol: "flask")
+                    SettingsRow(title: String(localized: "Lab mode"), detail: String(localized: "Train with the Mac"), symbol: "flask")
                 }
                 .buttonStyle(.plain)
             }

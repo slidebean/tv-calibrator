@@ -1041,8 +1041,8 @@ struct DemoRemote: View {
                         .font(.bodyBrand)
                         .foregroundStyle(.white)
                         .frame(maxWidth: .infinity, alignment: .leading)
-                    key("\u{2212}", accessibility: "\(c.label) down") { guided.demoPress([c.key: -1]) }
-                    key("+", accessibility: "\(c.label) up") { guided.demoPress([c.key: 1]) }
+                    key("\u{2212}", accessibility: String(localized: "\(c.label) down")) { guided.demoPress([c.key: -1]) }
+                    key("+", accessibility: String(localized: "\(c.label) up")) { guided.demoPress([c.key: 1]) }
                 }
             }
         }

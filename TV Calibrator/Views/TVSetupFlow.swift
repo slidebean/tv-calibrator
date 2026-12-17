@@ -51,19 +51,19 @@ struct TVSetupFlow: View {
 
     var pages: [WalkPage] {
         [
-            WalkPage(symbol: "", title: "Which screen is this?",
+            WalkPage(symbol: "", title: String(localized: "Which screen is this?"),
                      text: String(localized: "You can change these details later."),
                      extra: AnyView(nameAndBrand)),
-            WalkPage(symbol: "", title: "What kind of screen is it?",
+            WalkPage(symbol: "", title: String(localized: "What kind of screen is it?"),
                      text: String(localized: "The camera reads each kind differently. The model name or the box usually says."),
                      extra: AnyView(PanelChoice(selection: $panel))),
-            WalkPage(symbol: "", title: "Its white balance menu",
+            WalkPage(symbol: "", title: String(localized: "Its white balance menu"),
                      text: String(localized: "On the TV, open \(brand.whiteBalancePath)"),
                      extra: AnyView(VStack(spacing: 12) {
                          WalkArtPanel(height: 130) { WhiteBalanceArt(points: multipoint.artPoints) }
                          MultipointChoice(brand: brand, selection: $multipoint, known: $multipointKnown)
                      })),
-            WalkPage(symbol: "", title: "Its colour menu",
+            WalkPage(symbol: "", title: String(localized: "Its colour menu"),
                      text: String(localized: "On the TV, open \(brand.colourMenuPath). Which controls can you see?"),
                      extra: AnyView(VStack(spacing: 12) {
                          WalkArtPanel(height: 130) { ColourMenuArt(menu: colourMenu) }
