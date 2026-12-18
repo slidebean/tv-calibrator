@@ -11939,7 +11939,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "A câmera de cada modelo de iPhone é ajustada a um colorímetro profissional, então as leituras significam a mesma coisa em qualquer celular. Os perfis já vêm no app; modelos novos e atualizações são baixados automaticamente. Um iPhone sem perfil próprio usa o perfil padrão."
+            "value": "A câmera de cada modelo de iPhone é comparada a um colorímetro profissional, então as leituras significam a mesma coisa em qualquer celular. Os perfis já vêm no app; modelos novos e atualizações são baixados automaticamente. Um iPhone sem perfil próprio usa o perfil padrão."
           }
         },
         "es": {
@@ -17915,7 +17915,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ajustado em %#@n@"
+            "value": "Comparado em %#@n@"
           },
           "substitutions": {
             "n": {
@@ -33805,7 +33805,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Este iPhone (%@) ainda não é compatível: a câmera dele ainda não foi ajustada ao calibrador. Você ainda pode testar a demonstração."
+            "value": "Este iPhone (%@) ainda não é compatível: a câmera dele ainda não foi comparada ao calibrador. Você ainda pode testar a demonstração."
           }
         },
         "es": {
@@ -34037,7 +34037,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "O perfil de câmera deste iPhone ainda não foi ajustado em uma tela %@, então as leituras são aproximadas: diferenças abaixo de cerca de 3 dE podem não ser reais."
+            "value": "O perfil de câmera deste iPhone ainda não foi comparado em uma tela %@, então as leituras são aproximadas: diferenças abaixo de cerca de 3 dE podem não ser reais."
           }
         },
         "es": {
