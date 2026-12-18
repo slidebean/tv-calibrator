@@ -242,7 +242,7 @@ enum Log {
         for c in rep.colours {
             out += "| \(c.name.capitalized) | \(String(format: "%.2f", c.de)) | \(String(format: "%+.1f", c.sat))% | \(String(format: "%+.1f", c.hue))° | \(String(format: "%+.1f", c.lum))% |\n"
         }
-        for w in rep.warnings { out += "\nWarning: \(w)\n" }
+        for w in rep.warningsEnglish { out += "\nWarning: \(w)\n" }
         return out
     }
 
