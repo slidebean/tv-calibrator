@@ -60,7 +60,7 @@ struct TVListView: View {
                 VStack(alignment: .leading, spacing: 10) {
                     // The headline is for a first visit; with screens saved, they come first.
                     if app.tvs.isEmpty {
-                        Text("See it the way\nit was made.")
+                        Text(String(localized: "See it the way\nit was made."))
                             .displayStyle()
                             .fixedSize(horizontal: false, vertical: true)
                         Text("Calibrate your TV’s picture with your iPhone as the meter.")
@@ -104,18 +104,18 @@ struct TVListView: View {
 
                     Group {
                         Button { welcoming = true } label: {
-                            ToolTile(symbol: "play.rectangle", title: "How it works",
-                                     text: links.links.explainerURL == nil ? "What you need, how it works" : "The video, and what you need")
+                            ToolTile(symbol: "play.rectangle", title: String(localized: "How it works"),
+                                     text: links.links.explainerURL == nil ? String(localized: "What you need, how it works") : String(localized: "The video, and what you need"))
                         }
                         Button { path.append(.live) } label: {
-                            ToolTile(symbol: "viewfinder", title: "Read any colour on screen", text: "Live meter")
+                            ToolTile(symbol: "viewfinder", title: String(localized: "Read any colour on screen"), text: String(localized: "Live meter"))
                         }
                         Button { path.append(.settings) } label: {
-                            ToolTile(symbol: "switch.2", title: "Settings", text: "Camera profile, videos", boxed: false)
+                            ToolTile(symbol: "switch.2", title: String(localized: "Settings"), text: String(localized: "Camera profile, videos"), boxed: false)
                         }
                         if AppModel.isLabBuild {
                             Button { path.append(.lab) } label: {
-                                ToolTile(symbol: "flask", title: "Lab mode", text: "Train a camera profile", boxed: false)
+                                ToolTile(symbol: "flask", title: String(localized: "Lab mode"), text: String(localized: "Train a camera profile"), boxed: false)
                             }
                         }
                     }
@@ -255,7 +255,7 @@ struct TVCard: View {
                     Text(tv.name)
                         .font(.bodyStrong)
                         .foregroundStyle(.white)
-                    Text(tv.isDemo ? "Demo: simulated readings" : tv.brand.label)
+                    Text(tv.isDemo ? String(localized: "Demo: simulated readings") : tv.brand.label)
                         .font(.captionBrand)
                         .secondaryText()
                 }
@@ -324,7 +324,7 @@ private struct FormatChip: View {
         .background(RoundedRectangle(cornerRadius: 6).fill(stage == .done ? mode.tint : Color.clear))
         .overlay(RoundedRectangle(cornerRadius: 6)
             .stroke(stage == .done ? Color.clear : stage == .started ? mode.tint.opacity(0.7) : Theme.hairline, lineWidth: 1))
-        .accessibilityLabel("\(mode.label): \(stage == .done ? "calibrated" : stage == .started ? "started" : "not started")")
+        .accessibilityLabel(String(localized: "\(mode.label): \(stage == .done ? String(localized: "calibrated") : stage == .started ? String(localized: "started") : String(localized: "not started"))"))
     }
 }
 
@@ -409,7 +409,7 @@ private struct CameraStatusContent: View {
                     Text(title)
                         .font(.captionStrong)
                         .foregroundStyle(colour)
-                    Text(phase == .standard ? "Readings approximate" : "iPhone camera")
+                    Text(phase == .standard ? String(localized: "Readings approximate") : String(localized: "iPhone camera"))
                         .font(.small)
                         .secondaryText()
                         .lineLimit(1)
@@ -468,23 +468,23 @@ private struct CameraStatusContent: View {
 
     private var title: String {
         switch phase {
-        case .checking: return "Checking this iPhone"
-        case .unavailable: return "Camera not available"
-        case .setUp: return "Set up the camera"
-        case .darkness: return "Measure the darkness"
-        case .standard: return "Standard profile"
-        case .ready: return "Ready to measure"
+        case .checking: return String(localized: "Checking this iPhone")
+        case .unavailable: return String(localized: "Camera not available")
+        case .setUp: return String(localized: "Set up the camera")
+        case .darkness: return String(localized: "Measure the darkness")
+        case .standard: return String(localized: "Standard profile")
+        case .ready: return String(localized: "Ready to measure")
         }
     }
 
     private var detail: String {
         switch phase {
-        case .checking: return "Finding the right camera profile."
+        case .checking: return String(localized: "Finding the right camera profile.")
         case .unavailable: return profiles.summary
-        case .setUp: return "A minute, before your first reading."
-        case .darkness: return "Cover the camera to set its baseline."
-        case .standard: return "Readings approximate. You can still get started."
-        case .ready: return "Camera set up. Place your phone on its stand."
+        case .setUp: return String(localized: "A minute, before your first reading.")
+        case .darkness: return String(localized: "Cover the camera to set its baseline.")
+        case .standard: return String(localized: "Readings approximate. You can still get started.")
+        case .ready: return String(localized: "Camera set up. Place your phone on its stand.")
         }
     }
 }
@@ -554,13 +554,13 @@ struct ManageScreensView: View {
         let calibrated = counts.filter { $0.1 >= full }.map { $0.0.label }
         let progress: String
         if !calibrated.isEmpty {
-            progress = calibrated.joined(separator: ", ") + " calibrated"
+            progress = String(localized: "\(calibrated.joined(separator: ", ")) calibrated")
         } else if let started = counts.first(where: { $0.1 > 0 }) {
-            progress = started.0.label + " in progress"
+            progress = String(localized: "\(started.0.label) in progress")
         } else {
-            progress = "Not started"
+            progress = String(localized: "Not started")
         }
-        return (tv.isDemo ? "Demo" : tv.brand.label) + " · " + progress
+        return (tv.isDemo ? String(localized: "Demo") : tv.brand.label) + " · " + progress
     }
 }
 
@@ -623,7 +623,7 @@ private extension View {
 
     /// "Delete Living room OLED?" with Cancel and Delete, shown while `doomed` holds a screen.
     func deleteScreenAlert(_ doomed: Binding<TVRecord?>, delete: @escaping (TVRecord) -> Void) -> some View {
-        alert("Delete \(doomed.wrappedValue?.name ?? "this screen")?",
+        alert("Delete \(doomed.wrappedValue?.name ?? String(localized: "this screen"))?",
               isPresented: Binding(get: { doomed.wrappedValue != nil }, set: { if !$0 { doomed.wrappedValue = nil } }),
               presenting: doomed.wrappedValue) { tv in
             Button("Cancel", role: .cancel) { doomed.wrappedValue = nil }

@@ -82,7 +82,7 @@ struct GuidedScreen: View {
 
     var title: String {
         guided.progress.step == .check && guided.checkReport != nil && !guided.runner.running
-            ? "Check and fine-tune" : guided.progress.step.label
+            ? String(localized: "Check and fine-tune") : guided.progress.step.label
     }
 
     var body: some View {
@@ -128,7 +128,7 @@ private struct GuidedContextHeader: View {
                     // The hands-on steps keep the bar out of the way: "Step 3 of 7" opens the step list.
                     Button { navigating = true } label: {
                         HStack(spacing: 6) {
-                            Text("\(guided.tv.name) · \(StepBar.position(of: guided.progress.step))")
+                            Text(String(localized: "\(guided.tv.name) · \(StepBar.position(of: guided.progress.step))"))
                                 .lineLimit(1)
                             Image(systemName: "list.number")
                                 .font(.system(size: 12, weight: .semibold))
@@ -174,7 +174,7 @@ struct StepBar: View {
     /// "Step 3 of 7".
     static func position(of step: GuideStep) -> String {
         let i = (GuideStep.stepper.firstIndex(of: shown(step)) ?? 0) + 1
-        return "Step \(i) of \(GuideStep.stepper.count)"
+        return String(localized: "Step \(i) of \(GuideStep.stepper.count)")
     }
 
     var current: GuideStep { Self.shown(guided.progress.step) }
@@ -206,7 +206,7 @@ struct StepBar: View {
                         .contentShape(RoundedRectangle(cornerRadius: 8))
                     }
                     .buttonStyle(.plain)
-                    .accessibilityLabel("\(step.label), step \(i + 1)\(now ? ", current" : done ? ", done" : "")")
+                    .accessibilityLabel(String(localized: "\(step.label), step \(i + 1)\(now ? String(localized: ", current") : done ? String(localized: ", done") : "")"))
                 }
             }
             HStack(alignment: .firstTextBaseline) {
@@ -214,7 +214,7 @@ struct StepBar: View {
                     .font(.captionBrand)
                     .foregroundStyle(Theme.accent)
                 Spacer(minLength: 8)
-                Text(Self.position(of: guided.progress.step) + " · tap a step to jump")
+                Text(String(localized: "\(Self.position(of: guided.progress.step)) · tap a step to jump"))
                     .font(.small)
                     .secondaryText()
             }
@@ -236,8 +236,8 @@ struct SetupStep: View {
     var brandName: String { brand == .other ? "TV" : brand.label }
 
     var body: some View {
-        Walkthrough(pages: pages, finishTitle: "Start: measure the TV as it is",
-                    section: "Getting ready") {
+        Walkthrough(pages: pages, finishTitle: String(localized: "Start: measure the TV as it is"),
+                    section: String(localized: "Getting ready")) {
             guided.go(.before, markDone: .setup)
         }
         .id(mode)
@@ -245,27 +245,27 @@ struct SetupStep: View {
 
     var pages: [WalkPage] {
         var p: [WalkPage] = [
-            WalkPage(symbol: "rectangle.stack", tint: mode.tint, title: "Calibrating \(mode.label)",
+            WalkPage(symbol: "rectangle.stack", tint: mode.tint, title: String(localized: "Calibrating \(mode.label)"),
                      text: formatText, art: AnyView(FormatOrderArt(current: mode))),
             WalkPage(symbol: mode.onYouTube ? "play.circle" : "externaldrive", tint: mode.tint,
-                     title: mode.onYouTube ? "The \(mode.label) videos are on YouTube" : "Download the \(mode.label) patterns",
+                     title: mode.onYouTube ? String(localized: "The \(mode.label) videos are on YouTube") : String(localized: "Download the \(mode.label) patterns"),
                      text: "",
                      art: AnyView(GuidedSourceHero(mode: mode)),
                      extra: AnyView(sourceExtra)),
             WalkPage(symbol: "", tint: Theme.accent,
-                     title: guided.tv.isDemo ? "On a real TV: picture settings" : "Set up the \(brandName)",
-                     text: "On the TV, open Picture and match these.",
+                     title: guided.tv.isDemo ? String(localized: "On a real TV: picture settings") : String(localized: "Set up the \(brandName)"),
+                     text: String(localized: "On the TV, open Picture and match these."),
                      extra: AnyView(settingsExtra)),
-            WalkPage(symbol: "moon", title: "Dim the room",
+            WalkPage(symbol: "moon", title: String(localized: "Dim the room"),
                      text: "", art: AnyView(DarkRoomArt()),
                      extra: AnyView(roomExtra)),
-            WalkPage(symbol: "iphone", title: "Place the phone",
-                     text: "Keep the yellow box inside the grey patch, and don’t move the phone once you start.",
+            WalkPage(symbol: "iphone", title: String(localized: "Place the phone"),
+                     text: String(localized: "Keep the yellow box inside the grey patch, and don’t move the phone once you start."),
                      art: AnyView(PlacementArt()),
-                     lead: "A hand's length (15–30 cm) from the TV, facing its middle, not touching the screen."),
+                     lead: String(localized: "A hand's length (15–30 cm) from the TV, facing its middle, not touching the screen.")),
         ]
         if !guided.tv.isDemo {
-            p.append(WalkPage(symbol: "", title: "Get the camera ready",
+            p.append(WalkPage(symbol: "", title: String(localized: "Get the camera ready"),
                               text: "", extra: AnyView(cameraExtra)))
         }
         return p
@@ -274,22 +274,22 @@ struct SetupStep: View {
     var formatText: String {
         switch mode {
         case .sdr:
-            return "Start with everyday TV. Each format keeps its own settings on the TV."
+            return String(localized: "Start with everyday TV. Each format keeps its own settings on the TV.")
         case .hdr10:
-            return "The TV has separate settings for HDR, so it’s calibrated after SDR."
+            return String(localized: "The TV has separate settings for HDR, so it’s calibrated after SDR.")
         case .hdr10p, .dv:
-            return "Advanced: do SDR and HDR10 first. \(mode.label) has its own settings on the TV."
+            return String(localized: "Advanced: do SDR and HDR10 first. \(mode.label) has its own settings on the TV.")
         }
     }
 
     var sourceExtra: some View {
         VStack(alignment: .leading, spacing: 12) {
             GuidedNoticeCard(
-                title: mode.onYouTube ? "Only play videos whose title starts with ‘\(mode.packPrefix)’"
-                                      : "Only play files whose name starts with ‘\(mode.packPrefix)’",
+                title: mode.onYouTube ? String(localized: "Only play videos whose title starts with ‘\(mode.packPrefix)’")
+                                      : String(localized: "Only play files whose name starts with ‘\(mode.packPrefix)’"),
                 titleColour: Theme.accent,
-                text: (mode == .sdr ? "The TV should show no HDR badge. " : "The TV should show its \(mode.badge) badge. ")
-                    + "You start each video with the TV's remote.")
+                text: mode == .sdr ? String(localized: "The TV should show no HDR badge. You start each video with the TV's remote.")
+                    : String(localized: "The TV should show its \(mode.badge) badge. You start each video with the TV's remote."))
             PatternLinkButton(mode: mode)
         }
     }
@@ -336,8 +336,8 @@ private struct GuidedSourceHero: View {
                 .font(.system(size: 36, weight: .light))
                 .foregroundStyle(Theme.tealBright)
             Text(mode.onYouTube
-                 ? "Play the videos in your TV’s YouTube app, or cast from your iPhone."
-                 : "Copy the \(mode.packFolder) folder to a USB stick and play the files with the TV’s media player.")
+                 ? String(localized: "Play the videos in your TV’s YouTube app, or cast from your iPhone.")
+                 : String(localized: "Copy the \(mode.packFolder) folder to a USB stick and play the files with the TV’s media player."))
                 .font(Font.brand(20, .semibold, relativeTo: .title3))
                 .foregroundStyle(.white)
                 .minimumScaleFactor(0.8)
@@ -447,13 +447,13 @@ struct PatternSourceCard: View {
         Card(spacing: 12) {
             HStack(spacing: 10) {
                 ModeBadge(mode: mode)
-                Text(mode.onYouTube ? "Patterns on YouTube" : "Pattern files to download")
+                Text(mode.onYouTube ? String(localized: "Patterns on YouTube") : String(localized: "Pattern files to download"))
                     .font(.headlineBrand)
                     .foregroundStyle(.white)
             }
             Text(mode.onYouTube
-                 ? "Play the \(mode.label) patterns from the TV Calibrator playlist on the Slidebean channel, in the TV’s YouTube app or cast from your phone, at the highest quality."
-                 : "Copy the \(mode.packFolder) folder to a USB stick and play the files with the TV’s media player.")
+                 ? String(localized: "Play the \(mode.label) patterns from the TV Calibrator playlist on the Slidebean channel, in the TV’s YouTube app or cast from your phone, at the highest quality.")
+                 : String(localized: "Copy the \(mode.packFolder) folder to a USB stick and play the files with the TV’s media player."))
                 .font(.captionBrand)
                 .secondaryText()
                 .fixedSize(horizontal: false, vertical: true)
@@ -476,14 +476,14 @@ private struct GuidedQuickReady: View {
             Text(title)
                 .stepTitleStyle()
             PlayFileCard(file: file, mode: mode, fromStart: true)
-            OrderStrip(steps: ["Tap Measure", "Start the video on the TV"])
-            Text(mode.onYouTube ? "Keep the phone still. Ads are fine: the app waits for the pattern."
-                                : "Keep the phone still.")
+            OrderStrip(steps: [String(localized: "Tap Measure"), String(localized: "Start the video on the TV")])
+            Text(mode.onYouTube ? String(localized: "Keep the phone still. Ads are fine: the app waits for the pattern.")
+                                : String(localized: "Keep the phone still."))
                 .font(.captionBrand)
                 .secondaryText()
                 .fixedSize(horizontal: false, vertical: true)
         }
-        .pinnedAction("Measure (about two minutes)", action: measure)
+        .pinnedAction(String(localized: "Measure (about two minutes)"), action: measure)
     }
 }
 
@@ -529,7 +529,7 @@ private struct GuidedWrongVideo: View {
             }
             PlayFileCard(file: file, mode: mode, fromStart: true)
         }
-        .pinnedAction("I’ll replay the \(mode.label) video", action: replay)
+        .pinnedAction(String(localized: "I’ll replay the \(mode.label) video"), action: replay)
     }
 }
 
@@ -564,7 +564,7 @@ struct QuickStep: View {
             } else if let r = result, !remeasure {
                 results(now: r.now, before: r.before)
             } else {
-                GuidedQuickReady(title: which == .before ? "Measure your starting point" : "One final check",
+                GuidedQuickReady(title: which == .before ? String(localized: "Measure your starting point") : String(localized: "One final check"),
                                  file: guided.quickFile, mode: guided.mode) {
                     measure()
                 }
@@ -589,7 +589,7 @@ struct QuickStep: View {
 
     func results(now: Measurements, before: Measurements?) -> some View {
         let report = Analysis.analyse(now, hdr: guided.hdr)
-        let limits = guided.progress.limits.filter { Patterns.colourIDs.contains($0) }.map { $0.capitalized }
+        let limits = guided.progress.limits.filter { Patterns.colourIDs.contains($0) }.map { ColourWords.name($0) }
         return VStack(alignment: .leading, spacing: 12) {
             if which == .before {
                 Text("Your starting point")
@@ -609,14 +609,14 @@ struct QuickStep: View {
                 }
                 if !limits.isEmpty {
                     TipRow(tone: .limit,
-                           text: "\(limits.joined(separator: ", ")): as close as this TV gets (its controls were at their limit).")
+                           text: String(localized: "\(limits.joined(separator: ", ")): as close as this TV gets (its controls were at their limit)."))
                 }
             }
             Button("Measure again") { remeasure = true }
                 .buttonStyle(LinkButtonStyle())
                 .frame(maxWidth: .infinity)
         }
-        .pinnedAction(which == .before ? "Next: fix the white balance" : "Start a new session") {
+        .pinnedAction(which == .before ? String(localized: "Next: fix the white balance") : String(localized: "Start a new session")) {
             if which == .before {
                 guided.go(.bright, markDone: .before)
             } else {
@@ -688,7 +688,7 @@ struct CheckStep: View {
 
     var fineTuneTitle: String {
         guided.tv.multipoint != .none && !guided.finderReady && !guided.finderSkipped
-            ? "Find my TV’s points" : "Fine-tune a grey (optional)"
+            ? String(localized: "Find my TV’s points") : String(localized: "Fine-tune a grey (optional)")
     }
 
     var body: some View {
@@ -702,7 +702,7 @@ struct CheckStep: View {
             } else if let rep = guided.checkReport {
                 summary(rep)
             } else {
-                GuidedQuickReady(title: "Check the greys", file: guided.quickFile, mode: guided.mode) {
+                GuidedQuickReady(title: String(localized: "Check the greys"), file: guided.quickFile, mode: guided.mode) {
                     measure()
                 }
                 HStack {
@@ -732,24 +732,41 @@ struct CheckStep: View {
 
     /// The headline from the average grey dE.
     static func verdict(_ average: Double) -> String {
-        guard average.isFinite else { return "Here are your greys" }
-        if average < 1 { return "On target" }
-        if average < 2 { return "A very good result" }
-        if average < 3 { return "A good result" }
-        return "Some greys need another pass"
+        guard average.isFinite else { return String(localized: "Here are your greys") }
+        if average < 1 { return String(localized: "On target") }
+        if average < 2 { return String(localized: "A very good result") }
+        if average < 3 { return String(localized: "A good result") }
+        return String(localized: "Some greys need another pass")
     }
 
     static func tip(off: [GreyResult], of count: Int) -> String {
-        if off.isEmpty { return "Every grey is on target." }
-        var ends: [String] = []
-        if off.contains(where: { $0.level <= 0.4 }) { ends.append("dark end") }
-        if off.contains(where: { $0.level > 0.4 && $0.level < 0.55 }) { ends.append("middle greys") }
-        if off.contains(where: { $0.level >= 0.55 }) { ends.append("bright end") }
-        let which = ends.joined(separator: " and the ")
+        if off.isEmpty { return String(localized: "Every grey is on target.") }
+        // Which parts of the scale are off (dark end 1, middle 2, bright end 4): each of the seven
+        // combinations is a whole sentence, so the verb and the list agree in every language.
+        var parts = 0
+        if off.contains(where: { $0.level <= 0.4 }) { parts |= 1 }
+        if off.contains(where: { $0.level > 0.4 && $0.level < 0.55 }) { parts |= 2 }
+        if off.contains(where: { $0.level >= 0.55 }) { parts |= 4 }
         if off.count * 2 <= count {
-            return "Most greys are on target. The \(which) could be a little closer."
+            switch parts {
+            case 1: return String(localized: "Most greys are on target. The dark end could be a little closer.", comment: "Grey tip: only the dark end is off. Seven whole sentences name which parts of the scale are off, so the verb can agree.")
+            case 2: return String(localized: "Most greys are on target. The middle greys could be a little closer.", comment: "Grey tip: only the middle greys are off.")
+            case 3: return String(localized: "Most greys are on target. The dark end and the middle greys could be a little closer.", comment: "Grey tip: the dark end and the middle greys are off.")
+            case 4: return String(localized: "Most greys are on target. The bright end could be a little closer.", comment: "Grey tip: only the bright end is off.")
+            case 5: return String(localized: "Most greys are on target. The dark end and the bright end could be a little closer.", comment: "Grey tip: the dark end and the bright end are off.")
+            case 6: return String(localized: "Most greys are on target. The middle greys and the bright end could be a little closer.", comment: "Grey tip: the middle greys and the bright end are off.")
+            default: return String(localized: "Most greys are on target. The dark end and the middle greys and the bright end could be a little closer.", comment: "Grey tip: the dark end, the middle greys and the bright end are off.")
+            }
         }
-        return "The \(which) could be closer: redo it below, or fine-tune."
+        switch parts {
+        case 1: return String(localized: "The dark end could be closer: redo it below, or fine-tune.", comment: "Grey tip: many greys are off, only the dark end among the parts. Seven whole sentences.")
+        case 2: return String(localized: "The middle greys could be closer: redo it below, or fine-tune.", comment: "Grey tip: the middle greys are off.")
+        case 3: return String(localized: "The dark end and the middle greys could be closer: redo it below, or fine-tune.", comment: "Grey tip: the dark end and the middle greys are off.")
+        case 4: return String(localized: "The bright end could be closer: redo it below, or fine-tune.", comment: "Grey tip: the bright end is off.")
+        case 5: return String(localized: "The dark end and the bright end could be closer: redo it below, or fine-tune.", comment: "Grey tip: the dark end and the bright end are off.")
+        case 6: return String(localized: "The middle greys and the bright end could be closer: redo it below, or fine-tune.", comment: "Grey tip: the middle greys and the bright end are off.")
+        default: return String(localized: "The dark end and the middle greys and the bright end could be closer: redo it below, or fine-tune.", comment: "Grey tip: the dark end, the middle greys and the bright end are off.")
+        }
     }
 
     func summary(_ rep: Report) -> some View {
@@ -761,7 +778,7 @@ struct CheckStep: View {
                 Text(Self.verdict(average))
                     .stepTitleStyle()
                 Spacer(minLength: 8)
-                Text("dE \(fmt(average, 1))")
+                Text(String(localized: "dE \(fmt(average, 1))"))
                     .font(.captionStrong)
                     .monospacedDigit()
                     .foregroundStyle(ScoreTile.tint(average))
@@ -773,9 +790,9 @@ struct CheckStep: View {
             Card(spacing: 0) {
                 Grid(alignment: .leading, horizontalSpacing: 6, verticalSpacing: 0) {
                     GridRow {
-                        heading("Grey")
-                        heading("Red")
-                        heading("Blue")
+                        heading(String(localized: "Grey"))
+                        heading(ColourWords.chip("red"))
+                        heading(ColourWords.chip("blue"))
                         heading("dE")
                         heading("")
                     }
@@ -808,7 +825,7 @@ struct CheckStep: View {
             }
             ScoreInfo(margin: guided.tv.isDemo ? nil : guided.tv.panel)
         }
-        .pinnedAction("Continue to colours") { guided.go(.colours, markDone: .check) }
+        .pinnedAction(String(localized: "Continue to colours")) { guided.go(.colours, markDone: .check) }
     }
 
     func heading(_ text: String) -> some View {
@@ -826,7 +843,7 @@ struct CheckStep: View {
                 .accessibilityLabel("On target")
         } else {
             let target: GuideStep = g.level >= 0.55 ? .bright : g.level <= 0.4 ? .dark : .fine
-            Button(target == .bright ? "Redo bright end" : target == .dark ? "Redo dark end" : "Fine-tune") {
+            Button(target == .bright ? String(localized: "Redo bright end") : target == .dark ? String(localized: "Redo dark end") : String(localized: "Fine-tune")) {
                 guided.go(target)
             }
             .buttonStyle(LinkButtonStyle(font: .tiny))
@@ -842,6 +859,6 @@ private func typographicMinus(_ s: String) -> String {
 /// "50% GREY" -> "50%", "PQ 50% GREY (92 nits)" -> "50% (92 nits)".
 func shortName(_ name: String) -> String {
     var s = name.replacingOccurrences(of: "PQ ", with: "").replacingOccurrences(of: " GREY", with: "")
-    s = s.replacingOccurrences(of: "100% WHITE", with: "100%").replacingOccurrences(of: "100 nit WHITE", with: "100 nits")
+    s = s.replacingOccurrences(of: "100% WHITE", with: "100%").replacingOccurrences(of: "100 nit WHITE", with: String(localized: "100 nits"))
     return s
 }

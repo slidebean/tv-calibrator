@@ -25,7 +25,7 @@ struct WalkPage {
 /// (`pinnedActionHost()`) pins it at the bottom; the page dots and Back sit under the page.
 struct Walkthrough: View {
     let pages: [WalkPage]
-    var finishTitle = "Done"
+    var finishTitle = String(localized: "Done")
     /// The eyebrow's prefix: "Set up" gives "Set up · 5 of 6".
     var section: String? = nil
     /// Page titles: 22 pt semibold (`.stepTitle`), the same as a step's title.
@@ -64,7 +64,7 @@ struct Walkthrough: View {
                 footer
             }
         }
-        .pinnedAction(onLastPage ? finishTitle : "Next", enabled: canAdvance(current)) {
+        .pinnedAction(onLastPage ? finishTitle : String(localized: "Next"), enabled: canAdvance(current)) {
             // Read the page at tap time: the host keeps the closure while the title stays the same.
             if index >= pages.count - 1 { onFinish() } else { next() }
         }
@@ -102,8 +102,8 @@ struct Walkthrough: View {
     private func eyebrow(for p: WalkPage, at i: Int) -> String? {
         if let e = p.eyebrow { return e }
         guard pages.count > 1 else { return section }
-        let count = "\(i + 1) of \(pages.count)"
-        if let section { return "\(section) · \(count)" }
+        let count = String(localized: "\(i + 1) of \(pages.count)")
+        if let section { return String(localized: "\(section) · \(count)") }
         return count
     }
 
@@ -247,9 +247,9 @@ struct PlacementArt: View {
 struct DarkRoomArt: View {
     var body: some View {
         HStack(alignment: .top, spacing: 30) {
-            item("lightbulb.slash", "Lights off")
-            item("tv", "TV on")
-            item("timer", "20–30 min")
+            item("lightbulb.slash", String(localized: "Lights off"))
+            item("tv", String(localized: "TV on"))
+            item("timer", String(localized: "20–30 min"))
         }
         .accessibilityElement(children: .combine)
     }
@@ -285,7 +285,7 @@ struct FormatOrderArt: View {
                             .padding(.vertical, 6)
                             .frame(maxWidth: .infinity)
                             .background(RoundedRectangle(cornerRadius: 8).fill(m == current ? m.tint : m.tint.opacity(0.13)))
-                        Text(m.onYouTube ? "YouTube" : "USB file")
+                        Text(m.onYouTube ? String(localized: "YouTube") : String(localized: "USB file"))
                             .font(.micro)
                             .secondaryText()
                             .lineLimit(1)
@@ -353,7 +353,7 @@ struct WhiteBalanceArt: View {
                          with: .color(colour))
             }
         }
-        .accessibilityLabel(points <= 3 ? "Red, green and blue sliders" : "\(points) sliders")
+        .accessibilityLabel(points <= 3 ? String(localized: "Red, green and blue sliders") : String(localized: "\(points) sliders"))
     }
 }
 
@@ -402,7 +402,7 @@ struct ColourMenuArt: View {
                          with: .color(colours[i]))
             }
         }
-        .accessibilityLabel(menu == .off ? "No colour menu"
-                            : menu == .hsl ? "Hue, saturation and brightness sliders" : "Red, green and blue sliders")
+        .accessibilityLabel(menu == .off ? String(localized: "No colour menu")
+                            : menu == .hsl ? String(localized: "Hue, saturation and brightness sliders") : String(localized: "Red, green and blue sliders"))
     }
 }

@@ -32,7 +32,7 @@ struct ScoreTile: View {
     static func word(_ de: Double?, kind: Kind = .grey) -> String {
         guard let de, de.isFinite else { return "–" }
         let b = bands(kind)
-        return de < b[0] ? "Perfect" : de < b[1] ? "Excellent" : de < b[2] ? "Very good" : de < b[3] ? "Good" : "Noticeably off"
+        return de < b[0] ? String(localized: "Perfect") : de < b[1] ? String(localized: "Excellent") : de < b[2] ? String(localized: "Very good") : de < b[3] ? String(localized: "Good") : String(localized: "Noticeably off")
     }
 
     /// Green up to Excellent for greys and Very good for colours, white for Good, orange beyond.
@@ -63,7 +63,7 @@ struct ScoreTile: View {
                 .secondaryText()
                 .frame(maxWidth: .infinity, alignment: .leading)
             if hasWas {
-                Text("was \(fmt(was, digits))")
+                Text(String(localized: "was \(fmt(was, digits))"))
                     .font(.small)
                     .secondaryText()
             }
@@ -76,7 +76,7 @@ struct ScoreTile: View {
                 .lineLimit(1)
                 .minimumScaleFactor(0.7)
             if hasValue {
-                Text("\(fmt(value, digits)) dE")
+                Text(String(localized: "\(fmt(value, digits)) dE"))
                     .font(.callout14)
                     .secondaryText()
             }
@@ -86,7 +86,7 @@ struct ScoreTile: View {
     private var detail: String {
         var parts: [String] = []
         if let caption { parts.append(caption) }
-        if hasWas { parts.append("was " + fmt(was, digits) + unit) }
+        if hasWas { parts.append(String(localized: "was \(fmt(was, digits))") + unit) }
         return parts.joined(separator: " · ")
     }
 
@@ -161,7 +161,7 @@ struct BalanceBar: View {
             track
         }
         .accessibilityElement(children: .ignore)
-        .accessibilityLabel("\(label): \(reading)\(onTarget ? ", on target" : "")")
+        .accessibilityLabel(onTarget ? String(localized: "\(label): \(reading), on target") : "\(label): \(reading)")
     }
 
     private var track: some View {
@@ -344,7 +344,7 @@ struct WhiteTarget: View {
         }
         .aspectRatio(1, contentMode: .fit)
         .accessibilityElement(children: .ignore)
-        .accessibilityLabel(ok ? "White is on target" : "White is off target")
+        .accessibilityLabel(ok ? String(localized: "White is on target") : String(localized: "White is off target"))
     }
 }
 
@@ -438,7 +438,7 @@ struct GamutChart: View {
                 }
             }
             // which triangle this is
-            ctx.draw(Text(hdr ? "P3 (HDR)" : "Rec. 709 (SDR)").font(.micro).foregroundStyle(Theme.textSecondary),
+            ctx.draw(Text(hdr ? String(localized: "P3 (HDR)") : String(localized: "Rec. 709 (SDR)")).font(.micro).foregroundStyle(Theme.textSecondary),
                      at: CGPoint(x: size.width - 2, y: size.height - 2), anchor: .bottomTrailing)
             var medians = Path()
             if corners.count == 3 {
@@ -499,12 +499,13 @@ struct GamutChart: View {
     }
 
     private var accessibilitySummary: String {
-        guard !dots.isEmpty else { return "Colour chart" }
+        guard !dots.isEmpty else { return String(localized: "Colour chart") }
         let ok = dots.filter { $0.onTarget }.count
         if dots.count == 1, let d = dots.first {
-            return "Colour chart: \(d.id.capitalized) is \(d.onTarget ? "on target" : "off target")"
+            return d.onTarget ? String(localized: "Colour chart: \(ColourWords.inText(d.id)) is on target")
+                : String(localized: "Colour chart: \(ColourWords.inText(d.id)) is off target")
         }
-        return "Colour chart: \(ok) of \(dots.count) colours on target"
+        return String(localized: "Colour chart: \(ok) of \(dots.count) colours on target")
     }
 
     static func dots(_ rep: Report) -> [Dot] {
@@ -551,22 +552,22 @@ struct GreyBalanceChart: View {
         let ticks = (hdr ? [0.0, 25, 50, 75, 100] : [10.0, 30, 50, 70, 100]).filter { $0 >= lo - 0.5 && $0 <= hi + 0.5 }
 
         Chart {
-            RuleMark(y: .value("Level", 100 + grid))
+            RuleMark(y: .value(String(localized: "Level"), 100 + grid))
                 .foregroundStyle(Theme.hairline)
                 .lineStyle(StrokeStyle(lineWidth: 1))
-            RuleMark(y: .value("Level", 100 - grid))
+            RuleMark(y: .value(String(localized: "Level"), 100 - grid))
                 .foregroundStyle(Theme.hairline)
                 .lineStyle(StrokeStyle(lineWidth: 1))
             ForEach(pts) { p in
-                LineMark(x: .value(hdr ? "PQ %" : "Grey %", p.level),
-                         y: .value("Level", p.value),
-                         series: .value("Series", p.series))
+                LineMark(x: .value(hdr ? "PQ %" : String(localized: "Grey %"), p.level),
+                         y: .value(String(localized: "Level"), p.value),
+                         series: .value(String(localized: "Series"), p.series))
                     .foregroundStyle(Theme.channel(p.channel))
                     .opacity(p.series.hasPrefix("was") ? 0.3 : 1)
                     .lineStyle(StrokeStyle(lineWidth: p.series.hasPrefix("was") ? 1.5 : 2, lineCap: .round, lineJoin: .round))
                     .interpolationMethod(.monotone)
             }
-            RuleMark(y: .value("Target", 100))
+            RuleMark(y: .value(String(localized: "Target"), 100))
                 .foregroundStyle(Theme.textSecondary)
                 .lineStyle(StrokeStyle(lineWidth: 1))
         }
@@ -577,7 +578,7 @@ struct GreyBalanceChart: View {
             AxisMarks(values: ticks) { v in
                 AxisValueLabel {
                     if let d = v.as(Double.self) {
-                        Text("\(Int(d.rounded()))%")
+                        Text(String(localized: "\(Int(d.rounded()))%"))
                             .font(.tiny)
                             .foregroundStyle(Theme.textSecondary)
                     }
@@ -600,17 +601,17 @@ struct ResultScores: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: 12) {
-            ScoreTile(label: "Greyscale", value: Analysis.greyAverage(report, hdr: hdr),
+            ScoreTile(label: String(localized: "Greyscale"), value: Analysis.greyAverage(report, hdr: hdr),
                       was: before.map { Analysis.greyAverage($0, hdr: hdr) })
             if !report.colours.isEmpty {
-                ScoreTile(label: "Colours", value: Analysis.colourAverage(report),
+                ScoreTile(label: String(localized: "Colours"), value: Analysis.colourAverage(report),
                           was: before.flatMap { b -> Double? in b.colours.isEmpty ? nil : Analysis.colourAverage(b) },
                           kind: .colour)
             }
             // HDR brightness isn't scored: no step adjusts it, and TVs differ in how bright they show HDR.
             if !hdr {
-                ScoreTile(label: "Gamma", value: Analysis.gamma(report),
-                          was: before.flatMap { Analysis.gamma($0) }, digits: 2, caption: "target 2.40")
+                ScoreTile(label: String(localized: "Gamma"), value: Analysis.gamma(report),
+                          was: before.flatMap { Analysis.gamma($0) }, digits: 2, caption: String(localized: "target 2.40"))
             }
         }
     }
@@ -641,15 +642,15 @@ struct ResultCharts: View {
 
     private var greyTitle: String {
         let lv = report.greys.filter { hdr || $0.level >= 0.099 }.map { $0.level * 100 }
-        guard let lo = lv.min(), let hi = lv.max() else { return "Greyscale" }
-        return "Greyscale · \(Int(lo.rounded()))\u{2013}\(Int(hi.rounded()))%"
+        guard let lo = lv.min(), let hi = lv.max() else { return String(localized: "Greyscale") }
+        return String(localized: "Greyscale · \(Int(lo.rounded()))\u{2013}\(Int(hi.rounded()))%")
     }
 
     private var colourTitle: String {
         let total = report.colours.count
         let ok = report.colours.filter { $0.de < 3 }.count
-        if ok == total { return total == 6 ? "Colours · all six on target" : "Colours · all on target" }
-        return "Colours · \(ok) of \(total) on target"
+        if ok == total { return total == 6 ? String(localized: "Colours · all six on target") : String(localized: "Colours · all on target") }
+        return String(localized: "Colours · \(ok) of \(total) on target")
     }
 
     var body: some View {
@@ -660,7 +661,7 @@ struct ResultCharts: View {
                         .font(.bodyStrong)
                         .foregroundStyle(.white)
                     GreyBalanceChart(report: report, before: before, hdr: hdr)
-                    Text(before != nil ? "Before faded · after solid · flat target line" : "Flat line is the target")
+                    Text(before != nil ? String(localized: "Before faded · after solid · flat target line") : String(localized: "Flat line is the target"))
                         .font(.small)
                         .secondaryText()
                 }
@@ -674,7 +675,7 @@ struct ResultCharts: View {
                                before: before.map { GamutChart.dots($0) } ?? [])
                         .frame(maxWidth: 340)
                         .frame(maxWidth: .infinity)
-                    Text(before != nil ? "Rings: target · hollow: before · dots: after" : "Rings: target · dots: your TV")
+                    Text(before != nil ? String(localized: "Rings: target · hollow: before · dots: after") : String(localized: "Rings: target · dots: your TV"))
                         .font(.small)
                         .secondaryText()
                 }
@@ -692,7 +693,7 @@ struct ReportSummary: View {
     var margin: PanelType? = nil
 
     /// The dE explanation under the score tiles.
-    static let deExplainer = "How far off (dE): under 1 is perfect. Greys under 2 and colours under 3 are excellent; TVs rarely match every colour exactly."
+    static let deExplainer = String(localized: "How far off (dE): under 1 is perfect. Greys under 2 and colours under 3 are excellent; TVs rarely match every colour exactly.")
 
     @EnvironmentObject var app: AppModel
 

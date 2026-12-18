@@ -77,8 +77,8 @@ final class Notifications: NSObject, ObservableObject, UNUserNotificationCenterD
             await refreshStatus()
             guard status == .authorized else { return }
             let c = UNMutableNotificationContent()
-            c.title = "Time to re-check \(tvName)"
-            c.body = "TV pictures drift as the panel ages. A quick check takes a few minutes."
+            c.title = String(localized: "Time to re-check \(tvName)")
+            c.body = String(localized: "TV pictures drift as the panel ages. A quick check takes a few minutes.")
             c.sound = .default
             let req = UNNotificationRequest(identifier: "recheck-\(tvID)", content: c,
                                             trigger: UNTimeIntervalNotificationTrigger(timeInterval: Self.recheckAfter,
@@ -175,7 +175,7 @@ struct NotificationsCard: View {
     var body: some View {
         if notifications.status == .notDetermined && !dismissed {
             Card(spacing: 12) {
-                Eyebrow(text: "Stay calibrated")
+                Eyebrow(text: String(localized: "Stay calibrated"))
                 Text("Get a reminder to re-check \(tvName)")
                     .font(.headlineBrand)
                     .foregroundStyle(.white)

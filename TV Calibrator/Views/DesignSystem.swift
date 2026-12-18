@@ -69,10 +69,10 @@ extension SignalMode {
 
     var blurb: String {
         switch self {
-        case .sdr: return "Everyday TV. Start here."
-        case .hdr10: return "HDR films. After SDR."
-        case .hdr10p: return "Pattern files on a USB stick. After HDR10."
-        case .dv: return "Pattern files on a USB stick. After HDR10."
+        case .sdr: return String(localized: "Everyday TV. Start here.")
+        case .hdr10: return String(localized: "HDR films. After SDR.")
+        case .hdr10p: return String(localized: "Pattern files on a USB stick. After HDR10.")
+        case .dv: return String(localized: "Pattern files on a USB stick. After HDR10.")
         }
     }
 }
@@ -347,7 +347,7 @@ struct PageDots: View {
         .frame(maxWidth: .infinity)
         .animation(.easeInOut(duration: 0.2), value: index)
         .accessibilityElement(children: .ignore)
-        .accessibilityLabel("Page \(index + 1) of \(count)")
+        .accessibilityLabel(String(localized: "Page \(index + 1) of \(count)"))
     }
 }
 
@@ -440,4 +440,49 @@ struct PinnedActionHost: ViewModifier {
                 }
             }
     }
+}
+
+/// A colour's name in the person's language, for the places where a colour is named in a sentence,
+/// and the TV maker's own word, which is never translated (the TV shows the maker's words).
+enum ColourWords {
+    /// "Red": the name on its own (a list, a label).
+    static func name(_ id: String) -> String {
+        switch id.lowercased() {
+        case "red": return String(localized: "Red", comment: "A colour's name on its own, as in a list or a label.")
+        case "green": return String(localized: "Green", comment: "A colour's name on its own, as in a list or a label.")
+        case "blue": return String(localized: "Blue", comment: "A colour's name on its own, as in a list or a label.")
+        case "cyan": return String(localized: "Cyan", comment: "A colour's name on its own, as in a list or a label.")
+        case "magenta": return String(localized: "Magenta", comment: "A colour's name on its own, as in a list or a label.")
+        case "yellow": return String(localized: "Yellow", comment: "A colour's name on its own, as in a list or a label.")
+        default: return id.capitalized
+        }
+    }
+    /// "the red": inside a sentence, with its article and case where the language writes them so.
+    static func inText(_ id: String) -> String {
+        switch id.lowercased() {
+        case "red": return String(localized: "in-text red", comment: "A colour's name as it stands inside a sentence, with its article and in lower case where your language writes it so. English keeps the name as it is shown.")
+        case "green": return String(localized: "in-text green", comment: "A colour's name as it stands inside a sentence, with its article and in lower case where your language writes it so. English keeps the name as it is shown.")
+        case "blue": return String(localized: "in-text blue", comment: "A colour's name as it stands inside a sentence, with its article and in lower case where your language writes it so. English keeps the name as it is shown.")
+        case "cyan": return String(localized: "in-text cyan", comment: "A colour's name as it stands inside a sentence, with its article and in lower case where your language writes it so. English keeps the name as it is shown.")
+        case "magenta": return String(localized: "in-text magenta", comment: "A colour's name as it stands inside a sentence, with its article and in lower case where your language writes it so. English keeps the name as it is shown.")
+        case "yellow": return String(localized: "in-text yellow", comment: "A colour's name as it stands inside a sentence, with its article and in lower case where your language writes it so. English keeps the name as it is shown.")
+        default: return id.capitalized
+        }
+    }
+    /// The same, when the sentence starts with it.
+    static func starting(_ id: String) -> String { inText(id).prefix(1).uppercased() + inText(id).dropFirst() }
+    /// A few letters, under a colour circle.
+    static func chip(_ id: String) -> String {
+        switch id.lowercased() {
+        case "red": return String(localized: "chip red", comment: "Short name under a colour circle: about six letters fit at the largest text size.")
+        case "green": return String(localized: "chip green", comment: "Short name under a colour circle: about six letters fit at the largest text size.")
+        case "blue": return String(localized: "chip blue", comment: "Short name under a colour circle: about six letters fit at the largest text size.")
+        case "cyan": return String(localized: "chip cyan", comment: "Short name under a colour circle: about six letters fit at the largest text size.")
+        case "magenta": return String(localized: "chip magenta", comment: "Short name under a colour circle: about six letters fit at the largest text size.")
+        case "yellow": return String(localized: "chip yellow", comment: "Short name under a colour circle: about six letters fit at the largest text size.")
+        default: return id.capitalized
+        }
+    }
+    /// The TV maker's own word for the colour (a menu, a slider): never translated.
+    static func maker(_ id: String) -> String { id.capitalized }
 }

@@ -23,20 +23,20 @@ struct ResultsView: View {
     @State private var shareImage: Image?
 
     private var headline: String {
-        guard let before else { return "Your picture, measured." }
+        guard let before else { return String(localized: "Your picture, measured.") }
         let now = Analysis.greyAverage(report, hdr: hdr), was = Analysis.greyAverage(before, hdr: hdr)
-        if now.isFinite, was.isFinite, now > was + 0.3 { return "Not quite there yet." }
-        return "A more natural picture."
+        if now.isFinite, was.isFinite, now > was + 0.3 { return String(localized: "Not quite there yet.") }
+        return String(localized: "A more natural picture.")
     }
 
-    private var shareTitle: String { tvName + " · calibration results" }
+    private var shareTitle: String { String(localized: "\(tvName) · calibration results") }
 
     var body: some View {
         VStack(alignment: .leading, spacing: 12) {
             // The report: the headline, each score on its gauge, the white point and the colours.
             ReportPanel {
                 HStack(alignment: .firstTextBaseline, spacing: 8) {
-                    Text(before != nil ? "BEFORE \u{2192} AFTER" : "MEASURED")
+                    Text(before != nil ? String(localized: "BEFORE \u{2192} AFTER") : "MEASURED")
                         .font(.badge)
                         .tracking(0.8)
                         .foregroundStyle(Theme.accent)
@@ -179,7 +179,7 @@ struct ShareSummaryCard: View {
                     .foregroundStyle(.white)
                     .lineLimit(1)
                     .minimumScaleFactor(0.6)
-                Text((before != nil ? "Before \u{2192} after · " : "Measured · ") + date.formatted(date: .long, time: .omitted))
+                Text(before != nil ? String(localized: "Before \u{2192} after · \(date.formatted(date: .long, time: .omitted))") : String(localized: "Measured · \(date.formatted(date: .long, time: .omitted))"))
                     .font(.captionBrand)
                     .secondaryText()
             }

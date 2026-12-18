@@ -198,8 +198,7 @@ final class GuidedController: ObservableObject {
             state.finder.nudged = meas
             let map = finderMap
             if map.count < 2 {
-                message = "The nudges didn't show up clearly enough to find the controls. Check the four changes were "
-                    + "made (+10 each), then measure the nudged pass again."
+                message = "The nudges didn't show up clearly enough to find the controls. Check the four changes were made (+10 each), then measure the nudged pass again."
             } else {
                 app.store.appendLog(tv, "\n## Point finder (\(mode.label)) \(Log.stamp())\n"
                                     + map.map { "- TV \($0.point)% control (\($0.channel)) acts on the \(String(format: "%.1f", $0.level))% grey\n" }.joined())
@@ -235,18 +234,15 @@ enum Log {
     }
 
     static func table(_ rep: Report, hdr: Bool) -> String {
-        var out = "Greyscale dE \(String(format: "%.2f", Analysis.greyAverage(rep, hdr: hdr))), colour dE "
-            + "\(String(format: "%.2f", Analysis.colourAverage(rep)))\n\n| step | cd/m² | R | G | B | dE |\n|---|---|---|---|---|---|\n"
+        var out = "Greyscale dE \(String(format: "%.2f", Analysis.greyAverage(rep, hdr: hdr))), colour dE \(String(format: "%.2f", Analysis.colourAverage(rep)))\n\n| step | cd/m² | R | G | B | dE |\n|---|---|---|---|---|---|\n"
         for g in rep.greys {
-            out += "| \(g.name) | \(String(format: "%.2f", g.Y)) | \(String(format: "%.1f", g.bal.x * 100)) | "
-                + "\(String(format: "%.1f", g.bal.y * 100)) | \(String(format: "%.1f", g.bal.z * 100)) | \(String(format: "%.2f", g.de)) |\n"
+            out += "| \(g.name) | \(String(format: "%.2f", g.Y)) | \(String(format: "%.1f", g.bal.x * 100)) | \(String(format: "%.1f", g.bal.y * 100)) | \(String(format: "%.1f", g.bal.z * 100)) | \(String(format: "%.2f", g.de)) |\n"
         }
         out += "\n| colour | dE | saturation | hue | brightness |\n|---|---|---|---|---|\n"
         for c in rep.colours {
-            out += "| \(c.name.capitalized) | \(String(format: "%.2f", c.de)) | \(String(format: "%+.1f", c.sat))% | "
-                + "\(String(format: "%+.1f", c.hue))° | \(String(format: "%+.1f", c.lum))% |\n"
+            out += "| \(c.name.capitalized) | \(String(format: "%.2f", c.de)) | \(String(format: "%+.1f", c.sat))% | \(String(format: "%+.1f", c.hue))° | \(String(format: "%+.1f", c.lum))% |\n"
         }
-        for w in rep.warnings { out += "\nWarning: \(w)\n" }
+        for w in rep.warningsEnglish { out += "\nWarning: \(w)\n" }
         return out
     }
 

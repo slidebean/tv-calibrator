@@ -56,12 +56,22 @@ public struct Report: Codable, Equatable, Sendable {
     public var colours: [ColourResult] = []
     public var white: Vec3?
     public var warnings: [String] = []
+    /// The same sentences in English, for the files the app writes (they stay English whatever the phone's language).
+    public var warningsEnglish: [String] = []
     /// Brightness change of white from the start of the run to the end, %.
     public var drift: Double?
     /// HDR: the TV's highest measured brightness, when some greys are above it.
     public var peak: Double?
 
     public init() {}
+
+    /// Adds a warning in the person's language and, beside it, the same sentence in English.
+    mutating func warn(_ sentence: LocalizedStringResource) {
+        warnings.append(String(localized: sentence))
+        var english = sentence
+        english.locale = Locale(identifier: "en")
+        warningsEnglish.append(String(localized: english))
+    }
 }
 
 public enum Analysis {
@@ -72,7 +82,7 @@ public enum Analysis {
         let seq = Patterns.sequence(hdr: hdr)
         var rep = Report()
         guard let W = meas["W0"] else {
-            rep.warnings.append("No 100% white reading - can't analyse this round.")
+            rep.warn("No 100% white reading - can't analyse this round.")
             return rep
         }
         rep.white = W
@@ -81,17 +91,18 @@ public enum Analysis {
             let drift = (W1.y / Yw - 1) * 100
             rep.drift = drift
             if abs(drift) > 3 {
-                rep.warnings.append("Brightness drifted \(String(format: "%+.1f", drift))% during the run (TV not warmed up, "
-                                    + "or auto-brightness/energy saving still on).")
+                rep.warn("Brightness drifted \(String(format: "%+.1f", drift))% during the run (TV not warmed up, or auto-brightness/energy saving still on).")
             }
         }
         // missed patches, in the video's order
         for p in seq.patches {
             guard let m = meas.missed[p.id] else { continue }
             let took = m.readings.max() ?? 0
-            rep.warnings.append("\(m.name): no reading. " + (took != 0
-                ? "The camera's readings took up to \(String(format: "%.1f", took))s on it, against \(String(format: "%g", m.hold))s on screen."
-                : "The camera didn't return anything while it was on screen."))
+            if took != 0 {
+                rep.warn("\(m.name): no reading. The camera's readings took up to \(String(format: "%.1f", took))s on it, against \(String(format: "%g", m.hold))s on screen.")
+            } else {
+                rep.warn("\(m.name): no reading. The camera didn't return anything while it was on screen.")
+            }
         }
         var prevY = 0.0
         for p in seq.patches where p.kind == .grey {
@@ -99,8 +110,7 @@ public enum Analysis {
             let rgb = ColourMath.xyzToRGB709(XYZ)
             let Y = XYZ.y
             if Y < prevY * 0.95 && !hdr {
-                rep.warnings.append("\(p.name) is darker than the step before it - timing may be off, "
-                                    + "or the TV is clipping/tone-mapping.")
+                rep.warn("\(p.name) is darker than the step before it - timing may be off, or the TV is clipping/tone-mapping.")
             }
             prevY = Y
             let tgt = hdr ? ColourMath.pqDecode(level) : Yw * pow(level, 2.4)
@@ -113,8 +123,7 @@ public enum Analysis {
             let peak = rep.greys.map { $0.Y }.max() ?? 0
             rep.peak = peak
             let names = clip.map { $0.name.components(separatedBy: " (")[0] }.joined(separator: ", ")
-            rep.warnings.append("The TV tops out around \(String(format: "%.0f", peak)) cd/m² - steps above that "
-                                + "(\(names)) are left out of the corrections.")
+            rep.warn("The TV tops out around \(String(format: "%.0f", peak)) cd/m² - steps above that (\(names)) are left out of the corrections.")
         }
         let tg = Patterns.colourTargets(hdr: hdr)
         // HDR: judge colours against the TV's own 100-nit white, so an overall HDR brightness
@@ -174,7 +183,7 @@ public enum Analysis {
     /// "Excellent", "Very good"... for a dE.
     public static func scoreWord(_ de: Double?) -> String {
         guard let de, !de.isNaN else { return "" }
-        return de < 1 ? "Excellent" : de < 2 ? "Very good" : de < 3 ? "Good" : de < 5 ? "Noticeably off" : "Clearly off"
+        return de < 1 ? String(localized: "Excellent") : de < 2 ? String(localized: "Very good") : de < 3 ? String(localized: "Good") : de < 5 ? String(localized: "Noticeably off") : String(localized: "Clearly off")
     }
 
     /// Which neighbouring colour a hue error leans toward.

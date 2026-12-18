@@ -39,9 +39,7 @@ final class CameraXYZMeter: Meter {
         }
         let diffs = checkSettings ? profile.camera.mismatches(reading.settings) : []
         if !diffs.isEmpty {
-            throw MeasureError.message("The camera is running with different settings than its profile was trained with ("
-                                       + diffs.joined(separator: "; ") + "). This can follow an iOS update: "
-                                       + "check for a newer profile in Settings.")
+            throw MeasureError.message(String(localized: "The camera is running with different settings than its profile was trained with (\(diffs.joined(separator: "; "))). This can follow an iOS update: check for a newer profile in Settings."))
         }
         let rgb = Vec3(reading.rgb[0], reading.rgb[1], reading.rgb[2])
         return MeterReading(start: t0, end: t1, xyz: profile.xyz(cameraRGB: rgb, panel: panel))
@@ -91,7 +89,7 @@ struct CameraViewfinder: View {
         .aspectRatio(3.0 / 4.0, contentMode: .fit)
         .clipShape(RoundedRectangle(cornerRadius: 14))
         .accessibilityElement(children: .ignore)
-        .accessibilityLabel(camera.running ? "Camera view with the measuring box in the middle"
-                                           : "Camera off. The measuring box is in the middle")
+        .accessibilityLabel(camera.running ? String(localized: "Camera view with the measuring box in the middle")
+                                           : String(localized: "Camera off. The measuring box is in the middle"))
     }
 }

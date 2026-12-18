@@ -20,45 +20,45 @@ struct LabModeView: View {
     var body: some View {
         Form {
             Section {
-                Text("On the Mac: open TV Calibrator, turn on Pro tools, and use “Train the iPhone camera” on each TV (the more TVs, the better the profile for TVs it has never seen). Then export the profile from Camera profiles and publish it with build_catalog.py.")
+                Text(String(localized: "On the Mac: open TV Calibrator, turn on Pro tools, and use “Train the iPhone camera” on each TV (the more TVs, the better the profile for TVs it has never seen). Then export the profile from Camera profiles and publish it with build_catalog.py."))
                     .font(.footnote).foregroundStyle(.secondary)
             }
-            Section("Camera") {
+            Section(String(localized: "Camera")) {
                 if camera.ready {
                     Label("Camera ready", systemImage: "checkmark.circle").foregroundStyle(Theme.green)
                 } else {
-                    Text("Start the camera and measure the darkness first.").foregroundStyle(.secondary)
+                    Text(String(localized: "Start the camera and measure the darkness first.")).foregroundStyle(.secondary)
                     Button("Start the camera") { Task { await app.startCamera() } }
-                    Button("Measure darkness (cover the lens)") { Task { await camera.measureDark() } }
+                    Button(String(localized: "Measure darkness (cover the lens)")) { Task { await camera.measureDark() } }
                         .disabled(!camera.running)
                 }
             }
             LabProfileImport(profiles: app.profiles)
             if lab.isPaired {
-                Section("Mac") {
-                    LabeledContent("Paired with", value: lab.macName)
-                    LabeledContent("Status", value: lab.connected ? "Connected" : "Not reachable")
-                    LabeledContent("Readings sent", value: "\(lab.readingsSent)")
+                Section(String(localized: "Mac")) {
+                    LabeledContent(String(localized: "Paired with"), value: lab.macName)
+                    LabeledContent(String(localized: "Status"), value: lab.connected ? String(localized: "Connected") : String(localized: "Not reachable"))
+                    LabeledContent(String(localized: "Readings sent"), value: String(localized: "\(lab.readingsSent)"))
                     if !lab.lastError.isEmpty { Text(lab.lastError).font(.footnote).foregroundStyle(.orange) }
-                    Button("Forget this Mac", role: .destructive) { lab.forget() }
+                    Button(String(localized: "Forget this Mac"), role: .destructive) { lab.forget() }
                 }
             } else {
                 Section {
                     if lab.found.isEmpty {
-                        HStack { ProgressView(); Text("Looking for TV Calibrator on your Wi-Fi…").foregroundStyle(.secondary) }
+                        HStack { ProgressView(); Text(String(localized: "Looking for TV Calibrator on your Wi-Fi…")).foregroundStyle(.secondary) }
                     }
                     ForEach(lab.found) { mac in
                         Button { chosen = mac } label: { Label(mac.name, systemImage: "desktopcomputer") }
                     }
                 } header: {
-                    Text("Macs nearby")
+                    Text(String(localized: "Macs nearby"))
                 } footer: {
-                    Text("The pairing code is in the Mac app's sidebar, under iPhone.")
+                    Text(String(localized: "The pairing code is in the Mac app's sidebar, under iPhone."))
                 }
                 if let mac = chosen {
-                    Section("Pair with \(mac.name)") {
-                        TextField("4-digit code", text: $code).keyboardType(.numberPad)
-                        Button(busy ? "Pairing…" : "Pair") {
+                    Section(String(localized: "Pair with \(mac.name)")) {
+                        TextField(String(localized: "4-digit code"), text: $code).keyboardType(.numberPad)
+                        Button(busy ? String(localized: "Pairing…") : String(localized: "Pair")) {
                             busy = true
                             Task {
                                 problem = await lab.pair(mac: mac, code: code)
@@ -71,7 +71,7 @@ struct LabModeView: View {
                 }
             }
         }
-        .navigationTitle("Lab mode")
+        .navigationTitle(String(localized: "Lab mode"))
         .onAppear { lab.start() }
         .onDisappear { lab.stop() }
     }
@@ -85,15 +85,15 @@ struct LabProfileImport: View {
 
     var body: some View {
         Section {
-            Button("Import a profile file…") { importing = true }
+            Button(String(localized: "Import a profile file…")) { importing = true }
             if profiles.isImported {
-                Button("Stop using the imported profile") { Task { await profiles.clearImported() } }
+                Button(String(localized: "Stop using the imported profile")) { Task { await profiles.clearImported() } }
             }
             if let e = importError { Text(e).foregroundStyle(.orange) }
         } header: {
-            Text("Test a profile")
+            Text(String(localized: "Test a profile"))
         } footer: {
-            Text("A profile exported from the Mac app (Camera profiles › Export), before it's published.")
+            Text(String(localized: "A profile exported from the Mac app (Camera profiles › Export), before it's published."))
         }
         .fileImporter(isPresented: $importing, allowedContentTypes: [.json]) { result in
             switch result {

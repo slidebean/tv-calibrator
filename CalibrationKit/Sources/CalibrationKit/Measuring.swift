@@ -112,9 +112,9 @@ public enum MeasureError: Error, LocalizedError, Equatable {
     public var errorDescription: String? {
         switch self {
         case .noSync:
-            return "No sync flashes seen. Check the camera is pointed at the centre of the screen and the video is playing from the start."
+            return String(localized: "No sync flashes seen. Check the camera is pointed at the centre of the screen and the video is playing from the start.")
         case .outOfOrder:
-            return "The greys came in out of order, so the camera and the video got out of step. Start the measurement, then play the video from the very beginning."
+            return String(localized: "The greys came in out of order, so the camera and the video got out of step. Start the measurement, then play the video from the very beginning.")
         case .message(let s):
             return s
         }

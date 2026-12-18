@@ -42,7 +42,7 @@ final class AppModel: ObservableObject {
 
     func addDemoTV() -> TVRecord {
         let n = tvs.filter { $0.isDemo }.count
-        let tv = TVRecord(name: n == 0 ? "Demo Screen" : "Demo Screen \(n + 1)", brand: .samsung, multipoint: .twenty,
+        let tv = TVRecord(name: n == 0 ? String(localized: "Demo Screen") : String(localized: "Demo Screen \(n + 1)"), brand: .samsung, multipoint: .twenty,
                           colourMenu: .rgbSliders, isDemo: true)
         add(tv)
         return tv
@@ -51,7 +51,7 @@ final class AppModel: ObservableObject {
     // MARK: demo TVs
 
     func simTV(_ tv: TVRecord, hdr: Bool) -> SimTV {
-        let key = "\(tv.id.uuidString)-\(hdr)"
+        let key = String(localized: "\(tv.id.uuidString)-\(hdr)")
         if let s = sims[key] { return s }
         let u = tv.id.uuid
         let seed = (UInt64(u.0) << 16) | (UInt64(u.1) << 8) | UInt64(u.2)
@@ -77,8 +77,8 @@ final class AppModel: ObservableObject {
     /// Why the camera can't measure yet, or nil when it's ready.
     var cameraBlocker: String? {
         guard profiles.profile != nil else { return profiles.summary }
-        if !camera.running { return "Start the camera (Camera setup)." }
-        if camera.dark == nil { return "Measure the camera's darkness once (Camera setup)." }
+        if !camera.running { return String(localized: "Start the camera (Camera setup).") }
+        if camera.dark == nil { return String(localized: "Measure the camera's darkness once (Camera setup).") }
         return nil
     }
 

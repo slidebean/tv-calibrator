@@ -43,14 +43,14 @@ enum GuideStep: String, Codable, CaseIterable, Identifiable {
     static let stepper: [GuideStep] = [.setup, .before, .bright, .dark, .check, .colours, .after]
     var label: String {
         switch self {
-        case .setup: return "Set up"
-        case .before: return "Before"
-        case .bright: return "Bright end"
-        case .dark: return "Dark end"
-        case .check: return "Check"
-        case .colours: return "Colours"
-        case .after: return "After"
-        case .fine: return "Fine-tune"
+        case .setup: return String(localized: "Set up")
+        case .before: return String(localized: "Before")
+        case .bright: return String(localized: "Bright end")
+        case .dark: return String(localized: "Dark end")
+        case .check: return String(localized: "Check")
+        case .colours: return String(localized: "Colours")
+        case .after: return String(localized: "After")
+        case .fine: return String(localized: "Fine-tune")
         }
     }
     var next: GuideStep? {

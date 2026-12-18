@@ -205,15 +205,15 @@ public enum Guided {
 
     /// Does the reading look like the pattern we asked for? Catches the wrong file playing.
     public static func mismatch(patch p: Patch, xyz XYZ: Vec3, hdr: Bool, whiteY: Double?) -> String? {
-        if XYZ.y <= 0 { return "The camera sees black." }
+        if XYZ.y <= 0 { return String(localized: "The camera sees black.") }
         let r = ColourMath.polar(ColourMath.xyzToXY(XYZ)).r
         let neutral = p.kind == .white || p.kind == .grey
-        if neutral && r > 0.05 { return "The camera is seeing a colour, not a grey." }
-        if p.kind == .colour && r < 0.03 { return "The camera is seeing a grey, not a colour." }
+        if neutral && r > 0.05 { return String(localized: "The camera is seeing a colour, not a grey.") }
+        if p.kind == .colour && r < 0.03 { return String(localized: "The camera is seeing a grey, not a colour.") }
         if let wY = whiteY, wY != 0, neutral, let level = p.level {
             let exp = hdr ? ColourMath.pqDecode(level) * wY / 100.0 : wY * pow(level, 2.4)
             if exp > 0 && !(0.4 < XYZ.y / exp && XYZ.y / exp < 2.5) {
-                return "The brightness doesn't match this pattern."
+                return String(localized: "The brightness doesn't match this pattern.")
             }
         }
         return nil
@@ -272,8 +272,8 @@ public struct LiveAnalysis: Sendable {
             let mx = vals.indices.max { vals[$0] < vals[$1] } ?? 0
             let mn = vals.indices.min { vals[$0] < vals[$1] } ?? 0
             let names = ["Red", "Green", "Blue"]
-            out.advice = vals[mx] - vals[mn] <= 0.01 ? "White is on target."
-                : "\(names[mx]) is high and \(names[mn]) is low: lower \(names[mx]) or raise \(names[mn])."
+            out.advice = vals[mx] - vals[mn] <= 0.01 ? String(localized: "White is on target.")
+                : String(localized: "\(names[mx]) is high and \(names[mn]) is low: lower \(names[mx]) or raise \(names[mn]).")
         } else {
             let tg = Patterns.colourTargets(hdr: hdr)
             let name = Patterns.colourIDs.min { a, b in

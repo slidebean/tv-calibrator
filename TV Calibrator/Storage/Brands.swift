@@ -21,7 +21,7 @@ enum Brand: String, Codable, CaseIterable, Identifiable {
         case .toshiba: return "Toshiba"
         case .sharp: return "Sharp"
         case .roku: return "Roku TV"
-        case .other: return "Other"
+        case .other: return String(localized: "Other", comment: "The last brand button: a TV whose maker is not in the list.")
         }
     }
 
@@ -35,9 +35,12 @@ enum Brand: String, Codable, CaseIterable, Identifiable {
         }
     }
 
+    /// The menu path without our own advice after it.
+    var whiteBalanceMenu: String { self == .lg ? "Picture › Advanced Settings › Colour › White Balance" : whiteBalancePath }
+
     var whiteBalancePath: String {
         switch self {
-        case .lg: return "Picture › Advanced Settings › Colour › White Balance (set it to 2 Point)"
+        case .lg: return whiteBalanceMenu + String(localized: " (set it to 2 Point)", comment: "Follows the LG menu path: tells the person to switch the white balance to 2 points. Starts with a space.")
         case .samsung: return "Picture › Expert Settings › White Balance (2 Point)"
         case .sony: return "Picture › Advanced settings › Colour › White balance"
         case .tcl: return "Picture › Advanced (or Expert) settings › White balance"
@@ -47,8 +50,8 @@ enum Brand: String, Codable, CaseIterable, Identifiable {
         case .vizio: return "Picture › Picture Mode Edit › Color Calibration › Color Temperature"
         case .toshiba: return "Picture › Advanced settings › White balance"
         case .sharp: return "Picture › Expert settings › White balance"
-        case .roku: return "★ button › Advanced picture settings › Expert settings › White balance"
-        case .other: return "the White Balance menu (often under Picture › Advanced or Expert settings)"
+        case .roku: return String(localized: "★ button › Advanced picture settings › Expert settings › White balance", comment: "A TV menu path. The words after the first › are the maker's own menu names and stay in English; only the first part, the remote's ★ button, is yours.")
+        case .other: return String(localized: "the White Balance menu (often under Picture › Advanced or Expert settings)")
         }
     }
 
@@ -64,8 +67,8 @@ enum Brand: String, Codable, CaseIterable, Identifiable {
         case .vizio: return "Picture › Picture Mode Edit › Color Calibration › Color Tuner"
         case .toshiba: return "Picture › Advanced settings › Colour tuner"
         case .sharp: return "Picture › Expert settings › Colour tuner"
-        case .roku: return "★ button › Advanced picture settings › Expert settings › Color tuning"
-        case .other: return "the colour management menu (often called Colour Tuner, CMS or Colour Space)"
+        case .roku: return String(localized: "★ button › Advanced picture settings › Expert settings › Color tuning", comment: "A TV menu path. The words after the first › are the maker's own menu names and stay in English; only the first part, the remote's ★ button, is yours.")
+        case .other: return String(localized: "the colour management menu (often called Colour Tuner, CMS or Colour Space)")
         }
     }
 
@@ -84,18 +87,18 @@ enum Brand: String, Codable, CaseIterable, Identifiable {
     /// The calibrated picture mode, per format.
     func pictureMode(_ mode: SignalMode) -> String {
         switch (self, mode) {
-        case (.samsung, .dv): return "Samsung TVs don't support Dolby Vision: calibrate HDR10 or HDR10+ instead"
-        case (.lg, .dv): return "Dolby Vision Filmmaker Mode (or Cinema Home)"
-        case (.sony, .sdr), (.sony, .hdr10), (.sony, .hdr10p): return "Professional (or Custom)"
+        case (.samsung, .dv): return String(localized: "Samsung TVs don't support Dolby Vision: calibrate HDR10 or HDR10+ instead")
+        case (.lg, .dv): return String(localized: "Dolby Vision Filmmaker Mode (or Cinema Home)")
+        case (.sony, .sdr), (.sony, .hdr10), (.sony, .hdr10p): return String(localized: "Professional (or Custom)")
         case (.vizio, .dv): return "Dolby Vision Dark"
         case (.vizio, _): return "Calibrated Dark"
         case (.roku, _): return mode == .dv ? "Dolby Vision Dark" : "Movie"
-        case (.panasonic, .dv): return "Dolby Vision Dark (or Dolby Vision Cinema)"
-        case (.hisense, .sdr): return "Filmmaker Mode (or Theater Night)"
-        case (.sharp, .sdr): return "Movie (or Filmmaker Mode)"
-        case (_, .dv): return "Dolby Vision Dark (or Dolby Vision Cinema)"
-        case (_, .sdr): return "Filmmaker Mode (or Movie / Cinema)"
-        case (_, .hdr10), (_, .hdr10p): return "Filmmaker Mode (or Movie / Cinema)"
+        case (.panasonic, .dv): return String(localized: "Dolby Vision Dark (or Dolby Vision Cinema)")
+        case (.hisense, .sdr): return String(localized: "Filmmaker Mode (or Theater Night)")
+        case (.sharp, .sdr): return String(localized: "Movie (or Filmmaker Mode)")
+        case (_, .dv): return String(localized: "Dolby Vision Dark (or Dolby Vision Cinema)")
+        case (_, .sdr): return String(localized: "Filmmaker Mode (or Movie / Cinema)")
+        case (_, .hdr10), (_, .hdr10p): return String(localized: "Filmmaker Mode (or Movie / Cinema)")
         }
     }
 
@@ -104,49 +107,49 @@ enum Brand: String, Codable, CaseIterable, Identifiable {
         var items: [String] = []
         switch self {
         case .lg:
-            items = ["Energy Saving and AI Brightness: Off"]
+            items = [String(localized: "Energy Saving and AI Brightness: Off")]
             if mode == .sdr { items.append("Gamma: BT.1886, Colour Temperature: Warm 50") }
-            if mode.isHDR { items.append("Dynamic Tone Mapping: Off") }
+            if mode.isHDR { items.append(String(localized: "Dynamic Tone Mapping: Off")) }
         case .samsung:
-            items = ["Energy saving, Adaptive Brightness and Contrast Enhancer: Off"]
+            items = [String(localized: "Energy saving, Adaptive Brightness and Contrast Enhancer: Off")]
             if mode == .sdr { items.append("Colour Tone: Warm2, Gamma: BT.1886") }
             if mode.isHDR { items.append("HDR Tone Mapping: Static, ST.2084: 0") }
-            items.append("Readings jumping around? Turn off Brightness Optimisation and set Local Dimming to Low")
+            items.append(String(localized: "Readings jumping around? Turn off Brightness Optimisation and set Local Dimming to Low"))
         case .sony:
-            items = ["Light sensor, Live colour and Advanced contrast enhancer: Off"]
+            items = [String(localized: "Light sensor, Live colour and Advanced contrast enhancer: Off")]
             if mode == .sdr { items.append("Colour temperature: Expert 1") }
-            if mode.isHDR { items.append("HDR tone mapping: Off") }
+            if mode.isHDR { items.append(String(localized: "HDR tone mapping: Off")) }
         case .tcl, .hisense, .toshiba, .sharp:
-            items = ["Dynamic contrast, Eco / energy saving and the light sensor: Off"]
-            if mode == .sdr { items.append("Colour temperature: Warm (or Low)") }
-            if mode.isHDR { items.append("Any dynamic tone mapping: Off") }
-            if self == .hisense || self == .tcl { items.append("Local dimming: Low or Medium") }
+            items = [String(localized: "Dynamic contrast, Eco / energy saving and the light sensor: Off")]
+            if mode == .sdr { items.append(String(localized: "Colour temperature: Warm (or Low)")) }
+            if mode.isHDR { items.append(String(localized: "Any dynamic tone mapping: Off")) }
+            if self == .hisense || self == .tcl { items.append(String(localized: "Local dimming: Low or Medium")) }
         case .panasonic:
-            items = ["Ambient sensor and Dynamic Contrast: Off"]
+            items = [String(localized: "Ambient sensor and Dynamic Contrast: Off")]
             if mode == .sdr { items.append("Colour Temperature: Warm2") }
-            if mode.isHDR { items.append("HDR Brightness Enhancer / Dynamic HDR Effect: Off") }
+            if mode.isHDR { items.append(String(localized: "HDR Brightness Enhancer / Dynamic HDR Effect: Off")) }
         case .philips:
-            items = ["Ambilight, the light sensor and Dynamic contrast: Off"]
+            items = [String(localized: "Ambilight, the light sensor and Dynamic contrast: Off")]
             if mode == .sdr { items.append("Colour temperature: Warm") }
-            if mode.isHDR { items.append("HDR Plus / tone mapping: Off or Standard") }
+            if mode.isHDR { items.append(String(localized: "HDR Plus / tone mapping: Off or Standard")) }
         case .vizio:
-            items = ["Auto Brightness Control: Off, Contrast Control: Off"]
-            if mode == .sdr { items.append("Color Temperature: Normal (Vizio's is the film standard)") }
+            items = [String(localized: "Auto Brightness Control: Off, Contrast Control: Off")]
+            if mode == .sdr { items.append(String(localized: "Color Temperature: Normal (Vizio's is the film standard)")) }
         case .roku:
-            items = ["Dynamic contrast and Action smoothing: Off"]
+            items = [String(localized: "Dynamic contrast and Action smoothing: Off")]
             if mode == .sdr { items.append("Color temperature: Warm") }
         case .other:
-            items = ["Energy saving, light sensors and contrast boosters: Off"]
+            items = [String(localized: "Energy saving, light sensors and contrast boosters: Off")]
             if mode == .sdr { items.append("Colour temperature: Warm") }
-            if mode.isHDR { items.append("Dynamic tone mapping: Off") }
+            if mode.isHDR { items.append(String(localized: "Dynamic tone mapping: Off")) }
         }
-        if mode == .hdr10p { items.append("HDR10+ mode: the plain setting, not Adaptive / Dynamic") }
+        if mode == .hdr10p { items.append(String(localized: "HDR10+ mode: the plain setting, not Adaptive / Dynamic")) }
         return items
     }
 
     /// Everything to set before measuring, as one list (picture mode first).
     func setup(_ mode: SignalMode) -> [String] {
-        ["Picture mode: \(pictureMode(mode))"] + extras(mode)
+        [String(localized: "Picture mode: \(pictureMode(mode))", comment: "One line of the TV set-up list, shown as a label over its value: the label is the TV's picture mode setting, the value after the colon is the mode's name (a maker's word). Keep exactly one colon and a space.")] + extras(mode)
     }
 }
 
@@ -156,9 +159,9 @@ enum Multipoint: Int, Codable, CaseIterable, Identifiable {
     var id: Int { rawValue }
     var label: String {
         switch self {
-        case .twenty: return "20 points (5%, 10% … 100%)"
-        case .ten: return "10 points (10%, 20% … 100%)"
-        case .none: return "None (2-point only)"
+        case .twenty: return String(localized: "20 points (5%, 10% … 100%)")
+        case .ten: return String(localized: "10 points (10%, 20% … 100%)")
+        case .none: return String(localized: "None (2-point only)")
         }
     }
 }
@@ -166,9 +169,9 @@ enum Multipoint: Int, Codable, CaseIterable, Identifiable {
 extension ColourMenu {
     var label: String {
         switch self {
-        case .rgbSliders: return "Red / Green / Blue sliders"
-        case .hsl: return "Hue / Saturation / Luminance"
-        case .off: return "None"
+        case .rgbSliders: return String(localized: "Red / Green / Blue sliders")
+        case .hsl: return String(localized: "Hue / Saturation / Luminance")
+        case .off: return String(localized: "None")
         }
     }
 }
@@ -187,25 +190,25 @@ enum PanelType: String, Codable, CaseIterable, Identifiable {
     var label: String {
         switch self {
         case .woled: return "OLED"
-        case .qdoled: return "QD-OLED"
-        case .qdlcd: return "Quantum dot LED or mini-LED"
-        case .lcd: return "LED (LCD)"
-        case .rgbled: return "Micro RGB or RGB mini-LED"
+        case .qdoled: return String(localized: "QD-OLED")
+        case .qdlcd: return String(localized: "Quantum dot LED or mini-LED")
+        case .lcd: return String(localized: "LED (LCD)")
+        case .rgbled: return String(localized: "Micro RGB or RGB mini-LED")
         case .plasma: return "Plasma"
-        case .unknown: return "Not sure"
+        case .unknown: return String(localized: "Not sure")
         }
     }
 
     /// Examples, to help pick.
     var detail: String? {
         switch self {
-        case .woled: return "LG OLED, Panasonic, Philips, most Sony OLEDs"
-        case .qdoled: return "Samsung S90 and S95, Sony A95"
-        case .qdlcd: return "QLED, Neo QLED, QNED, Bravia 7 and 9, TCL and Hisense mini-LED"
-        case .lcd: return "Other LED TVs and most monitors"
-        case .rgbled: return "Hisense, Samsung and Sony RGB backlights"
-        case .plasma: return "Panasonic, Pioneer, Samsung, LG plasma"
-        case .unknown: return "Readings will be approximate"
+        case .woled: return String(localized: "LG OLED, Panasonic, Philips, most Sony OLEDs")
+        case .qdoled: return String(localized: "Samsung S90 and S95, Sony A95")
+        case .qdlcd: return String(localized: "QLED, Neo QLED, QNED, Bravia 7 and 9, TCL and Hisense mini-LED")
+        case .lcd: return String(localized: "Other LED TVs and most monitors")
+        case .rgbled: return String(localized: "Hisense, Samsung and Sony RGB backlights")
+        case .plasma: return String(localized: "Panasonic, Pioneer, Samsung, LG plasma")
+        case .unknown: return String(localized: "Readings will be approximate")
         }
     }
 
@@ -224,11 +227,11 @@ enum GamutCheck {
         let over = primaries.filter { $0.sat > 10 || $0.lum > 40 }.count
         let under = primaries.filter { $0.sat < -12 }.count
         guard over >= 2 || under >= 2 else { return nil }
-        let how = over >= 2 ? "stronger" : "weaker"
-        return "Your TV is showing \(how) colours than \(mode.label) uses. That's usually a setting, not something "
-            + "the colour sliders can fix. Check that the picture mode is Filmmaker or Cinema and \(brand.gamutSetting). "
-            + "Playing from an Apple TV or another box? Set it to match the video's dynamic range (Apple TV: Settings › "
-            + "Video and Audio › Match Content › Match Dynamic Range), so the TV gets the video as it is."
+        // Two whole sentences (stronger / weaker), so the words around the comparison agree in every language.
+        if over >= 2 {
+            return String(localized: "Your TV is showing stronger colours than \(mode.label) uses. That's usually a setting, not something the colour sliders can fix. Check that the picture mode is Filmmaker or Cinema and \(brand.gamutSetting). Playing from an Apple TV or another box? Set it to match the video's dynamic range (Apple TV: Settings › Video and Audio › Match Content › Match Dynamic Range), so the TV gets the video as it is.")
+        }
+        return String(localized: "Your TV is showing weaker colours than \(mode.label) uses. That's usually a setting, not something the colour sliders can fix. Check that the picture mode is Filmmaker or Cinema and \(brand.gamutSetting). Playing from an Apple TV or another box? Set it to match the video's dynamic range (Apple TV: Settings › Video and Audio › Match Content › Match Dynamic Range), so the TV gets the video as it is.")
     }
 }
 
@@ -236,10 +239,10 @@ extension Brand {
     /// Where the TV's colour gamut setting is, and what it should be.
     var gamutSetting: String {
         switch self {
-        case .lg: return "Picture › Advanced Settings › Colour › Colour Gamut is Auto Detect"
-        case .samsung: return "Picture › Expert Settings › Color Space is Auto"
-        case .sony: return "Live Colour is Off"
-        default: return "the Colour Gamut (or Colour Space) setting is Auto"
+        case .lg: return String(localized: "Picture › Advanced Settings › Colour › Colour Gamut is Auto Detect")
+        case .samsung: return String(localized: "Picture › Expert Settings › Color Space is Auto")
+        case .sony: return String(localized: "Live Colour is Off")
+        default: return String(localized: "the Colour Gamut (or Colour Space) setting is Auto")
         }
     }
 }

@@ -24,11 +24,11 @@ public struct CameraSettings: Codable, Equatable, Sendable {
     /// Which settings differ from what the profile expects. Empty if they match.
     public func mismatches(_ got: CameraSettings) -> [String] {
         var diffs: [String] = []
-        if let a = iso, let b = got.iso, abs(a - b) > 0.5 { diffs.append("ISO: profile \(fmt(a)), now \(fmt(b))") }
-        if let a = format, let b = got.format, a != b { diffs.append("RAW format: profile \(a), now \(b)") }
-        if let a = lens, let b = got.lens, a != b { diffs.append("lens: profile \(a), now \(b)") }
+        if let a = iso, let b = got.iso, abs(a - b) > 0.5 { diffs.append(String(localized: "ISO: profile \(fmt(a)), now \(fmt(b))")) }
+        if let a = format, let b = got.format, a != b { diffs.append(String(localized: "RAW format: profile \(a), now \(b)")) }
+        if let a = lens, let b = got.lens, a != b { diffs.append(String(localized: "lens: profile \(a), now \(b)")) }
         if let a = aperture, let b = got.aperture, abs(a - b) > 0.05 {
-            diffs.append("aperture: profile f/\(fmt(a, 2)), now f/\(fmt(b, 2))")
+            diffs.append(String(localized: "aperture: profile f/\(fmt(a, 2)), now f/\(fmt(b, 2))"))
         }
         return diffs
     }
@@ -136,8 +136,8 @@ public struct CameraProfile: Codable, Equatable, Sendable {
 
     /// "Very accurate" ... for the unseen-TV estimate (or the training average).
     public var accuracyWord: String {
-        guard let de = stats.unseen ?? stats.deAvg else { return "Not rated" }
-        return de < 1 ? "Excellent" : de < 2 ? "Very good" : de < 3 ? "Good" : "Approximate"
+        guard let de = stats.unseen ?? stats.deAvg else { return String(localized: "Not rated") }
+        return de < 1 ? String(localized: "Excellent") : de < 2 ? String(localized: "Very good") : de < 3 ? String(localized: "Good") : String(localized: "Approximate")
     }
 }
 

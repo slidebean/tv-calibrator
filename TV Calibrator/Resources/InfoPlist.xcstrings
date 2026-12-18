@@ -1,0 +1,65 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "NSCameraUsageDescription": {
+      "comment": "Privacy - Camera Usage Description. The sentence iOS shows when the app asks for the camera.",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O TV Calibrator usa a câmera como medidor de luz para medir a imagem da sua TV. Nada é gravado nem enviado."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TV Calibrator usa la cámara como medidor de luz para medir la imagen de tu TV. No se graba ni se sube nada."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TV Calibrator utilise la caméra comme posemètre pour mesurer l’image de votre TV. Rien n’est enregistré ni envoyé."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TV Calibrator nutzt die Kamera als Lichtmesser, um das Bild deines TVs zu messen. Nichts wird aufgezeichnet oder hochgeladen."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TV Calibrator używa aparatu jako światłomierza do pomiaru obrazu TV. Nic nie jest nagrywane ani wysyłane."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TV CalibratorはTVの画質を測る測光計としてカメラを使用します。記録やアップロードは一切行いません。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TV Calibrator는 TV 화질을 측정하는 광도계로 카메라를 사용해요. 아무것도 녹화하거나 업로드하지 않아요."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TV Calibrator 使用相机作为测光仪来测量电视画面。不会录制或上传任何内容。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TV Calibrator 使用相機作為測光儀來測量電視畫面。不會錄製或上傳任何內容。"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

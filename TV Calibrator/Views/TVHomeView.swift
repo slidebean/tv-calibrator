@@ -47,8 +47,8 @@ struct TVHomeView: View {
     }
 
     private var mainTitle: String {
-        if done == 0 { return "Start with \(mode.label)" }
-        return calibrated ? "View \(mode.label) results" : "Continue \(mode.label)"
+        if done == 0 { return String(localized: "Start with \(mode.label)") }
+        return calibrated ? String(localized: "View \(mode.label) results") : String(localized: "Continue \(mode.label)")
     }
 
     var body: some View {
@@ -205,7 +205,7 @@ private struct ScreenReportCard: View {
     var body: some View {
         ReportPanel {
             HStack(alignment: .center, spacing: 8) {
-                Text(finished ? "CALIBRATED" : "STARTING POINT")
+                Text(finished ? String(localized: "CALIBRATED") : String(localized: "STARTING POINT"))
                     .font(.badge)
                     .tracking(0.8)
                     .foregroundStyle(finished ? Theme.green : Theme.accent)
@@ -220,7 +220,7 @@ private struct ScreenReportCard: View {
             ReportHero(report: report, before: before, hdr: hdr, margin: margin)
             Button(action: open) {
                 HStack(spacing: 6) {
-                    Text(finished ? "Full results" : "See the starting point")
+                    Text(finished ? String(localized: "Full results") : String(localized: "See the starting point"))
                     Image(systemName: "chevron.right")
                         .font(.system(size: 11, weight: .semibold))
                 }
@@ -268,7 +268,7 @@ struct ModeSelector: View {
                     .font(.system(size: 18))
                     .foregroundStyle(calibrated ? Theme.green : selected ? m.tint : Theme.textSecondary)
             }
-            Text(done == 0 ? "Not started" : calibrated ? "Calibrated" : "\(done) of \(total) steps")
+            Text(done == 0 ? String(localized: "Not started") : calibrated ? String(localized: "Calibrated") : String(localized: "\(done) of \(total) steps"))
                 .font(.bodyStrong)
                 .foregroundStyle(calibrated ? Theme.green : Color.white)
                 .lineLimit(1)
@@ -424,7 +424,7 @@ struct StepNavigatorSheet: View {
             }
             .screenBackground()
             .bottomAction {
-                Button("Go to \(target.label.lowercased())") {
+                Button(String(localized: "Go to \(target.label.lowercased())")) {
                     guided.go(target)
                     open()
                     dismiss()
@@ -446,7 +446,7 @@ struct StepNavigatorSheet: View {
         let done = guided.progress.done.contains(step)
         let isCurrent = step == currentStep
         let isTarget = step == target
-        let status = isCurrent ? "Current" : done ? "Done" : "Upcoming"
+        let status = isCurrent ? String(localized: "Current") : done ? String(localized: "Done") : String(localized: "Upcoming")
         return Button { picked = step } label: {
             HStack(spacing: 14) {
                 Text(done && !isTarget ? "✓" : "\(i + 1)")

@@ -110,7 +110,7 @@ struct ScoreGaugeRow: View {
     private var hasWas: Bool { was.map { $0.isFinite } ?? false }
 
     private var numbers: String {
-        hasWas ? "\(fmt(was, 1)) \u{2192} \(fmt(value, 1)) dE" : "\(fmt(value, 1)) dE"
+        hasWas ? String(localized: "\(fmt(was, 1)) \u{2192} \(fmt(value, 1)) dE") : String(localized: "\(fmt(value, 1)) dE")
     }
 
     var body: some View {
@@ -145,7 +145,7 @@ private struct GaugeLegend: View {
 
     var body: some View {
         HStack(spacing: 6) {
-            Text("Off")
+            Text("Off", comment: "The low end of the result scale, which runs from Off to Perfect. One short word: the largest text size must still fit.")
             Spacer(minLength: 4)
             if hasBefore {
                 Circle()
@@ -190,16 +190,16 @@ struct ReportHero: View {
 
     private var coloursCaption: String {
         let ok = report.colours.filter { $0.de < 3 }.count
-        return "\(ok) of \(report.colours.count) colours on target"
+        return String(localized: "\(ok) of \(report.colours.count) colours on target")
     }
 
     var body: some View {
         VStack(alignment: .leading, spacing: 16) {
-            ScoreGaugeRow(label: "Greyscale", value: Analysis.greyAverage(report, hdr: hdr),
+            ScoreGaugeRow(label: String(localized: "Greyscale"), value: Analysis.greyAverage(report, hdr: hdr),
                           was: before.map { Analysis.greyAverage($0, hdr: hdr) },
                           kind: .grey, margin: margin, animated: animated)
             if !report.colours.isEmpty {
-                ScoreGaugeRow(label: "Colours", value: Analysis.colourAverage(report), was: colourWas,
+                ScoreGaugeRow(label: String(localized: "Colours"), value: Analysis.colourAverage(report), was: colourWas,
                               kind: .colour, margin: margin, animated: animated)
             }
             GaugeLegend(hasBefore: before != nil)
