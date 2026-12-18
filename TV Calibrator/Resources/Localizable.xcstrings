@@ -1475,7 +1475,7 @@
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kolor %@ jest w celu"
+            "value": "%@ jest w celu"
           }
         },
         "ja": {
@@ -1533,7 +1533,7 @@
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kolor %@ jest w celu. Świetnie."
+            "value": "%@ jest w celu. Świetnie."
           }
         },
         "ja": {
@@ -1591,7 +1591,7 @@
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kolor %@ nie jest jeszcze w celu"
+            "value": "%@ nie jest jeszcze w celu"
           }
         },
         "ja": {
@@ -11945,7 +11945,7 @@
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "La cámara de cada modelo de iPhone se ajusta con un colorímetro profesional, así que las lecturas significan lo mismo en todos los teléfonos. Los perfiles vienen integrados en la app; los modelos nuevos y las actualizaciones se descargan automáticamente. Un iPhone sin perfil propio usa el estándar."
+            "value": "La cámara de cada modelo de iPhone se compara con un colorímetro profesional, así que las lecturas significan lo mismo en todos los teléfonos. Los perfiles vienen integrados en la app; los modelos nuevos y las actualizaciones se descargan automáticamente. Un iPhone sin perfil propio usa el estándar."
           }
         },
         "fr": {
@@ -17943,7 +17943,7 @@
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ajustado en %#@n@"
+            "value": "Comparado en %#@n@"
           },
           "substitutions": {
             "n": {
@@ -33811,7 +33811,7 @@
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Este iPhone (%@) aún no es compatible: su cámara todavía no ha sido ajustada al calibrador. Aun así puedes probar la demostración."
+            "value": "Este iPhone (%@) aún no es compatible: su cámara todavía no ha sido comparada con el calibrador. Aun así puedes probar la demostración."
           }
         },
         "fr": {
@@ -34043,7 +34043,7 @@
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "El perfil de cámara de este iPhone aún no se ha ajustado en una pantalla %@, así que las lecturas son aproximadas: diferencias menores de unos 3 dE pueden no ser reales."
+            "value": "El perfil de cámara de este iPhone aún no se ha comparado en una pantalla %@, así que las lecturas son aproximadas: diferencias menores de unos 3 dE pueden no ser reales."
           }
         },
         "fr": {
